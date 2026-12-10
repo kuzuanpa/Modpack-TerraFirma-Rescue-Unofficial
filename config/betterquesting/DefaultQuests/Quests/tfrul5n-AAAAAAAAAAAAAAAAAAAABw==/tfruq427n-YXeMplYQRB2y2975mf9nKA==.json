@@ -3,6 +3,10 @@
     "0:10": {
       "questIDHigh:4": -8522056207388424869,
       "questIDLow:4": -8567661705656297360
+    },
+    "1:10": {
+      "questIDHigh:4": 4634780912096333199,
+      "questIDLow:4": -5197188618425630746
     }
   },
   "properties:10": {
@@ -92,7 +96,7 @@
           "id:8": "ktfruaddon:ktfru.item.research.0"
         }
       },
-      "taskID:8": "bq_standard:optional_retrieval"
+      "taskID:8": "bq_standard:retrieval"
     }
   }
 }

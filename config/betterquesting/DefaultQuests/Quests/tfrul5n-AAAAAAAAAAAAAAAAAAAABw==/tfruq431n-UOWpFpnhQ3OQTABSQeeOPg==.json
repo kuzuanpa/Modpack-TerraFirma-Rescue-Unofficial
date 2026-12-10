@@ -72,6 +72,24 @@
           "Damage:2": 30090,
           "OreDict:8": "",
           "id:8": "ktfruaddon:ktfru.multitileentity"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 30091,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:ktfru.multitileentity"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 31123,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:ktfru.multitileentity"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 31124,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:ktfru.multitileentity"
         }
       },
       "taskID:8": "bq_standard:retrieval"
@@ -92,7 +110,7 @@
           "id:8": "ktfruaddon:ktfru.item.research.0"
         }
       },
-      "taskID:8": "bq_standard:optional_retrieval"
+      "taskID:8": "bq_standard:retrieval"
     }
   }
 }

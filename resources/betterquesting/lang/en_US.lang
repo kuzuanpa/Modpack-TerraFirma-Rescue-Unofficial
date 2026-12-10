@@ -724,6 +724,14 @@ betterquesting.quest.KhweLwFxQtiJKqHDy4POtg.desc=
 betterquesting.quest.L0zLWS2gTj6-4_XLA8gcsw.name=
 betterquesting.quest.L0zLWS2gTj6-4_XLA8gcsw.desc=
 
+# Quest: New Quest
+betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.name=
+betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.desc=
+
+# Quest: New Quest
+betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.name=
+betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.desc=
+
 # Quest: tfru.q312n
 betterquesting.quest.UrGjsOcLTAycXwnLjA-OUg.name=
 betterquesting.quest.UrGjsOcLTAycXwnLjA-OUg.desc=
@@ -735,6 +743,10 @@ betterquesting.quest.UwtRvLUHTRuELDGjMg8xog.desc=
 # Quest: tfru.q203n
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.name=
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.desc=
+
+# Quest: New Quest
+betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.name=
+betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.desc=
 
 # Quest: tfru.q286n
 betterquesting.quest._uhgx_QUTbCDSw32pU5tAA.name=
@@ -753,8 +765,8 @@ betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.name=
 betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.desc=
 
 # Quest: tfru.q443n
-betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.name=
-betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=
+betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.name=Research Monitor
+betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=The Research Monitor stores the tree, active project and progress. Right-click to choose an unlocked project. Sneak-right-click with a USB to record its coordinate. Breaking the monitor loses this tree's progress.
 
 
 ## Quest Line: tfr.line5.name
@@ -1189,8 +1201,8 @@ betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.name=
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=
 
 # Quest: tfru.q441n
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=Compute Cluster
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=The three wireless controllers aggregate compute from their installed node parts. Standard is 3x3x3 with one slot, Large is 5x3x5 with four, and Huge is 7x6x7 with eighteen. Controllers within 512 blocks may join the same cluster.
 
 # Quest: tfru.q333n
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=
@@ -1373,7 +1385,7 @@ betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=
 betterquesting.quest.9636fE62Tumxo946gsOSTg.name=
 betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=
 
-# Quest: tfru.q426n
+# Quest: tfru.q426organicn
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=
 
@@ -1417,13 +1429,9 @@ betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=
 betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=
 betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.desc=
 
-# Quest: tfru.q422n
+# Quest: tfru.q476n
 betterquesting.quest.GzYmF_lITAW1SXwheYXisA.name=
 betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=
-
-# Quest: tfru.q325n
-betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.name=
-betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.desc=
 
 # Quest: tfru.q381n
 betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.name=
@@ -1445,7 +1453,7 @@ betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=
 
-# Quest: tfru.q430n
+# Quest: tfru.q478n
 betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=
 betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
 
@@ -1453,7 +1461,7 @@ betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
 betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=
 betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=
 
-# Quest: tfru.q430n
+# Quest: tfru.q464n
 betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=
 betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=
 
@@ -1485,7 +1493,7 @@ betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
 betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=
 betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=
 
-# Quest: tfru.q427n
+# Quest: tfru.q477n
 betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.name=
 betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=
 
@@ -1497,6 +1505,99 @@ betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=
 ## Quest Line: tfru.l6n
 betterquesting.questline.oTEBb00JTfKdEBOR3vBtEg.name=
 betterquesting.questline.oTEBb00JTfKdEBOR3vBtEg.desc=
+
+# Quest: tfru.q467n
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.name=
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.desc=
+
+# Quest: tfru.q465n
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=
+
+# Quest: tfru.q472n
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.name=
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.desc=
+
+# Quest: tfru.q475n
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.name=
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.desc=
+
+# Quest: tfru.q469n
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.name=
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.desc=
+
+# Quest: tfru.q474n
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.name=
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.desc=
+
+# Quest: tfru.q453n
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=
+
+# Quest: tfru.q468n
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.name=
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=
+
+# Quest: tfru.q473n
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.name=
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.desc=
+
+# Quest: tfru.q466n
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.name=
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.desc=
+
+# Quest: tfru.q479n
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=Research System Overview
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=§l§6Four objects make up the research system§r%n%n§eResearch Monitor§r stores the tree, active project and progress. §eResearch module desks§r complete item and minigame tasks. §eEnergy research stations§r accept the required energy type. §eResearch databases and assemblers§r turn completed projects into machine recipes.%n%n§b1.§r Right-click the monitor and choose an unlocked project.%n§b2.§r Read the task types, then prepare the matching desks.%n§b3.§r Complete every task and print the research data.%n§b4.§r Load the data into a database and assemble the unlocked machine.%n%n§cThe monitor owns the tree. Breaking it loses research progress.§r
+
+# Quest: tfru.q480n
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=Research Modules and Monitor Binding
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=§l§6Place only the modules required by the active project§r%n%n§eResearch item desk§r consumes ordinary samples and records. §eCurrent-control desk§r completes routing games. §eFill desk§r completes layout games. §eCompute desk§r consumes cluster compute. §eFluid desk§r accepts fluid from adjacent pipes or hoppers. §ePrinter§r creates completed research data. §eDatabase§r authorizes the resulting recipes.%n%n§bSingle-block desks§r look for a monitor in their horizontal four neighbours. §bMultiblock desks§r bind through USB: sneaking-right-click the monitor to record it, then right-click the research multiblock with the same USB.%n%n§aUse the magnifying glass§r to check monitor, project and task status. §cA USB stores only one coordinate.§r
+
+# Quest: tfru.q481n
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.name=Energy Research Tasks
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.desc=§l§6Energy never goes directly into the monitor§r%n%nEach task states the required type, total amount and minimum packet size.%n%n§eBasic Energy Research Station§r accepts EU, RU and LU. §eAdvanced Energy Research Station§r accepts MU, CU, NU, QU and TU. Every port rejects other energy types.%n%n§b1.§r Form the station with a projector. §b2.§r Bind it to the monitor. §b3.§r Select the project and switch the station on. §b4.§r Feed the matching energy and inspect progress with the magnifying glass.%n%n§cA wrong port, missing monitor, stopped structure or wrong energy type stops progress.§r
+
+# Quest: tfru.q482n
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=Compute Research Tasks
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=§l§6Normal, Biology, Quantum and Spacetime compute are not interchangeable§r%n%n§bSingle-block Research Compute Desk§r must touch the Research Monitor in one of its horizontal four directions. Sneak-right-click it with a USB containing a compute controller coordinate to bind the cluster.%n%nThe desk requests only the smaller of its remaining task work and the cluster's free matching compute. It releases compute when the task ends, the desk stops, the structure breaks or the cluster goes offline.%n%n§c“Unbound” means no controller. “Insufficient” means the required compute type or amount is unavailable.§r
+
+# Quest: tfru.q483n
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.name=Print Research and Unlock Machines
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=§l§6Completing the tree is only the first half§r%n%nPut a §eResearch Printer§r next to the monitor, switch it on and keep its output empty. It prints the active project's §eResearch Data§r after about five seconds.%n%n§eOffline Database§r holds up to nine printed research cards and keeps their recipes authorized. §eOnline Database§r binds to a monitor and authorizes every completed project without inserting cards.%n%nThe §eApplied Research Assembler§r needs a database two blocks behind its controller and the matching research authorization in that database.%n%n§cResearch cards are authorization media, not ordinary consumed ingredients.§r
+
+# Quest: tfru.q484n
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=Compute Types and Sources
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=§l§6Read the requested compute type first§r%n%n§eNormal§r comes from ordinary computers, cluster nodes and wireless compute nodes. §eBiology§r comes from Biology Compute Arrays. §eQuantum§r comes from Quantum Compute Arrays, local Quantum parts and compute centers. §eSpacetime§r comes from Spacetime Compute Arrays.%n%n§cExtra Normal compute can never advance a Quantum or Spacetime task.§r%n%nThe project details show the required type and total. The controller GUI shows total, used and available compute separately for all four types.
+
+# Quest: tfru.q485n
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=Building a Wireless Compute Cluster
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=§l§6Controllers aggregate; compute nodes generate§r%n%n§eStandard Controller§r: 3×3×3 with one compute slot. §eLarge Controller§r: 5×3×5 with four slots. §eHuge Controller§r: 7×6×7 with eighteen slots across two layers.%n%nUse stainless-steel walls with structural glass where the projector asks. Insert §eCompute Cluster§r or §eSimple Compute Cluster§r node parts into the top compute slots. A controller produces nothing by itself; its output is the sum of its active matching nodes.%n%n§aVerify with the magnifying glass:§r structure formed, nodes active, provided compute above zero. §cMissing walls, inactive nodes or the wrong node type prevent output.§r
+
+# Quest: tfru.q486n
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=Creating and Joining a Cluster
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=§l§6The first controller creates the cluster§r%n%nRight-click a formed, unclaimed controller with a GT6 Plunger. The chat reports §aNew cluster created§r.%n%nSneak-right-click any controller with a USB to store its controller coordinate. Hold that USB and right-click another formed controller to join it to the same cluster.%n%n§eWireless controller reach is 512 blocks.§r Controllers, users and receiving chunks must be loaded and reachable.%n%n§cOne USB stores one controller coordinate.§r%n%nOpen the controller GUI and check the Controller List and Cluster Overview to verify the merge.
+
+# Quest: tfru.q487n
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=Binding Users and Wireless Nodes
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=§l§6A machine must claim a controller first§r%n%nWrite a controller coordinate to a USB, then sneak-right-click the user machine with that USB. Research Compute Desks, AI controllers and other compute-using machines follow this rule.%n%n§eWireless Compute Nodes§r rent compute from their bound cluster and present it to a host:%n• §bT1§r provides 2,000 and rents 3,000, 50%% loss.%n• §bT2§r provides 20,000 and rents 26,000, 30%% loss.%n• §bT3§r provides 200,000 and rents 240,000, 20%% loss.%n• §bT4§r provides 2,000,000 and rents 2,200,000, 10%% loss.%n%n§cNever feed a wireless node back into its own cluster.§r Self-loops are stopped and logged.%n%n§aBinding succeeds only when the user is within reach of an online controller with free matching compute.§r
+
+# Quest: tfru.q488n
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=Cluster Diagnostics
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=§l§6Use the controller GUI as the cluster dashboard§r%n%n§bCluster Overview§r shows total, used and available compute by type. §bController List§r shows online state and each controller's contribution. §bUser List§r shows requests, allocation and failures. §bEvent Log§r records joins, departures, structure loss, self-loops and reachability changes.%n%n§l§aQuick checks§r%n• §eNo cluster§r: form the first controller and create the cluster with a Plunger.%n• §eController offline§r: check walls, glass, compute nodes and the machine switch.%n• §eUser unbound§r: use the controller USB on the user machine while sneaking.%n• §eOut of range§r: move within 512 blocks or load the target chunk.%n• §eInsufficient§r: add the requested compute type, not another type.%n%nCommands: §b/kTFRUWireless compute status§r, §bcompute add controller <x> <y> <z> [dim]§r and §bcompute add user <x> <y> <z> [dim]§r.
+
+
+# Quest: tfru.q442n
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=
+
+# Quest: tfru.q470n
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.name=
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.desc=
+
+# Quest: tfru.q471n
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.name=
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.desc=
 
 
 ## Quest Line: tfr.line20.name

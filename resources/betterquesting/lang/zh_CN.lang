@@ -753,8 +753,8 @@ betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.name=压缩气体储罐
 betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.desc=这种储罐可以以液态存储大量气体, 但需要使用气体压缩机输入. %n%n该储罐也有多方块版本的, 具有恐怖的气体储量
 
 # Quest: tfru.q443n
-betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.name=研究台
-betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=一张带有集成存储设备和简易计算器的研究台，通过不同的研究模块可以研究多种不同物品。它会陪你一路走到毕业的，记得找个好地方放。拆除它会导致所有研究进度丢失哦
+betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.name=研究监视器
+betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=研究监视器保存整棵研究树、当前研究项目以及所有研究进度。普通右键打开研究界面，点击已解锁节点选择当前项目；潜行手持USB右键，可以把监视器坐标写入USB。%n%n所有研究模块最终都向“当前项目”推进。监视器被拆毁会丢失这棵树上的研究进度，竣工后不要随手挖掉。它本身不需要电力，但需要周围的研究模块、能源研究台和算力研究台实际完成各项任务。
 
 
 ## Quest Line: tfr.line5.name
@@ -1190,23 +1190,23 @@ betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=利用多方块的能源和
 
 # Quest: tfru.q441n
 betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=计算集群
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=计算节点、存储节点、交换设备、冷却与高压配电被装进同一座建筑, 算力第一次成为可以扩建的生产资料.%n%n本节点解锁三档无线集群控制器: 3x3x3的无线计算集群控制器、5x5x5的大型与7x7x7的巨型, 外壳是不锈钢壁板, 大型与巨型型号还夹有玻璃. 型号越大, 中间层能放的计算节点越多, 控制器之间也可以加入同一个集群, 把算力聚合起来对外提供, 与外部节点的无线连接距离上限是512格.
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=计算节点、存储节点、交换设备、冷却与高压配电被装进同一座建筑，算力第一次成为可以扩建的生产资料。%n%n本节点解锁三档无线集群控制器：§e3×3×3的标准控制器、5×3×5的大型控制器和7×6×7的巨型控制器§r。外壳使用不锈钢壁板，大型与巨型型号夹有结构玻璃；顶部计算槽分别提供1、4和18个计算节点位置。%n%n控制器之间可以加入同一个集群，把算力聚合起来对外提供。§c所有算力用户和控制器都必须在可加载、可连通的512格范围内。§r
 
 # Quest: tfru.q333n
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=小行星勘测塔
-betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=使用它进行小行星勘测, 该机器需要上方没有方块遮挡, 否则不会成型, 同时需要周围亮度足够低才可以正常工作. 当显示工作完成时可以放入U盘获得小行星数据
+betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=§l§6小行星勘测塔§r%n%n使用它进行小行星勘测, 该机器需要上方没有方块遮挡, 否则§c不会§r成型, 同时需要周围亮度足够低才可以正常工作. 当显示工作完成时可以放入U盘获得小行星数据
 
 # Quest: tfru.q448n
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.name=感应无线输电
-betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=
+betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=§l§6感应无线输电§r%n%n感应无线输电把变压器尺度的磁耦合扩展为厂区级配电网。%n%n用分析纯铜、分析纯银、PEEK绝缘、石墨烯细线和感应耦合部件制作感应式无线储能塔与感应式无线能量接收端。能量可以跨过没有实体电缆的区域传输，但距离越远损耗越高，并且当前只能稳定传输EU。它适合连接§c无法§r铺线的移动设备、跨峡谷设施和危险区域，§c不会§r替代厂内高效率短距离导线。
 
 # Quest: tfru.q332n
 betterquesting.quest.7h4r4rVFS_m8cth130qScQ.name=小行星采矿火箭
-betterquesting.quest.7h4r4rVFS_m8cth130qScQ.desc=获取资源的全新方式！使用该机器构建小行星采矿火箭, 等级越高的火箭可以挖掘的矿物越硬, 运行速度越快的火箭挖掘和往返的速度越高
+betterquesting.quest.7h4r4rVFS_m8cth130qScQ.desc=§l§6小行星采矿火箭§r%n%n获取资源的全新方式！使用该机器构建小行星采矿火箭, 等级越高的火箭可以挖掘的矿物越硬, 运行速度越快的火箭挖掘和往返的速度越高
 
 # Quest: tfru.q412n
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.name=T5计算机
-betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.desc=平面晶体管已经缩到极限: 栅极越短漏电越多, 芯片空有频率却全在发热.%n%n把沟道立起来, 让栅极从三个方向包住它, 这就是鳍式场效应晶体管(FinFET). 漏电大幅减小, 晶体管也允许做得更薄.%n%n本节点解锁36v2系列: GT3660v2(256330 MFLOPS)、GT3680v2(305680)与GT3699v2(561300), 算力是36系列的2~3倍. 这一代的提升来自工艺而不是规模, 要改的是晶体管结构, 而不是把机器造得更大.
+betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.desc=§l§6T5计算机§r%n%n平面晶体管已经缩到极限: 栅极越短漏电越多, 芯片空有频率却全在发热.%n%n把沟道立起来, 让栅极从三个方向包住它, 这就是鳍式场效应晶体管(FinFET). 漏电大幅减小, 晶体管也允许做得更薄.%n%n本节点§a解锁§r36v2系列: GT3660v2(256330 MFLOPS)、GT3680v2(305680)与GT3699v2(561300), 算力是36系列的2~3倍. 这一代的提升来自工艺而不是规模, 要改的是晶体管结构, 而不是把机器造得更大.
 
 # Quest: tfru.q
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.name=模板任务
@@ -1214,11 +1214,11 @@ betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.desc=模板任务
 
 # Quest: tfru.q450n
 betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.name=商用托卡马克
-betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.desc=商用堆把实验堆的数据变成能并网的能源设施: 同一套磁笼, 但可以长时间稳定运行.%n%n结构是27x27x14的环, 磁场强度上限1000, 空转时每t要消耗8192 EU维持磁场, 充能上限1,073,741,824, 计算部件槽要接入8,192 Normal算力. 氘氚反应输出氦等离子体与中性物质, 氘与氦-3反应输出氦与中子, 还有烧4U氘氚的高功率配方可以多产中子.%n%n代价是氚的供应与维护: 氚增殖靶、燃料循环与更高温的等离子体是后续聚变电站的前提.
+betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.desc=§l§6商用托卡马克§r%n%n商用堆把实验堆的数据变成能并网的能源设施: 同一套磁笼, 但可以长时间稳定运行.%n%n结构是27x27x14的环, 磁场强度上限1000, 空转时每t要消耗8192 EU维持磁场, 充能上限1,073,741,824, 计算部件槽要接入8,192 Normal算力. 氘氚反应输出氦等离子体与中性物质, 氘与氦-3反应输出氦与中子, 还有烧4U氘氚的高功率配方可以多产中子.%n%n代价是氚的供应与维护: 氚增殖靶、燃料循环与更高温的等离子体是后续聚变电站的前提.
 
 # Quest: tfru.q446n
 betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.name=聚醚醚酮
-betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=性能最优秀的塑料之一，是后期不可或缺的重要材料，必须通过新式的优质催化体系来制作
+betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=§l§6聚醚醚酮§r%n%n性能最优秀的塑料之一，是后期不可或缺的重要材料，§e必须§r通过新式的优质催化体系来制作
 
 # Quest: tfru.q
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.name=模板任务
@@ -1230,7 +1230,7 @@ betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.desc=模板任务
 
 # Quest: tfru.q410n
 betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.name=电子显微镜
-betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.desc=光学显微镜的分辨率被光的波长锁死, 而刻蚀出的沟槽、蒸镀出的薄膜与晶体管之间的连线都比这更小, 你需要波长更短的"光".%n%n把钨丝加热到白炽让它发射电子, 再用磁透镜把电子束聚焦、偏转, 逐行扫过样品, 这就是电子显微镜: 外壳是不锈钢壁板、钛壁板与玻璃, 按投影仪摆放即可.%n%n用记录了研究监视器的USB右键它完成链接, 通入16-4096 EU/t后投入样品, 每件消耗4096 EU, 内部可缓存131072 EU. 它只推进项目中"电子显微镜观察若干个某物"这类任务, 后面的研究会大量用到它, 记得让它和研究台挨着放.
+betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.desc=§l§6电子显微镜§r%n%n光学显微镜的分辨率被光的波长锁死, 而刻蚀出的沟槽、蒸镀出的薄膜与晶体管之间的连线都比这更小, 你需要波长更短的"光".%n%n把钨丝加热到白炽让它发射电子, 再用磁透镜把电子束聚焦、偏转, 逐行扫过样品, 这就是电子显微镜: 外壳是不锈钢壁板、钛壁板与玻璃, 按投影仪摆放即可.%n%n用记录了研究监视器的USB§b右键§r它完成链接, 通入16-4096 EU/t后投入样品, 每件消耗4096 EU, 内部可缓存131072 EU. 它只推进项目中"电子显微镜观察若干个某物"这类任务, 后面的研究会大量用到它, 记得让它和研究台挨着放.
 
 # Quest: tfru.q417n
 betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.name=宇宙辐射研究
@@ -1238,7 +1238,7 @@ betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.desc=
 
 # Quest: tfru.q452n
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.name=商用激光聚变
-betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=工业靶室把实验靶室放大成核合成炉: 11x11x11, 72个聚焦阵列与8个脉冲储能模块, 脉冲上限约1,073,741,824 LU, 点火后只冷却4秒.%n%n除了氘氚与Li-6靶, 它还能烧铅、钽与石墨靶, 分别产出中子富集铋、亚稳态钽与高密度石墨烯前驱体; 铋超重靶配合α粒子, 在900,000,000 LU的脉冲下产出超重核素前驱体.%n%n这些中间体接的是后面的核材料链: 亚稳态钽与铂细线、Naquadah板组装成量子控制元件, 超重核素前驱体再与核素靶基底、亚稳态钽拼成Naquadria前驱体, 最后精炼成Nq_522粉.
+betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=§l§6商用激光聚变§r%n%n工业靶室把实验靶室放大成核合成炉: 11x11x11, 72个聚焦阵列与8个脉冲储能模块, 脉冲上限约1,073,741,824 LU, 点火后只冷却4秒.%n%n除了氘氚与Li-6靶, 它还能烧铅、钽与石墨靶, 分别产出中子富集铋、亚稳态钽与高密度石墨烯前驱体; 铋超重靶配合α粒子, 在900,000,000 LU的脉冲下产出超重核素前驱体.%n%n这些中间体接的是后面的核材料链: 亚稳态钽与铂细线、Naquadah板组装成量子控制元件, 超重核素前驱体再与核素靶基底、亚稳态钽拼成Naquadria前驱体, 最后精炼成Nq_522粉.
 
 # Quest: tfru.q
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.name=模板任务
@@ -1250,15 +1250,15 @@ betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.desc=反应并非不能发生, 只�
 
 # Quest: tfru.q421n
 betterquesting.quest.TedO8HnISEmv61EimBiirw.name=聚变系列
-betterquesting.quest.TedO8HnISEmv61EimBiirw.desc=恒星靠轻核聚变发光发热, 现在你要在自己的厂房里做同样的事, 而它会分成目标相反的两条路.%n%n托卡马克聚变堆用磁笼关住上亿度的等离子体: 运行时持续供应EU维持磁场, 氘氚循环输出氦等离子体与中性物质. 实验堆(Te)点火时间很短, 能量收支勉强打平, 主要价值是收集等离子体数据; 商用堆(T1)才能长时间稳定运行, 代价是对燃料供应与维护的苛刻要求.%n%n激光惯性约束聚变靶室用数百束激光在极短时间内压缩靶丸, 峰值脉冲取决于激光阵列与储能模块. 实验靶室(Te)验证压缩与诊断链, 工业靶室(T1)开始量产超重同位素、短寿命核素与人工元素, 后续的量子控制元件与Naquadria都由这条线提供.%n%n两条线最后都要做: 硅岩性质理论需要工业激光靶室, 计算机T7需要商用托卡马克.
+betterquesting.quest.TedO8HnISEmv61EimBiirw.desc=§l§6聚变系列§r%n%n恒星靠轻核聚变发光发热, 现在你要在自己的厂房里做同样的事, 而它会分成目标相反的两条路.%n%n托卡马克聚变堆用磁笼关住上亿度的等离子体: 运行时持续供应EU维持磁场, 氘氚循环输出氦等离子体与中性物质. 实验堆(Te)点火时间很短, 能量收支勉强打平, 主要价值是收集等离子体数据; 商用堆(T1)才能长时间稳定运行, 代价是对燃料供应与维护的苛刻要求.%n%n激光惯性约束聚变靶室用数百束激光在极短时间内压缩靶丸, 峰值脉冲取决于激光阵列与储能模块. 实验靶室(Te)验证压缩与诊断链, 工业靶室(T1)开始量产超重同位素、短寿命核素与人工元素, 后续的量子控制元件与Naquadria都由这条线提供.%n%n两条线最后都要做: 硅岩性质理论需要工业激光靶室, 计算机T7需要商用托卡马克.
 
 # Quest: tfru.q339n
 betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.name=石墨烯
-betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=通过改变原子排布制作的石墨烯与原来的石墨区别很大, 它具有良好的导热和导电性, 可以用于制作许多ev,iv的部件
+betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=§l§6石墨烯§r%n%n通过改变原子排布制作的石墨烯与原来的石墨区别很大, 它具有良好的导热和导电性, 可以用于制作许多ev,iv的部件
 
 # Quest: tfru.q451n
 betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.name=实验激光聚变
-betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=激光聚变走的是另一条路: 用14个聚焦阵列把LU压成脉冲, 在极短时间内打在靶丸上, 而不是持续加热.%n%n结构是7x7x7的靶室, 需要聚焦阵列、脉冲储能模块、靶丸注入器与产物收集器. 2个储能模块合计约16,777,216 LU的脉冲上限, 每次点火后要冷却12秒, 靶丸、流体与产物在点火时一次性结算.%n%n氘氚靶产出氦、氚与4个中子, Li-6靶产出氚、氦与1个中子, 实验靶室只把它们记成压缩与中子诊断数据. 数据交够之后才能做工业靶室.
+betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=§l§6实验激光聚变§r%n%n激光聚变走的是另一条路: 用14个聚焦阵列把LU压成脉冲, 在极短时间内打在靶丸上, 而不是持续加热.%n%n结构是7x7x7的靶室, 需要聚焦阵列、脉冲储能模块、靶丸注入器与产物收集器. 2个储能模块合计约16,777,216 LU的脉冲上限, 每次点火后要冷却12秒, 靶丸、流体与产物在点火时一次性结算.%n%n氘氚靶产出氦、氚与4个中子, Li-6靶产出氚、氦与1个中子, 实验靶室只把它们记成压缩与中子诊断数据. 数据交够之后才能做工业靶室.
 
 # Quest: tfru.q
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.name=模板任务
@@ -1274,11 +1274,11 @@ betterquesting.quest.Y0MiWgyUQMCrRkAC098dng.desc=模板任务
 
 # Quest: tfru.q373n
 betterquesting.quest.Y1W4MGSgQI2OkhU1Znuwqw.name=大型机器
-betterquesting.quest.Y1W4MGSgQI2OkhU1Znuwqw.desc=获得T5电路板之后, 你就可以制作iv传感器, 进而制作大型机器的控制器了. 它们将极大提高你的工作效率.
+betterquesting.quest.Y1W4MGSgQI2OkhU1Znuwqw.desc=§l§6大型机器§r%n%n获得T5电路板之后, 你就可以制作iv传感器, 进而制作大型机器的控制器了. 它们将极大提高你的工作效率.
 
 # Quest: tfru.q413n
 betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.name=微重力环境应用
-betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=微重力并非只有上天才能得到: 用双轴反向旋转的质量环不断改变重力矢量, 再用陀螺稳定锚抵消残余加速度, 地面也能得到长时间维持的准惯性加工区.%n%n离心式高屏蔽失重舱: 9x9x9外壳, 内部空间7x7x7, 需要8个反向旋转质量环、8个陀螺稳定锚、1个密闭舱门与1个能源接口, 控制器放在底层中央. 外壳同时提供高屏蔽, 持续通入2048 EU/t并起旋600 tick后, 舱内就开始提供微重力与高屏蔽能力.%n%n微重力晶体生长机必须放在这种环境里(或者搬到空间站上), 它是3x3x3的多方块. 结构破损会让起旋进度归零, 断电会让起旋进度倒退.
+betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=§l§6微重力环境应用§r%n%n微重力并非只有上天才能得到: 用双轴反向旋转的质量环不断改变重力矢量, 再用陀螺稳定锚抵消残余加速度, 地面也能得到长时间维持的准惯性加工区.%n%n离心式高屏蔽失重舱: 9x9x9外壳, 内部空间7x7x7, 需要8个反向旋转质量环、8个陀螺稳定锚、1个密闭舱门与1个能源接口, 控制器放在底层中央. 外壳同时提供高屏蔽, 持续通入2048 EU/t并起旋600 tick后, 舱内就开始提供微重力与高屏蔽能力.%n%n微重力晶体生长机§e必须§r放在这种环境里(或者搬到空间站上), 它是3x3x3的多方块. 结构破损会让起旋进度归零, 断电会让起旋进度倒退.
 
 # Quest: tfru.q418n
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.name=硅岩性质研究
@@ -1290,7 +1290,7 @@ betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.desc=模板任务
 
 # Quest: tfru.q449n
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.name=实验托卡马克
-betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=把上亿度的等离子体关进磁笼, 这是把恒星的燃烧方式搬进厂房的第一步.%n%n结构是7层高的环形磁笼: 磁场线圈、磁导体、磁壁、等离子体管道、冷却泵与能源接口都要齐全, 环中央的计算部件槽需要接入算力, 运行时要求1,024 Normal算力, 算力不足会让磁场强度持续下降.%n%n点火先用LU给等离子体充能, 再用EU维持磁场: 磁场强度上限400, 充能上限16,777,216. 氘氚反应产出中子诊断数据, 氘氘反应产出等离子体数据. 实验堆点火时间很短, 能量收支只是勉强打平, 它的任务是交出这两种数据, 而不是发电.
+betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=§l§6实验托卡马克§r%n%n把上亿度的等离子体关进磁笼, 这是把恒星的燃烧方式搬进厂房的第一步.%n%n结构是7层高的环形磁笼: 磁场线圈、磁导体、磁壁、等离子体管道、冷却泵与能源接口都要齐全, 环中央的计算部件槽需要接入算力, 运行时要求1,024 Normal算力, 算力不足会让磁场强度持续下降.%n%n点火先用LU给等离子体充能, 再用EU维持磁场: 磁场强度上限400, 充能上限16,777,216. 氘氚反应产出中子诊断数据, 氘氘反应产出等离子体数据. 实验堆点火时间很短, 能量收支只是勉强打平, 它的任务是交出这两种数据, 而不是发电.
 
 # Quest: tfru.q414n
 betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.name=微重力蚀刻
@@ -1302,19 +1302,19 @@ betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.desc=模板任务
 
 # Quest: tfru.q340n
 betterquesting.quest.ewBwp_KjSle20Lt94olfVw.name=高新电路
-betterquesting.quest.ewBwp_KjSle20Lt94olfVw.desc=你终于能制作高新科技电子电路, 用它制作新一批机器吧
+betterquesting.quest.ewBwp_KjSle20Lt94olfVw.desc=§l§6高新电路§r%n%n你终于能制作高新科技电子电路, 用它制作新一批机器吧
 
 # Quest: tfru.q335n
 betterquesting.quest.hINTTUTxQKyNzfVlve3Arw.name=高能发电
-betterquesting.quest.hINTTUTxQKyNzfVlve3Arw.desc=获得了大型涡轮后, 你应该有足够的能力产生IV等级的旋转能了, 使用这些发电机可以将它们转换为更加通用的电能. 大型发电机的电压可能看起来不高, 但它们具有16A的吞吐量, 这是消化超频模式下的涡轮的最好方法. %n%n同时, 推荐你使用储能变电站来对你的工厂电力进行管理, 详见能源任务线
+betterquesting.quest.hINTTUTxQKyNzfVlve3Arw.desc=§l§6高能发电§r%n%n获得了大型涡轮后, 你应该有足够的能力产生IV等级的旋转能了, 使用这些发电机可以将它们转换为更加通用的电能. 大型发电机的电压可能看起来不高, 但它们具有16A的吞吐量, 这是消化超频模式下的涡轮的最好方法. %n%n同时, 推荐你使用储能变电站来对你的工厂电力进行管理, 详见能源任务线
 
 # Quest: tfru.q341n
 betterquesting.quest.hYrcJfWTRf6sbUWxJhGK-w.name=纳米钛酸钡
-betterquesting.quest.hYrcJfWTRf6sbUWxJhGK-w.desc=纳米钛酸钡陶瓷, 具有优良的介电常数和低介电损耗, 可以进一步提高不同部分的绝缘性能, 后面你会经常见到它的
+betterquesting.quest.hYrcJfWTRf6sbUWxJhGK-w.desc=§l§6纳米钛酸钡§r%n%n纳米钛酸钡陶瓷, 具有优良的介电常数和低介电损耗, 可以进一步提高不同部分的绝缘性能, 后面你会经常见到它的
 
 # Quest: tfru.q338n
 betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.name=超声震荡
-betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.desc=利用压电陶瓷产生超声波, 具有许多独特的用途, 是你制作石墨烯的必经之路
+betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.desc=§l§6超声震荡§r%n%n利用压电陶瓷产生超声波, 具有许多独特的用途, 是你制作石墨烯的必经之路
 
 # Quest: tfru.q415n
 betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.name=微重力组装机
@@ -1334,7 +1334,7 @@ betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.desc=模板任务
 
 # Quest: tfru.q416n
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.name=T6计算机
-betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.desc=地面上的重力会在熔体里造成对流, 掺杂被搅乱, 杂质会沉降, 晶圆很难长到位.%n%n高纯MoO2单晶只能由微重力晶体生长机生产: 用8份分析纯钼, 配合氪、氙或氡与氧气生长纯MoO2单晶, 再切成T2晶圆. 普通结晶炉只能出T1晶圆, CPU T6与内存T6必须使用T2晶圆.%n%n本节点解锁36v3系列: GT3660v3(453110 MFLOPS)、GT3680v3(533120)与GT3699v3(1100230), 单台算力突破百万.
+betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.desc=§l§6T6计算机§r%n%n地面上的重力会在熔体里造成对流, 掺杂被搅乱, 杂质会沉降, 晶圆很难长到位.%n%n高纯MoO2单晶只能由微重力晶体生长机生产: 用8份分析纯钼, 配合氪、氙或氡与氧气生长纯MoO2单晶, 再切成T2晶圆. 普通结晶炉只能出T1晶圆, CPU T6与内存T6§e必须§r使用T2晶圆.%n%n本节点§a解锁§r36v3系列: GT3660v3(453110 MFLOPS)、GT3680v3(533120)与GT3699v3(1100230), 单台算力突破百万.
 
 # Quest: tfru.q
 betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.name=模板任务
@@ -1342,7 +1342,7 @@ betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.desc=模板任务
 
 # Quest: tfru.q378n
 betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.name=究极电子电路
-betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=在体积很小的情况下拥有很高的算力, 可以用于制作晶体电路，这是原生gt6最终极的用途特化的电路，用于一些特殊的用途.
+betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=§l§6究极电子电路§r%n%n在体积很小的情况下拥有很高的算力, 可以用于制作晶体电路，这是原生gt6最终极的用途特化的电路，用于一些特殊的用途.
 
 # Quest: tfru.q
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.name=模板任务
@@ -1350,7 +1350,7 @@ betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.desc=模板任务
 
 # Quest: tfru.q420n
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.name=T7计算机
-betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=晶体管已经小到接近物理极限, 这一代的提升靠层间堆叠, 而不是把栅极做得更小.%n%n先由EDA把GT3699v3(或GT3699v4)与对应研究数据做成层间掩模版, 再经掩膜对准、显影、烘烤、掺杂、检测与激光切割得到层间互连, 最后把CPU核心、基板与互连层一起组装起来.%n%n本节点解锁7台计算机: GT3660v4(806320 MFLOPS)、GT3680v4(911310)、GT3699v4(1830770), 以及用层间互连T1/T2配合v3核心的e系列GT3680v3e(939090)、GT3699v3e(1566570)、GT3680v4e(1025630)与GT3699v4e(2285670).
+betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=§l§6T7计算机§r%n%n晶体管已经小到接近物理极限, 这一代的提升靠层间堆叠, 而不是把栅极做得更小.%n%n先由EDA把GT3699v3(或GT3699v4)与对应研究数据做成层间掩模版, 再经掩膜对准、显影、烘烤、掺杂、检测与激光切割得到层间互连, 最后把CPU核心、基板与互连层一起组装起来.%n%n本节点§a解锁§r7台计算机: GT3660v4(806320 MFLOPS)、GT3680v4(911310)、GT3699v4(1830770), 以及用层间互连T1/T2配合v3核心的e系列GT3680v3e(939090)、GT3699v3e(1566570)、GT3680v4e(1025630)与GT3699v4e(2285670).
 
 
 ## Quest Line: tfru.l5n
@@ -1359,11 +1359,11 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.desc=科学的尺度终于深入
 
 # Quest: tfru.q447n
 betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.name=量子通信
-betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=经过对硅岩的深入研究，我们发现他在量子领域有着极度特殊的性质，将它与智金分别置于量子通信桥两端，可以将量子通信的成功率由几乎不可能变为约30%%的成功率，推测与杂质干扰关系很大，进一步提高纯度可能能继续使成功率上升。代价是硅岩和智金都会被消耗，转而产生一种奇特的新物质……
+betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=§l§6量子通信§r%n%n经过对硅岩的深入研究，我们发现他在量子领域有着极度特殊的性质，将它与智金分别置于量子通信桥两端，可以将量子通信的成功率由几乎不可能变为约30%%的成功率，推测与杂质干扰关系很大，进一步提高纯度可能能继续使成功率上升。代价是硅岩和智金都会被消耗，转而产生一种奇特的新物质……
 
 # Quest: tfru.q435n
 betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=零点物质生成
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=§l§6零点物质生成§r%n%n把零点能量重新组织成物质，建立从能量直接制造原子、同位素、材料、复杂分子和特殊晶体的工业体系。%n%n本节点要求137,438,953,472 QU、536,870,912 Quantum算力、134,217,728 Spacetime算力和2,048次填料校准。%n%n完成后打印零点物质生成研究数据，并§a解锁§r时空计算阵列（T2）。更低阶的表征设备只能覆盖局部，T2阵列才开始具备处理完整物质结构所需的时空计算能力。
 
 # Quest: tfru.q419n
 betterquesting.quest.8z802vhfQte26KVHvwm_pg.name=镜银应用
@@ -1371,23 +1371,23 @@ betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=量子通信产出了第一批�
 
 # Quest: tfru.q437n
 betterquesting.quest.9636fE62Tumxo946gsOSTg.name=无尽
-betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=
+betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=§l§6无尽§r%n%n能源可以无限，物质可以从场中生成，信息可以被计算，那么最后还剩下什么限制？答案是物质本身。%n%n无尽物质不是无限金属，而是能够在不依赖外部资源输入的条件下维持自身结构，并无限延伸可制造状态空间的终极存在。%n%n本节点要求4,398,046,511,104 QU、274,877,906,944 TU，并同时满足Normal、Quantum与Spacetime三类算力，以及8,192次填料、识别与电流控制校准。完成无尽研究数据后，资源、能量、制造、物质与信息才真正全部获得自由。
 
 # Quest: tfru.q426n
-betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=有机量子处理
-betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=有机量子处理
+betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=
+betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=
 
 # Quest: tfr.quest215.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium+
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=Dr+
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=§l§6Draconium+§r%n%nDr+
 
 # Quest: tfr.quest153.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.name=物质拆解
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.desc=物质制造器把元素材料拆成带电物质与中性物质，数量由材料的质子数和中子数决定。用它可以把已有元素转化成可用于复制的质子和中子流体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.desc=§l§6物质拆解§r%n%n物质制造器把元素材料拆成带电物质与中性物质，数量由材料的质子数和中子数决定。用它可以把已有元素转化成可用于复制的质子和中子流体。
 
 # Quest: tfr.quest630.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.name=德拉克纳星
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=位于邻近星系的德拉克纳星蕴藏着龙元素这一珍贵元素, 看来是要去一趟了.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=§l§6德拉克纳星§r%n%n位于邻近星系的德拉克纳星蕴藏着龙元素这一珍贵元素, 看来是要去一趟了.
 
 # Quest: tfr.quest667.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.name=分子扫描
@@ -1403,23 +1403,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=
 
 # Quest: tfru.q428n
 betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.name=跃迁理论
-betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=
+betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=§l§6跃迁理论§r%n%n跃迁的统一规律是：把可控自由度从电子能级逐级放大到原子、物质状态、宏观物体，最后是空间本身。%n%n本节点要求268,435,456 QU、4,194,304 TU、2,097,152 Quantum算力和768次识别校准，完成后打印跃迁理论研究数据。它不直接§a解锁§r飞船，但会为远距离传送、空间站与后续跨星航行建立理论条件。
 
 # Quest: tfru.q432n
 betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=强力物质理论
-betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=
+betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=§l§6强力物质理论§r%n%n时空计算让约束场的尺度与演化第一次可以被描述。%n%n以刻金作为稳定的亚量子结构基准，在亚量子干涉仪中用中子辐照分析纯铀-238，分别测量核束缚响应和核尺度约束响应。两类记录各提交8份，并结合Quantum与Spacetime算力建立强相互作用约束模型。%n%n本节点只完成材料理论，不直接制造强力物质；完成理论后才会开放紧接的强力物质生产。
 
 # Quest: tfru.q433n
 betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=零点场论
-betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=
+betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=§l§6零点场论§r%n%n真空并非真正意义上的空无。%n%n研究真空涨落、零点能、场、真空结构、虚粒子与真空极化，完成8,589,934,592 QU、134,217,728 Quantum算力、8,388,608 Spacetime算力与1,536次识别校准。完成后打印零点场论研究数据。%n%n此时研究对象已经从物质转向物质存在的背景，但还需要专门的真空结构与能量提取设施，才能把理论变成可运行的工程。
 
 # Quest: tfru.q383n
 betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=纳米制造机
-betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.desc=量子操作最简单的应用是直接改变原子间的微观结构. 利用它你可以制造出独特的新纳米材料, 也可以直接制作一些之前难以制作的纳米材料.
+betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.desc=§l§6纳米制造机§r%n%n量子操作最简单的应用是直接改变原子间的微观结构. 利用它你可以制造出独特的新纳米材料, 也可以直接制作一些之前难以制作的纳米材料.
 
 # Quest: tfru.q422n
-betterquesting.quest.GzYmF_lITAW1SXwheYXisA.name=镜银量子化
-betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=镜银能保存量子关系, 但那些关系还是被动的, 量子化就是把它变成可以被外部驱动的自由度.%n%n本节点解锁镜银量子化炉与量金合成腔. 量子化炉把镜银与绝对纯核心做成两种量金场部件: 量金驱动模块(镜银板, 8份绝对纯智金, 4份绝对纯Nq_522, LuV发射器)与量金晶格稳定器(镜银箔, 4份绝对纯Nq_522, 1块量子稳定衬底, Nq_522细线). 这两种部件不是可搬运的材料, 只作为合成腔内部的量子化场存在, 所以没有"量子化镜银"这种物品.%n%n量金合成腔是3x3x3: 4个量金驱动模块、1个量金晶格稳定器、8块量子稳定衬底、1个纠缠信道模块与10面相干腔壁, 再投入镜银板、8份Nq_522小撮粉、16个智金粒与8份绝对纯智金, 才能产出量金锭. 量金只有这里能产, 得先把它跑通, 后面才有东西可以研究.
+betterquesting.quest.GzYmF_lITAW1SXwheYXisA.name=量子无线输电
+betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=§l§6量子无线输电§r%n%n量子通信证明了纠缠信道可以在不搬运实体导体的前提下保存关联。把镜银、绝对纯智金与绝对纯Nq_522组织成量子无线能量枢纽，就可以在目标区块已加载时跨距离、跨维度传输EU、RU、LU与QU，并保持原始能量类型。%n%n本节点§a解锁§r量子无线能量枢纽。它§c不会§r把能量转换成其他类型；距离§c不会§r带来传输衰减，但接收端区块§e必须§r加载，发送端仍要承担建立和维护量子信道的能源成本，因此适合连接分散的超大型设施，而不是取代厂内普通导线。
 
 # Quest: tfru.q325n
 betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.name=量子通信
@@ -1427,71 +1427,71 @@ betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.desc=经过对硅岩的深入研究,
 
 # Quest: tfru.q381n
 betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.name=蓝宝石晶体处理器
-betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=蓝宝石制成的晶体处理器，可以助你走入量子的世界.
+betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=§l§6蓝宝石晶体处理器§r%n%n蓝宝石制成的晶体处理器，可以助你走入量子的世界.
 
 # Quest: tfru.q379n
 betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.name=晶体处理器电路板
-betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.desc=使用高算力精确控制晶体电路的工作，激发它们产生独特而实用的性质.
+betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.desc=§l§6晶体处理器电路板§r%n%n使用高算力精确控制晶体电路的工作，激发它们产生独特而实用的性质.
 
 # Quest: tfru.q456n
 betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.name=量子有机生产
-betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=量子观测让你第一次读到了分子的“结构”，而量子有机生产把这份结构直接变成产物。用 GT6 分子扫描仪给目标材料写一根 T3 数据棒，把它放进 30083 的特殊槽；机器不会消耗数据棒，只会按数据棒里的材料 ID 消耗 QU 与量子纯粉，重建扫描到的有机材料。%n%n30083 是 3×3×4 多方块：22 面相干腔壁、4 个量金驱动模块、1 个量金晶格稳定器、4 块量子稳定衬底和 1 个纠缠信道模块；底层留出 QU 能源端口与物品/流体端口，顶层中央放算力部件。运行需要 65,536 Normal 算力/t，能源端口只接受 QU。%n%n原料统一使用量子纯粉：碳、氮、硫是基础，含氯、氟或硅的目标会额外消耗对应的量子纯氯/氟/硅粉。首批白名单包括 PVC、环氧树脂、硅橡胶、特氟龙、PEEK、PMMA、DNQ/PMMA 光刻胶与 PFSA。数据棒指向白名单外材料时不会启动。
+betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=§l§6量子有机生产§r%n%n量子观测让你第一次读到了分子的“结构”，而量子有机生产把这份结构直接变成产物。用 GT6 分子扫描仪给目标材料写一根 T3 数据棒，把它放进量子有机生产单元的特殊槽；机器§c不会§r消耗数据棒，只会按数据棒里的材料 ID 消耗 QU 与量子纯粉，重建扫描到的有机材料。%n%n量子有机生产单元是 3×3×4 多方块：22 面相干腔壁、4 个量金驱动模块、1 个量金晶格稳定器、4 块量子稳定衬底和 1 个纠缠信道模块；底层留出 QU 能源端口与物品/流体端口，顶层中央放算力部件。运行需要 65,536 Normal 算力/t，能源端口只接受 QU。%n%n原料统一使用量子纯粉：碳、氮、硫是基础，含氯、氟或硅的目标会额外消耗对应的量子纯氯/氟/硅粉。首批白名单包括 PVC、环氧树脂、硅橡胶、特氟龙、PEEK、PMMA、DNQ/PMMA 光刻胶与 PFSA。数据棒指向白名单外材料时§c不会§r启动。
 
 # Quest: tfru.q434n
 betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=零点能量生成
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=§l§6零点能量生成§r%n%n从真空中提取能量需要极复杂的场稳定与量子控制，需要镜银、量金、刻金与超级计算共同维持约束。%n%n本节点要求34,359,738,368 QU、536,870,912 Quantum算力、33,554,432 Spacetime算力与2,048次电流控制校准。%n%n零点能并不是免费电力：能量来源近乎无限，真正的上限仍然是控制能力、场稳定性与散热。完成后打印零点能量生成研究数据。
 
 # Quest: tfru.q454n
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=量金应用
-betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=
+betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=§l§6量金应用§r%n%n镜银保存量子关系，量金则把这种关系变成宏观可操作的工程对象。%n%n先由镜银量子化炉试制首锭量金，再提交1锭量金和4份Nq_522小撮粉，完成16,777,216 QU、68,719,476,736 Normal算力、512次电流控制与384次识别校准。%n%n研究完成后§a解锁§r量金合成腔、量子观测塔和量子态分析器。合成腔继续负责批量生产量金；只有先把第一锭样品跑通，后面的量子观测、量子计算与结构研究才有材料基础。
 
 # Quest: tfru.q430n
-betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=量子计算微型化
-betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=量子计算T2
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=§l§6量子计算T2§r%n%n把亚原子观测得到的结构响应变成可容错控制的逻辑量子比特。%n%n量子计算阵列（T2）以三组独立算力部件同时完成编码、纠错与读出，使纠错开销第一次不再吞掉全部量子收益。%n%n本节点需要1,073,741,824 QU、4,194,304 Quantum算力、512次电流控制、256次亚量子结构分析，并投入16个量子控制元件和16份绝对纯Nq_522粉。完成后打印量子计算T2研究数据。
 
 # Quest: tfru.q431n
 betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=强力物质生产
-betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=
+betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=§l§6强力物质生产§r%n%n完成强力物质理论后，可以把核束缚模型用于工业生产。%n%n打印强力物质生产研究数据并录入研究数据库，在研究装配机制作强力物质合成炉、核尺度稳定器、强力物质约束环和亚量子束流接口。%n%n用投影器搭建17×13×17的合成炉，分别接入QU与NU，并在控制器斜上方的两个算力槽提供至少262,144 Quantum与1,024 Spacetime。每批投入2锭刻金、4份Naquadria粉、8份绝对纯智金粉和8份绝对纯Nq_522粉；先注入8,388,608 NU，再以1,048,576 QU/t运行7,200刻，产出2锭强力物质。
 
 # Quest: tfru.q430n
-betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=量子计算微型化
-betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=时空计算
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=§l§6时空计算§r%n%n刻金把可控自由度推进到量子内部结构。%n%n以此为基础，把场演化、尺度变换与因果约束纳入统一计算模型，建造能够处理时空变量的计算阵列。%n%n本节点需要2,147,483,648 QU、16,777,216 Quantum算力和1,024次电流控制校准；完成后打印时空计算研究数据并§a解锁§r时空计算阵列（T1）。时空计算是强力物质理论、零点场论以及后续零点工程的主线算力基础。
 
 # Quest: tfru.q427n
 betterquesting.quest.YXeMplYQRB2y2975mf9nKA.name=量子结构理论
-betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=
+betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=§l§6量子结构理论§r%n%n亚量子干涉数据稳定出现了六类不同夸克响应，说明量子并不是不可再分的终点。%n%n本节点同时需要量子有机生产与亚原子观测：前者提供把分子结构写入物质的工艺，后者提供可重复读出亚量子结构的仪器。提交六类夸克证据、512次亚量子结构分析、536,870,912 QU和4,194,304 Quantum算力后，打印量子结构理论研究数据并§a解锁§r夸克耦联器。
 
 # Quest: tfru.q429n
-betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=刻金性质应用
-betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=
+betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=刻金性质
+betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=§l§6刻金性质§r%n%n已经能合成刻金，并不代表已经知道它能怎样使用。%n%n在亚量子干涉仪中制备基准刻痕试样，撤去样品维持场后重新读出，再定点改写并施加受控扰动，复查相邻刻痕。向研究台提交结构保持、寻址改写与局域隔离三份记录，并把最终试样交给电子显微镜复核。%n%n本节点需要1,073,741,824 QU、8,388,608 Quantum算力和1,024次电流控制校准，完成后打印刻金性质研究数据。撤去的是样品维持场，仪器仍需能源与算力。
 
 # Quest: tfru.q425n
 betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=量子计算
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=§l§6量子计算§r%n%n真正意义上的量子计算终于实现，但初代机仍有严重的退相干、高错误率、散热和量子纠错开销。%n%n本节点需要134,217,728 QU、134,217,728 CU、137,438,953,472 Normal算力，并完成768次电流控制、512次识别校准。完成后打印量子计算T1研究数据并§a解锁§r量子计算阵列（T1）。它是新的计算范式，不代表所有任务都会比经典计算机更快。
 
 # Quest: tfru.q455n
 betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.name=量子元素制造
-betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=
+betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=§l§6量子元素制造§r%n%n在量子层面直接编排核子与电子的排布，按需合成元素与同位素，包括自然界中不存在的核素。%n%n本节点要求67,108,864 QU、16,777,216 NU、524,288 Quantum算力、512次识别校准，并投入32个中子和16份激光聚变中子数据。%n%n完成后打印量子元素制造研究数据，开放GT6中的元素制造机器与人工元素配方。它从量金应用分支，不需要等待量子计算T1。
 
 # Quest: tfru.q424n
 betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.name=量子观测
-betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=知道一个系统, 和对系统做测量, 完全是两回事: 测量本身就会破坏被测的量子态, 没有这一环, 量子设备连自己算错了都不会知道.%n%n量子观测塔是3x3x5的多方块, 运行需要65,536 Normal算力/t: 投入量金板、镜银箔与绝对纯的智金、Nq_522, 或者用读出线圈走一次便宜的去相干校准, 就能换回量子观测数据.%n%n观测数据不能直接用于研究, 要送进量子态分析器: 它每20 tick消耗1份观测数据与65,536 Normal算力, 把进度推给当前项目的数据分析任务. 量子计算要的控制与纠错数据就出自这里.
+betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=§l§6量子观测§r%n%n知道一个系统, 和对系统做测量, 完全是两回事: 测量本身就会破坏被测的量子态, 没有这一环, 量子设备连自己算错了都§c不会§r知道.%n%n量子观测塔是3x3x5的多方块, 运行需要65,536 Normal算力/t: 投入量金板、镜银箔与绝对纯的智金、Nq_522, 或者用读出线圈走一次便宜的去相干校准, 就能换回量子观测数据.%n%n观测数据§c不能§r直接用于研究, 要送进量子态分析器: 它每20 tick消耗1份观测数据与65,536 Normal算力, 把进度推给当前项目的数据分析任务. 量子计算要的控制与纠错数据就出自这里.
 
 # Quest: tfru.q430n
 betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=量子计算微型化
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=§l§6量子计算微型化§r%n%n初代量子计算机巨大、脆弱且昂贵。经过集成化、模块化、小型化和工程化，量子计算从科研设备变成工业基础设施。%n%n本节点需要2,147,483,648 QU、16,777,216 Quantum算力、1,024次电流控制和768次填料校准，完成后打印微型量子计算研究数据并§a解锁§r量子计算阵列（T4）、量子算力中心以及本地量子计算部件（T1至T4）。%n%n该节点只是刻金性质之后的便捷部署支线，不是时空计算或强力物质主线的前置。
 
 # Quest: tfru.q422n
 betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=镜银量子化
-betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=镜银能保存量子关系, 但那些关系还是被动的, 量子化就是把它变成可以被外部驱动的自由度.%n%n本节点解锁镜银量子化炉与量金合成腔. 量子化炉把镜银与绝对纯核心做成两种量金场部件: 量金驱动模块(镜银板, 8份绝对纯智金, 4份绝对纯Nq_522, LuV发射器)与量金晶格稳定器(镜银箔, 4份绝对纯Nq_522, 1块量子稳定衬底, Nq_522细线). 这两种部件不是可搬运的材料, 只作为合成腔内部的量子化场存在, 所以没有"量子化镜银"这种物品.%n%n量金合成腔是3x3x3: 4个量金驱动模块、1个量金晶格稳定器、8块量子稳定衬底、1个纠缠信道模块与10面相干腔壁, 再投入镜银板、8份Nq_522小撮粉、16个智金粒与8份绝对纯智金, 才能产出量金锭. 量金只有这里能产, 得先把它跑通, 后面才有东西可以研究.
+betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=§l§6镜银量子化§r%n%n镜银能保存量子关系, 但那些关系还是被动的, 量子化就是把它变成可以被外部驱动的自由度.%n%n本节点§a解锁§r镜银量子化炉与量金合成腔. 量子化炉把镜银与绝对纯核心做成两种量金场部件: 量金驱动模块(镜银板, 8份绝对纯智金, 4份绝对纯Nq_522, LuV发射器)与量金晶格稳定器(镜银箔, 4份绝对纯Nq_522, 1块量子稳定衬底, Nq_522细线). 这两种部件不是可搬运的材料, 只作为合成腔内部的量子化场存在, 所以没有"量子化镜银"这种物品.%n%n量金合成腔是3x3x3: 4个量金驱动模块、1个量金晶格稳定器、8块量子稳定衬底、1个纠缠信道模块与10面相干腔壁, 再投入镜银板、8份Nq_522小撮粉、16个智金粒与8份绝对纯智金, 才能产出量金锭. 量金只有这里能产, 得先把它跑通, 后面才有东西可以研究.
 
 # Quest: tfru.q427n
-betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.name=量子结构理论
-betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=
+betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.name=亚原子观测
+betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=§l§6亚原子观测§r%n%n量子计算与跃迁实验暴露出原子内部更细小的响应。%n%n建立亚量子干涉和结构解析所需的观测标准，把§c无法§r直接看见的自由度转换成可重复分析的实验数据。%n%n本节点需要536,870,912 QU、4,194,304 Quantum算力、512次识别和128次数据分析，完成后打印亚原子观测研究数据并§a解锁§r亚量子干涉仪与亚量子结构解析站。它是量子结构理论的两个前置之一。
 
 # Quest: tfru.q436n
 betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=科魔统一理论
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=§l§6科魔统一理论§r%n%n科学描述规则，工程利用规则，而所谓魔法只是直接操作现实底层自由度的一种技术。%n%n本节点要求549,755,813,888 QU、34,359,738,368 TU、2,147,483,648 Quantum算力、2,147,483,648 Spacetime算力，并完成4,096次识别与4,096次电流控制校准。%n%n完成后打印科魔统一理论研究数据，开始研究规则编译器、因果控制器、现实场发生器、概念稳定器和物理规则接口。
 
 
 ## Quest Line: tfru.l6n
@@ -4129,11 +4129,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=能量与龙力相融合, 可�
 
 # Quest: tfru.q251n
 betterquesting.quest.0paHItLkRe2R_btwK5rn6Q.name=大蒸汽涡轮
-betterquesting.quest.0paHItLkRe2R_btwK5rn6Q.desc=拥有探伤仪后你可以构建安全稳定的涡轮机, 经过探伤的涡轮不会再突然损坏爆炸, 但开始工作后由于气流冲击等原因会磨损, 回收时需要重新制作. %n尽管标记了磨损, 它仍会运转相当长的时间, 当涡轮即将损坏时可以抽出涡轮进行更换，如果彻底损坏则会强制关机，需要用软锤重启. 除此之外，只有强制关机状态下可以抽出涡轮，方便进行自动化.%n%n涡轮运转中并不会明显损坏, 因此回收是没有损耗的%n%n普通模式下涡轮机会输出(基础输出)*涡轮功率系数 RU/A * 1A/t的功率, 但功率不会超过面板功率的两倍. %n%n可以使用螺丝刀开启超频模式, 此模式下涡轮耐久将会以8倍速损耗, 但会输出(功率系数整数部分)A的RU, 小数部分作为电压提升分散到电流中. %n%n涡轮耐久是使用n RU*h表示的, 代表涡轮在m RU功率下可以工作n/m小时. %n%n你可以灵活使用NEI的正则表达式搜索模式快速找到你需要的高功率或/且高耐久的涡轮.
+betterquesting.quest.0paHItLkRe2R_btwK5rn6Q.desc=§l§6大蒸汽涡轮§r%n%n拥有探伤仪后你可以构建安全稳定的涡轮机, 经过探伤的涡轮§c不会§r再突然损坏爆炸, 但开始工作后由于气流冲击等原因会磨损, 回收时需要重新制作. %n尽管标记了磨损, 它仍会运转相当长的时间, 当涡轮即将损坏时可以抽出涡轮进行更换，如果彻底损坏则会强制关机，需要用软锤重启. 除此之外，只有强制关机状态下可以抽出涡轮，方便进行自动化.%n%n涡轮运转中并§c不会§r明显损坏, 因此回收是没有损耗的%n%n普通模式下涡轮机会输出(基础输出)*涡轮功率系数 RU/A * 1A/t的功率, 但功率§c不会§r超过面板功率的两倍. %n%n可以使用螺丝刀开启超频模式, 此模式下涡轮耐久将会以8倍速损耗, 但会输出(功率系数整数部分)A的RU, 小数部分作为电压提升分散到电流中. %n%n涡轮耐久是使用n RU*h表示的, 代表涡轮在m RU功率下可以工作n/m小时. %n%n你可以灵活使用NEI的正则表达式搜索模式快速找到你需要的高功率或/且高耐久的涡轮.
 
 # Quest: tfru.q325n
 betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.name=量子通信
-betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.desc=经过对硅岩的深入研究, 你发现它在量子领域有着极度特殊的性质: 把它和智金分别放在两台量子通信中继器的两端, 量子通信的成功率就从几乎不可能变成约30%%.%n%n用螺丝刀依次右键两台同维度的中继器完成配对. 主端消耗4份分析纯智金并提供8,192 EU/t, 另一端消耗4份分析纯Nq_522并提供8,192 LU/t, 一轮校准需要3,600 tick, 完成后主端产出1锭镜银并把65,536 QU输出到顶部, 研究任务要求的1,048,576 QU需要多轮累计.%n%n代价是硅岩和智金都会被消耗, 转而产生那种奇特的新物质——镜银. 这是你第一次能自己生产QU, 也是整条量子主线的入口.
+betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.desc=§l§6量子通信§r%n%n经过对硅岩的深入研究, 你发现它在量子领域有着极度特殊的性质: 把它和智金分别放在两台量子通信中继器的两端, 量子通信的成功率就从几乎不可能变成约30%%.%n%n用螺丝刀依次§b右键§r两台同维度的中继器完成配对. 主端消耗4份分析纯智金并提供8,192 EU/t, 另一端消耗4份分析纯Nq_522并提供8,192 LU/t, 一轮校准需要3,600 tick, 完成后主端产出1锭镜银并把65,536 QU输出到顶部, 研究任务要求的1,048,576 QU需要多轮累计.%n%n代价是硅岩和智金都会被消耗, 转而产生那种奇特的新物质——镜银. 这是你第一次能自己生产QU, 也是整条量子主线的入口.
 
 # Quest: tfru.q402n
 betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.name=扩展内燃机
@@ -4329,7 +4329,7 @@ betterquesting.quest.C6MzlH35TdCL_wL4_v9EXg.desc=彻底解决你的水资源焦�
 
 # Quest: tfru.q252n
 betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.name=大燃气涡轮
-betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.desc=尽管不推荐, 石化燃料可能仍然是你的最爱, 涡轮的具体规则请参考蒸汽涡轮任务, 燃气涡轮需要额外的压气和燃烧部分因而更重一些, 建议制作完整个涡轮再进行探伤. %n%n不推荐的原因? 多方块燃气涡轮功率很高, 你家的产线很可能无法供给如此巨量的燃气用于发电, 这不是一个可持续的选择. 锅炉爆炸问题请参考上一章的多方块锅炉任务.
+betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.desc=§l§6大燃气涡轮§r%n%n尽管不推荐, 石化燃料可能仍然是你的最爱, 涡轮的具体规则请参考蒸汽涡轮任务, 燃气涡轮需要额外的压气和燃烧部分因而更重一些, §e建议§r制作完整个涡轮再进行探伤. %n%n不推荐的原因? 多方块燃气涡轮功率很高, 你家的产线很可能§c无法§r供给如此巨量的燃气用于发电, 这不是一个可持续的选择. 锅炉爆炸问题请参考上一章的多方块锅炉任务.
 
 # Quest: tfru.q256n
 betterquesting.quest.NdfPD5zOTQef23TNim7dOw.name=燃料电池
@@ -4361,7 +4361,7 @@ betterquesting.quest.ikKXtshCTaqFGjDJNXtoBg.desc=使用它可以将线或羊毛�
 
 # Quest: tfru.q334n
 betterquesting.quest.j7PnI1rISTWVsWXK-LeaUQ.name=火箭, 发射！
-betterquesting.quest.j7PnI1rISTWVsWXK-LeaUQ.desc=你需要火箭发射塔才能发射火箭, 将勘测塔获得的U盘右键发射塔, 或通过物流方块放入发射塔均可, 等读取完毕后用放大镜右键可以看到当前目标小行星, 之后放入采矿火箭即可发射. 火箭任务期间需要保持供电, 否则火箭可能找不到目标或者丢失. 等火箭执行任务完毕后, 火箭将以用过的形式返还, 同时输出挖掘到的物品, 你可以使用任意物流手段将这些物品提取出来. %n%n记得找个合适的观众席观看火箭发射!
+betterquesting.quest.j7PnI1rISTWVsWXK-LeaUQ.desc=§l§6火箭, 发射！§r%n%n你需要火箭发射塔才能发射火箭, 将勘测塔获得的U盘§b右键§r发射塔, 或通过物流方块放入发射塔均可, 等读取完毕后用放大镜§b右键§r可以看到当前目标小行星, 之后放入采矿火箭即可发射. 火箭任务期间需要保持供电, 否则火箭可能找不到目标或者丢失. 等火箭执行任务完毕后, 火箭将以用过的形式返还, 同时输出挖掘到的物品, 你可以使用任意物流手段将这些物品提取出来. %n%n记得找个合适的观众席观看火箭发射!
 
 # Quest: tfru.q294n
 betterquesting.quest.kkJOWk9OT4eAh8SqofZtig.name=测井探矿
@@ -4389,3 +4389,55 @@ betterquesting.quest.z_AIsNUvS5ifglAyrJYDXA.desc=旋转动能, 用途很广泛, 
 # Quest: tfru.q107n
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.name=均衡发展
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.desc=这里是蒸汽时代选做的机器, 可用于批量收集资源, 自动化批量制作部件, 更高效率的处理材料等. 制作它们有利于你的游戏进程, 但并不是最高优先级, 请自行权衡.
+betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.name=
+betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.desc=
+betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.name=
+betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.desc=
+betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.name=
+betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.desc=
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.name=进阶能源研究台
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.desc=§l§6进阶能源研究台§r%n%n进阶能源研究台仍是3×1×3多方块，但使用屏蔽研究机壳和五类专用输入口，能够处理后期研究需要的MU、CU、NU、QU与TU。%n%n五类端口§e必须§r与目标能源完全匹配。NU输入端接收8192能源包，最大支持16,777,216；其他端口也按项目要求校验最小包与总量。%n%n用基础能源研究台作为合成核心制作进阶台，然后按投影器布局替换机壳和端口。后期量子、强力物质与零点研究都依赖它提交能源任务。
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=数字建模研究
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=§l§6数字建模研究§r%n%n计算集群把算力变成可扩建的生产资料，数字建模则改变科研本身。%n%n先把分子、材料、流体和核反应离散为模型，再通过计算预测结果，最后用实验修正模型。本节点需要524,288 EU、2,097,152 Normal算力、256次填料和256次识别校准。%n%n完成后打印数字建模研究数据。自此以后，算力与能源会逐渐取代物质，成为科研开销的主要部分。
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.name=戴森球结构工程
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.desc=§l§6戴森球结构工程§r%n%n戴森球不是一次性生成的大方块，而是由可施工、可登陆、可扩建的集光节点组成。%n%n本节点提交戴森球结构工程研究数据、4个EV电动活塞、8块双层钨钢板、戴森对接站、节点结构货箱和预制施工设备。%n%n完成后开放规格0集光节点的施工和登陆。节点外壳只在机器施工时成形，外部§c禁止§r随意破坏；对接站负责选择当前节点的登陆面，并在多个节点之间移动。
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.name=近恒星材料与热流验证
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.desc=§l§6近恒星材料与热流验证§r%n%n在已投运的研究节点内完成最后的现场验证。%n%n提交近恒星材料与热流验证数据、16份钨钢箔、16块铜板、2,097,152 EU和8,388,608 Normal算力，得到耐热材料与恒星热流的正式报告。%n%n该报告不是生产配方，而是后续更高功率节点、远距离能量回传和高阶散热研究的许可与设计依据。
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.name=探针设备
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.desc=§l§6探针设备§r%n%n戴森工程从一枚能够抵达目标恒星的探针开始。%n%n本节点需要火箭基础与宇宙辐射研究，并提交探针设备研究数据、戴森球主控制台、轨道载荷封装机、戴森任务发射站、近恒星探针箱与发射推进剂。%n%n主控制台用于规划和监视戴森工程；发射站把探针、太阳帆、燃料与返回货物组织成航班。先把探针送到目标恒星并回收遥测，才能确定后续集光研究的对象。
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.name=恒星近轨驻留与研究
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.desc=§l§6恒星近轨驻留与研究§r%n%n检修节点只是无人维护平台。要长期驻留，需要加压舱室、生命支持、宇航服作业和真实热流数据。%n%n本节点提交恒星近轨驻留研究数据、4,194,304 Normal算力和16块钛板，完成后开放维生节点与研究节点。%n%n维生节点提供更大的建设空间，使用现有供氧和供电设施；研究节点允许在目标恒星附近直接使用研究台进行现场实验。
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=人工智能研究
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=§l§6人工智能研究§r%n%n在T7极限算力之上训练能够提出假设、设计实验并归纳规律的智能体。%n%n训练需要完成8,192次人工识别校准，并消耗268,435,456 EU与4,294,967,296 Normal算力。完成后打印人工智能研究数据，并§a解锁§rAI流程控制中心、AI装配规划中心与AI模式识别中心。%n%nAI可以把后续的填料、识别与电流控制小游戏交给专用机器自动推进，是后期研究自动化的门槛。
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.name=裂变堆中子能转换器
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=§l§6裂变堆中子能转换器§r%n%n裂变堆中子能转换器是水平紧贴在裂变堆上的附件。它只吸收未慢化中子，每个中子转换成1 NU。%n%n内部可存储262,144 NU，并从主朝向以8,192 NU的能量包输出，最多同时提供8包。转换器停止或朝向被阻挡时§c不会§r继续输出。%n%n它是强力物质合成炉和进阶能源研究台的重要NU来源。将转换器紧贴裂变堆、把主朝向外接NU网络，再把NU送进研究台或亚量子束流接口。
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.name=戴森工程运维
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.desc=§l§6戴森工程运维§r%n%n首座集光节点建成后，需要正式验收、热流测试和检修流程，戴森工程才进入可运维阶段。%n%n本节点提交戴森工程运维研究数据、32块铜板、16份钨钢箔、4个EV机械臂、戴森节点维修箱、超高功率LU→EU转换器、戴森核心LU导出口和戴森核心散热器。%n%n完成后开放工程、回传和散热节点，并允许节点就地取电。热流记录§e必须§r来自实际转换后的数据和已完工节点验收，普通材料§c不能§r代替。
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.name=基础能源研究台
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.desc=§l§6基础能源研究台§r%n%n基础能源研究台是3×1×3多方块，用于把不同种类的能源直接送进当前研究项目。%n%n用青铜研究机壳、EU输入口、RU输入口和LU输入口搭建。用投影器查看布局，再用记录了研究监视器坐标的USB棒绑定研究数据库。输入端口只接受对应能源，§c不能§r通过普通机器仓替代。%n%n研究台会读取当前项目的能源任务并按实际输入推进进度；结构未成型或研究台关闭时§c不会§r提交能源。
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=研究系统总览
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=§l§6先分清研究系统的四个对象§r%n%n§e研究监视器§r 保存整棵研究树、当前项目和全部进度。%n§e研究模块台§r 用来提交物品、操作小游戏或消耗算力。%n§e能源研究台§r 接收项目指定的 EU、RU、LU、MU、CU、NU、QU 或 TU。%n§e研究数据库与研究装配机§r 把已经完成的研究转化为实际机器配方。%n%n§l§e标准流程§r%n§b1.§r 普通右键研究监视器，打开研究树。%n§b2.§r 点击一个已解锁节点，将它设为当前项目。%n§b3.§r 查看详情里的任务条，按类型准备物品台、能源台或算力台。%n§b4.§r 所有任务完成后，用研究打印台生成研究数据。%n§b5.§r 将研究数据放进研究数据库，再由研究装配机制造新机器。%n%n§c监视器保存整棵树。拆掉监视器会丢失研究进度。§r%n%n§a小提示：§r 任务书阅读完成后点“检测”即可完成本教程任务。
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=研究模块与监视器绑定
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=§l§6只放置当前项目需要的模块§r%n%n• §e研究物品台§r：消耗普通物品，适合提交样品、研究记录和核素材料。%n• §e研究电流控制台§r：完成线路连接、路径调整等 CurrentControl 操作。%n• §e研究填料台§r：完成空间规划、掩膜布局等 Fill 操作。%n• §e研究计算台§r：从算力集群租用指定类型的算力。%n• §e流体研究台§r：通过相邻管道或漏斗提交流体。%n• §e研究打印台§r：项目完成后输出对应的研究数据。%n• §e研究数据库§r：保存并授权研究数据对应的机器配方。%n%n§l§b绑定监视器§r%n%n§b单片研究台§r 只检查水平四邻，把监视器放在它的东、西、南或北侧即可。%n§b多方块研究台§r 需要绑定坐标：先潜行手持USB右键监视器写入坐标，再手持同一USB右键能源研究台或AI研究台。%n%n§a用放大镜右键研究台§r，可以看到是否已绑定、当前是什么项目、缺少哪类任务。%n%n§cUSB一次只保存一个坐标。§r 同时要绑定研究和算力时，建议准备两支USB，分别写入研究监视器和算力控制器。
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.name=能源任务的输入方式
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.desc=§l§6能源任务不是把电送进研究监视器§r%n%n先选中项目，再看任务条。每条能源任务都会写明：%n• §e需要的能量类型§r%n• §e总量§r%n• §e每个能量包的最小值§r%n%n§l§b两种研究台§r%n%n§e基础能源研究台§r 接受 EU、RU、LU。%n§e进阶能源研究台§r 接受 MU、CU、NU、QU、TU。%n%n每种能量必须接进对应端口。普通能源仓、荧光屏或监视器本身不能代替这些端口。%n%n§l§a调试顺序§r%n§b1.§r 用投影器完成结构，并确认放大镜显示“结构成形”。%n§b2.§r 用研究监视器坐标绑定研究台。%n§b3.§r 在研究树里选中当前项目，并打开研究台开关。%n§b4.§r 接入匹配能量，观察放大镜中的能源任务进度。%n%n§c结构未成形、未绑定监视器、未选择项目或能量类型不符时，进度不会增加。§r%n%n§aNU 来源提示：§r 后文会教你搭建裂变堆中子能转换器，把未慢化中子转换成 NU。
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=算力任务的输入方式
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=§l§6算力不会由电能自动换算§r%n%n算力任务只接受同类型的集群算力：Normal、Biology、Quantum、Spacetime 不能互相替代。%n%n§l§b单片研究计算台§r%n§b1.§r 把研究计算台贴近研究监视器。它的结构只会自动检查水平四邻。%n§b2.§r 潜行手持已写入算力集群控制器坐标的USB，右键研究计算台。%n§b3.§r 在监视器中选中带“提供算力”任务的项目。%n§b4.§r 打开研究计算台，用放大镜检查状态。%n%n§a运行条件§r%n• §b当前项目仍有未完成的算力任务§r%n• §b研究计算台已绑定控制器§r%n• §b控制器所属集群在线§r%n• §b集群中有足够且类型正确的空闲算力§r%n%n研究计算台会按“剩余任务量”和“当前空闲算力”中较小的值申请算力，不会一次吞掉整座集群。任务完成、机器关闭、集群离线或结构断开时会释放算力。%n%n§c若放大镜显示“未绑定”，先检查USB写入的是控制器而不是普通机器；若显示类型不足，检查项目要求的是 Normal 还是 Quantum/Spacetime。§r
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.name=完成研究并解锁机器
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=§l§6研究完成不等于机器已经解锁§r%n%n当当前项目的所有任务都完成后：%n%n§b1.§r 在研究监视器旁放置研究打印台，并让它自动识别到监视器。%n§b2.§r 保持打印台开启且输出槽为空。%n§b3.§r 打印台会用约5秒生成一份对应项目的研究数据。%n%n§l§b研究数据有两种授权方式§r%n%n• §e研究数据库（离线）§r：把打印出的研究数据放进它的九个槽位。数据会留在数据库里持续生效。%n• §e在线研究数据库§r：把它贴到研究监视器旁边，它直接读取所有已经完成的项目，不需要逐个插卡。%n%n§e应用研究组装机§r 必须在控制器后方两格放置研究数据库，并放入目标机器所需的研究数据。结构中的工作台和外壳也要完整。%n%n§c研究数据不是普通耗材。§r 离线数据库需要保留卡片才能维持授权；在线数据库则要求监视器仍在且对应项目已经完成。
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=四种算力与来源
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=§l§6先看任务要求哪一种算力§r%n%n• §eNormal 算力§r：由普通计算机、计算集群节点和无线计算节点提供。%n• §eBiology 算力§r：由生物计算阵列提供，用于有机与生物方向的研究。%n• §eQuantum 算力§r：由量子计算阵列、本地量子计算部件与量子算力中心提供。%n• §eSpacetime 算力§r：由时空计算阵列提供，主要服务亚原子、强力物质与零点工程。%n%n§c四种算力完全隔离。§r Normal 再多也不能推进 Quantum 或 Spacetime 任务。%n%n§l§a查看需求量§r%n在研究树中选中项目，任务条会显示类型与总量。集群控制器面板会分别列出四种算力的总量、已用和剩余量。%n%n§a建议§r：先为当前时代建立一种主力算力，再逐步合并到同一集群。不要在任务要求 Quantum 时继续堆普通计算机。
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=搭建无线计算集群
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=§l§6控制器负责聚合，节点负责产出§r%n%n§e无线计算集群控制器§r 使用不锈钢壁板和结构玻璃搭建。%n%n• §b标准控制器§r：3×3×3，顶部中央提供1个计算节点槽。%n• §b大型控制器§r：5×3×5，顶部提供4个计算节点槽。%n• §b巨型控制器§r：7×6×7，内部两层提供18个计算节点槽。%n%n计算槽中放置 §e计算集群§r 或 §e简易计算集群§r。控制器本身不会凭空产生算力，所有输出都是节点容量之和。%n%n§l§a搭建步骤§r%n§b1.§r 按任务给出的控制器尺寸准备外壳。%n§b2.§r 放置控制器，再用投影器查看缺块位置。%n§b3.§r 在顶部计算槽安装计算集群节点。%n§b4.§r 用放大镜右键控制器，确认结构成形、节点已启动、算力数值不为零。%n%n§c结构缺块、节点未启动或节点类型与控制器类型不符时，控制器不会向集群提供算力。§r
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=创建与合并集群
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=§l§6第一台控制器创建集群，后续控制器加入集群§r%n%n§l§b创建§r%n用GT6柱塞右键一台结构完整、尚未加入集群的控制器。成功后聊天栏会显示 §a已创建新集群§r。%n%n§l§b写入USB§r%n潜行手持USB右键任意控制器，把该控制器的坐标写入USB。%n%n§l§b让另一台控制器加入§r%n手持已写入坐标的USB，普通右键第二台控制器。加入成功后，两台控制器会出现在同一个集群。%n%n重复以上步骤，可以把更多控制器并入同一集群。%n%n§e无线集群的访问距离是512格。§r §e目标控制器、用户机器和接收端区块必须已加载且可连通。§r%n%n§c一根USB只保存一个控制器坐标。§r 覆盖前请确认不需要再加入其他集群。%n%n§a验证：§r 打开控制器界面，在“控制器列表”中应同时看到两台控制器；在“集群总览”中四种算力会分别汇总。
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=绑定算力用户与无线节点
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=§l§6机器必须先认领一座集群§r%n%n算力用户包括研究计算台、AI研究控制器和其他带“提供算力”任务的机器。%n%n§l§b绑定研究计算台§r%n§b1.§r 潜行手持USB右键控制器，写入控制器坐标。%n§b2.§r 潜行手持同一USB右键研究计算台。%n§b3.§r 聊天栏出现 §a已成功加入集群§r 后，用放大镜检查状态。%n%n§l§b无线计算节点§r%n无线计算节点不产生新算力，而是从已绑定的集群租用算力再供给宿主。%n%n• §eT1§r：宿主获得2,000 Normal，集群扣除3,000，损耗50%%。%n• §eT2§r：宿主获得20,000 Normal，集群扣除26,000，损耗30%%。%n• §eT3§r：宿主获得200,000 Normal，集群扣除240,000，损耗20%%。%n• §eT4§r：宿主获得2,000,000 Normal，集群扣除2,200,000，损耗10%%。%n%n§c禁止把无线节点接回它自己所在的控制器。§r 这会形成自环，节点会被停止并记录事件。%n%n§a绑定成功不等于能够运行。§r §e用户必须位于任一在线控制器512格内，且集群有空闲的对应算力。§r
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=集群状态与排错
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=§l§6打开控制器界面§r%n手持空手或未写入坐标的普通右键，打开计算集群控制器界面。%n%n§b集群总览§r：查看 Normal、Biology、Quantum、Spacetime 的总量、已用量和剩余量。%n§b控制器列表§r：查看每台控制器是否在线、提供多少算力、是否出现错误。%n§b用户列表§r：查看机器正在申请哪种算力，以及是否因类型或容量不足而失败。%n§b事件记录§r：查看控制器加入、离开、结构断开、自环和可达性变化。%n%n§l§a快速排错§r%n• §e集群没有形成§r：确认第一台控制器结构完整，再用柱塞右键创建。%n• §e控制器离线§r：检查外壳、结构玻璃、计算节点和控制器开关。%n• §e用户未绑定§r：潜行手持控制器USB右键用户机器。%n• §e过远或未加载§r：把用户放到控制器512格内，或加载目标区块。%n• §e算力不足§r：查看是哪种类型不足，不要用其他三种算力代替。%n• §e类型不匹配§r：检查研究项目要求与安装的算力节点或本地算力部件。%n%n也可用 §b/kTFRUWireless compute status§r 查看当前绑定控制器的集群状态，或用 §b/kTFRUWireless compute add controller <x> <y> <z> [维度]§r 和 §b/kTFRUWireless compute add user <x> <y> <z> [维度]§r 诊断控制器加入与用户绑定。
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=无线计算节点
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=§l§6无线计算节点§r%n%n无线算力节点自身不提供算力, 它向已绑定的集群"租用"算力再转交给宿主, 租用有损耗, 等级越高损耗越低.%n%nT1~T4分别提供2,000 / 20,000 / 200,000 / 2,000,000 Normal算力, 对应向集群租用3,000 / 26,000 / 240,000 / 2,200,000, 也就是50%% / 30%% / 20%% / 10%%的损耗. 型号写在部件自身的NBT里, 造出来是哪种就一直是哪种, 想换档只能重做.
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.name=近恒星航行与遥测
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.desc=§l§6近恒星航行与遥测§r%n%n探针发射后§c不能§r只看它有没有离开发射台，还要证明它能够沿近恒星航线完成热负荷运行、回传可验证遥测并安全结算。%n%n本节点需要262,144 Normal算力、16份钨钢板和1份已验证的探针遥测，完成后打印近恒星航行与遥测研究数据并§a解锁§r近恒星制导模块。%n%n遥测会记录真实航班和目标恒星。只有与项目账本匹配的探针回执才会推进研究，普通同名研究物§c不能§r替代。
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.name=戴森云集光
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.desc=§l§6戴森云集光§r%n%n独立太阳帆需要薄膜、姿控和辐射耐受三部分共同验证。%n%n本节点提交戴森云集光研究数据、4个近恒星制导模块、32份铝箔和16份宇宙辐射能谱数据，完成后§a解锁§r太阳帆货箱与定向光能接收站。%n%n太阳帆可以被在途或已就位节点吸收，并把集光能力永久并入节点。地面接收器负责把节点送回的LU转成可用设施能源，因此先要有可重复实测的集光数据，才能建设正式节点。
