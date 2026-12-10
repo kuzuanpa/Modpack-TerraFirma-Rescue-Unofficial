@@ -1,0 +1,49 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 4749728806165239835,
+      "questIDLow:4": -7934630879129322679
+    },
+    "1:10": {
+      "questIDHigh:4": -3423588961839391853,
+      "questIDLow:4": -7302567985637762375
+    },
+    "2:10": {
+      "questIDHigh:4": -3685357712204014443,
+      "questIDLow:4": -5010169163884445069
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "countAsQuest:1": 1,
+      "desc:8": "tfru.q487d",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 9816,
+        "OreDict:8": "",
+        "id:8": "ktfruaddon:ktfru.multitileentity"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "tfru.q487n",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 2546161673296826503,
+  "questIDLow:4": -6043995440974165982,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    }
+  }
+}
