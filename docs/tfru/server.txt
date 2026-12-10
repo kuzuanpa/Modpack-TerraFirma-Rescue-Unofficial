@@ -25,5 +25,21 @@ WailaHarvestability
 Then copy WHOLE client pack into base server, and you are done.
 接下来复制**整个**客户端包(不能仅复制mods文件夹)，粘贴到基础的服务端即可.
 
+Suggested arguments:
+推荐使用以下参数减少卡顿：
+
+-XX:MetaspaceSize=256M -XX:MaxMetaspaceSize=512M \
+-XX:+UseG1GC \
+-XX:+UnlockExperimentalVMOptions \
+-XX:G1NewSizePercent=30 \
+-XX:G1ReservePercent=20 \
+-XX:MaxGCPauseMillis=50 \
+-XX:G1HeapRegionSize=16M \
+-XX:+DisableExplicitGC \
+-XX:+UseStringDeduplication \
+-Dfml.queryResult=confirm \
+-Djava.net.preferIPv4Stack=true
+
+
 We suggest to use the forge server core, any other servers like thermos WONT be supported.
 建议使用forge官方服务端核心，其他任何服务端核心不受支持.
