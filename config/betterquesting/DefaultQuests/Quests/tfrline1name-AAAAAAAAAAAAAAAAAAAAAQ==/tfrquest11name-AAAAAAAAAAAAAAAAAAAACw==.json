@@ -151,51 +151,9 @@
           "Damage:2": 1005,
           "OreDict:8": "",
           "id:8": "gregtech:gt.multitileentity"
-        },
-        "1:10": {
-          "Count:3": 1,
-          "Damage:2": 1055,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.multitileentity"
         }
       },
       "taskID:8": "bq_standard:retrieval"
-    },
-    "1:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
-      "index:3": 1,
-      "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
-      "requiredItems:9": {
-        "0:10": {
-          "Count:3": 1,
-          "Damage:2": 900,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.multiitem.randomtools"
-        },
-        "1:10": {
-          "Count:3": 1,
-          "Damage:2": 902,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.multiitem.randomtools"
-        },
-        "2:10": {
-          "Count:3": 1,
-          "Damage:2": 906,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.multiitem.randomtools"
-        },
-        "3:10": {
-          "Count:3": 1,
-          "Damage:2": 909,
-          "OreDict:8": "",
-          "id:8": "gregtech:gt.multiitem.randomtools"
-        }
-      },
-      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

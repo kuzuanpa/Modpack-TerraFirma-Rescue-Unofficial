@@ -82,7 +82,7 @@
     S:gt.tooltip.nuclear.rod.product.1=可离心为高价值材料
     S:gt.tooltip.nuclear.rod.product.2=原增殖棒:
     S:gt.tooltip.nuclear.rod.reflector.0=将中子反射回各自的中子源
-    S:gt.lang.nuclear.critical=高危
+    S:gt.lang.nuclear.critical=临界
     S:gt.lang.nuclear.emission=输出中子数
     S:gt.lang.nuclear.factor=输出因子
     S:gt.lang.nuclear.maximum=最大中子数

@@ -435,13 +435,45 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACow.desc=GregTech Anvils can avoid the h
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.name=Time Travel
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.desc=Go to the Nether to look for Ancient Debris Ores and Rocks. And then alloy one ingot of Netherite from 4 Ancient Debris and 4 Gold in crucible. Netherite is great tool and boiler material. Because of its gold composition, pipes and drums made of Netherite can withstand acid!
 
+# Quest: tfru.q329n
+betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.name=
+betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.desc=
+
+# Quest: New Quest
+betterquesting.quest.CB5C6iOOS-yaFv0Dmprntw.name=
+betterquesting.quest.CB5C6iOOS-yaFv0Dmprntw.desc=
+
+# Quest: tfru.q463n
+betterquesting.quest.LG4Nr2e0Riej7X4eEKZdmQ.name=
+betterquesting.quest.LG4Nr2e0Riej7X4eEKZdmQ.desc=
+
+# Quest: tfru.q459n
+betterquesting.quest.P5kB_8NLTuKjg3tB0Xw1FA.name=
+betterquesting.quest.P5kB_8NLTuKjg3tB0Xw1FA.desc=
+
 # Quest: tfru.q229n
 betterquesting.quest.Tk94v6vvShWprSGhzvjBRA.name=
 betterquesting.quest.Tk94v6vvShWprSGhzvjBRA.desc=
 
+# Quest: tfru.q458n
+betterquesting.quest.TsNqYJItTJeNra2ccl5-jg.name=
+betterquesting.quest.TsNqYJItTJeNra2ccl5-jg.desc=
+
+# Quest: tfru.q462n
+betterquesting.quest.aZrU6qoCQ627z2ZA0T1HLg.name=
+betterquesting.quest.aZrU6qoCQ627z2ZA0T1HLg.desc=
+
+# Quest: tfru.q457n
+betterquesting.quest.iKhEBH04Tc2LKCE76f7O8Q.name=
+betterquesting.quest.iKhEBH04Tc2LKCE76f7O8Q.desc=
+
 # Quest: tfru.q228n
 betterquesting.quest.jBPHEKqYSyalUnqrFzYbJg.name=
 betterquesting.quest.jBPHEKqYSyalUnqrFzYbJg.desc=
+
+# Quest: tfru.q461n
+betterquesting.quest.rfbUU0PiSdm0GBHh6qai6Q.name=
+betterquesting.quest.rfbUU0PiSdm0GBHh6qai6Q.desc=
 
 
 ## Quest Line: tfr.line2.name
@@ -675,10 +707,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADNQ.desc=
 # Quest: tfru.q233n
 betterquesting.quest.BUw-V13KRDml_NDs2fWYbA.name=
 betterquesting.quest.BUw-V13KRDml_NDs2fWYbA.desc=
-
-# Quest: tfru.q329n
-betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.name=
-betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.desc=
 
 # Quest: tfru.q376n
 betterquesting.quest.Bs7UGsj5QAaEACRfu0d02A.name=
@@ -1168,9 +1196,9 @@ betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=
 
-# Quest: tfru.q435n
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=
+# Quest: tfru.q448n
+betterquesting.quest.62mqaSWZQZWzpl8a82my5g.name=
+betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=
 
 # Quest: tfru.q332n
 betterquesting.quest.7h4r4rVFS_m8cth130qScQ.name=
@@ -1180,49 +1208,25 @@ betterquesting.quest.7h4r4rVFS_m8cth130qScQ.desc=
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.name=
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.desc=
 
-# Quest: tfru.q419n
-betterquesting.quest.8z802vhfQte26KVHvwm_pg.name=
-betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=
-
-# Quest: tfru.q437n
-betterquesting.quest.9636fE62Tumxo946gsOSTg.name=
-betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=
-
 # Quest: tfru.q
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.name=
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.desc=
 
-# Quest: tfru.q426n
-betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=
-betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=
+# Quest: tfru.q450n
+betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.name=
+betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.desc=
 
-# Quest: tfru.q428n
-betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.name=
-betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=
-
-# Quest: tfru.q432n
-betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=
-betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=
-
-# Quest: tfru.q433n
-betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=
-betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=
+# Quest: tfru.q446n
+betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.name=
+betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=
 
 # Quest: tfru.q
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.name=
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.desc=
 
-# Quest: tfru.q383n
-betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=
-betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.desc=
-
 # Quest: tfru.q
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.name=
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.desc=
-
-# Quest: tfru.q325n
-betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.name=
-betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.desc=
 
 # Quest: tfru.q410n
 betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.name=
@@ -1232,37 +1236,29 @@ betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.desc=
 betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.name=
 betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.desc=
 
-# Quest: tfru.q381n
-betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.name=
-betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=
-
-# Quest: tfru.q379n
-betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.name=
-betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.desc=
+# Quest: tfru.q452n
+betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.name=
+betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=
 
 # Quest: tfru.q
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.name=
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.desc=
 
-# Quest: tfru.q434n
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=
-
 # Quest: tfru.q411n
 betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.name=
 betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.desc=
 
-# Quest: 量金应用
-betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=
-betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=
-
-# Quest: tfru.q431n
-betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=
-betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=
+# Quest: tfru.q421n
+betterquesting.quest.TedO8HnISEmv61EimBiirw.name=
+betterquesting.quest.TedO8HnISEmv61EimBiirw.desc=
 
 # Quest: tfru.q339n
 betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.name=
 betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=
+
+# Quest: tfru.q451n
+betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.name=
+betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=
 
 # Quest: tfru.q
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.name=
@@ -1284,29 +1280,21 @@ betterquesting.quest.Y1W4MGSgQI2OkhU1Znuwqw.desc=
 betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.name=
 betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=
 
-# Quest: tfru.q427n
-betterquesting.quest.YXeMplYQRB2y2975mf9nKA.name=
-betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=
-
 # Quest: tfru.q418n
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.name=
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=
-
-# Quest: tfru.q429n
-betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=
-betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=
 
 # Quest: tfru.q
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.name=
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.desc=
 
+# Quest: tfru.q449n
+betterquesting.quest.auY6DKmlRICadhnQNPdUng.name=
+betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=
+
 # Quest: tfru.q414n
 betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.name=
 betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.desc=
-
-# Quest: tfru.q425n
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=
 
 # Quest: tfru.q
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.name=
@@ -1315,26 +1303,6 @@ betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.desc=
 # Quest: tfru.q340n
 betterquesting.quest.ewBwp_KjSle20Lt94olfVw.name=
 betterquesting.quest.ewBwp_KjSle20Lt94olfVw.desc=
-
-# Quest: tfru.q446n
-betterquesting.quest.f81HbILWS4Cyfi74g83qAg.name=
-betterquesting.quest.f81HbILWS4Cyfi74g83qAg.desc=
-
-# Quest: tfru.q424n
-betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.name=
-betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=
-
-# Quest: tfru.q430n
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
-
-# Quest: tfru.q422n
-betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=
-betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=
-
-# Quest: tfru.q423n
-betterquesting.quest.hFFm00izSFOr--NurGxikQ.name=
-betterquesting.quest.hFFm00izSFOr--NurGxikQ.desc=
 
 # Quest: tfru.q335n
 betterquesting.quest.hINTTUTxQKyNzfVlve3Arw.name=
@@ -1356,10 +1324,6 @@ betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.desc=
 betterquesting.quest.kLatqVh5TxiY15gtEdg8Eg.name=
 betterquesting.quest.kLatqVh5TxiY15gtEdg8Eg.desc=
 
-# Quest: tfru.q436n
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=
-
 # Quest: tfru.q
 betterquesting.quest.m0-PRVUsSzmSAcWgnFX6Vw.name=
 betterquesting.quest.m0-PRVUsSzmSAcWgnFX6Vw.desc=
@@ -1371,10 +1335,6 @@ betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.desc=
 # Quest: tfru.q416n
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.name=
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.desc=
-
-# Quest: tfru.q421n
-betterquesting.quest.r3OUO6G8Q7utJYlPqyd55A.name=
-betterquesting.quest.r3OUO6G8Q7utJYlPqyd55A.desc=
 
 # Quest: tfru.q
 betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.name=
@@ -1397,6 +1357,26 @@ betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.name=
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.desc=
 
+# Quest: tfru.q447n
+betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.name=
+betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=
+
+# Quest: tfru.q435n
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=
+
+# Quest: tfru.q419n
+betterquesting.quest.8z802vhfQte26KVHvwm_pg.name=
+betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=
+
+# Quest: tfru.q437n
+betterquesting.quest.9636fE62Tumxo946gsOSTg.name=
+betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=
+
+# Quest: tfru.q426n
+betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=
+betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=
+
 # Quest: tfr.quest215.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium Plus
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=Awakend Draconium, somehow the electrons are excited???
@@ -1404,14 +1384,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=Awakend Draconium, somehow the 
 # Quest: tfr.quest153.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.name=Neutron-Proton separation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.desc=With the massfab you can separate the essential components of matter apart - nucleons.
-
-# Quest: tfr.quest623.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACbw.name=Double lithium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACbw.desc=An element produced in a fusion reactor. Purpose unknown, but appears to be a key consumable for transition technology. In order to return to Earth, transition technology is a hurdle that must be overcome.
-
-# Quest: tfr.quest624.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACcA.name=A vehicle to travel through the universe
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACcA.desc=The transition technique is based on the space-time curvature curl theory. When activated by the transition core, the double lithium can drag the nearby space-time to accelerate the curvature effect. In theory, transition technology-driven spacecraft have no speed limit. Not only is it a good way to mine minerals in nearby galaxies, it's the only viable way back to the distant Earth. %n%n installs the transition core on the station, infuses it with double lithium, and connects it to the transition controller to choose the destination to go to.
 
 # Quest: tfr.quest630.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.name=Drachna star
@@ -1428,6 +1400,98 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.desc=
 # Quest: tfr.quest670.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.name=Bulk material manufacturing
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=
+
+# Quest: tfru.q428n
+betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.name=
+betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=
+
+# Quest: tfru.q432n
+betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=
+betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=
+
+# Quest: tfru.q433n
+betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=
+betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=
+
+# Quest: tfru.q383n
+betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=
+betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.desc=
+
+# Quest: tfru.q422n
+betterquesting.quest.GzYmF_lITAW1SXwheYXisA.name=
+betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=
+
+# Quest: tfru.q325n
+betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.name=
+betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.desc=
+
+# Quest: tfru.q381n
+betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.name=
+betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=
+
+# Quest: tfru.q379n
+betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.name=
+betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.desc=
+
+# Quest: tfru.q456n
+betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.name=
+betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=
+
+# Quest: tfru.q434n
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=
+
+# Quest: tfru.q454n
+betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=
+betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=
+
+# Quest: tfru.q430n
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
+
+# Quest: tfru.q431n
+betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=
+betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=
+
+# Quest: tfru.q430n
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=
+
+# Quest: tfru.q427n
+betterquesting.quest.YXeMplYQRB2y2975mf9nKA.name=
+betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=
+
+# Quest: tfru.q429n
+betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=
+betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=
+
+# Quest: tfru.q425n
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=
+
+# Quest: tfru.q455n
+betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.name=
+betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=
+
+# Quest: tfru.q424n
+betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.name=
+betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=
+
+# Quest: tfru.q430n
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
+
+# Quest: tfru.q422n
+betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=
+betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=
+
+# Quest: tfru.q427n
+betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.name=
+betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=
+
+# Quest: tfru.q436n
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=
 
 
 ## Quest Line: tfru.l6n
