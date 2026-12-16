@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "gt2000",
+      "desc:8": "tfru.q490d",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 64,
@@ -28,7 +28,7 @@
       "isMain:1": 1,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "gt2000",
+      "name:8": "tfru.q490n",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
