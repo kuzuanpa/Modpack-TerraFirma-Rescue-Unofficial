@@ -2,7 +2,11 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 9
+      "questIDLow:4": 71
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 42
     }
   },
   "properties:10": {
@@ -31,7 +35,7 @@
           }
         }
       },
-      "isMain:1": 0,
+      "isMain:1": 1,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
       "name:8": "tfru.q122n",

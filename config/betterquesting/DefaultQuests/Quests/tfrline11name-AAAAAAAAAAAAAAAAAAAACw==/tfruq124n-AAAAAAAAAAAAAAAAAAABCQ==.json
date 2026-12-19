@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 839
+      "questIDHigh:4": -7226373082477868992,
+      "questIDLow:4": -7547663260452793506
     }
   },
   "properties:10": {
@@ -27,7 +27,7 @@
         "tag:10": {
           "tank:10": {
             "Amount:3": 16000,
-            "FluidName:8": "liquidsiliconerubber"
+            "FluidName:8": "molten.siliconerubber"
           }
         }
       },
@@ -72,7 +72,7 @@
       "ignoreNBT:1": 0,
       "index:3": 0,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
+      "requireOnlyOneItem:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -81,10 +81,26 @@
           "id:8": "OpenBlocks:tank",
           "tag:10": {
             "tank:10": {
-              "Amount:3": 16000,
-              "FluidName:8": "liquidsiliconerubber"
+              "FluidName:8": "molten.siliconerubber"
             }
           }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32064,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.multitileentity",
+          "tag:10": {
+            "gt.tank:10": {
+              "FluidName:8": "molten.siliconerubber"
+            }
+          }
+        },
+        "2:10": {
+          "Count:3": 4,
+          "Damage:2": 22049,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.meta.dust"
         }
       },
       "taskID:8": "bq_standard:retrieval"

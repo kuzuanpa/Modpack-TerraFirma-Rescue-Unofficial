@@ -380,7 +380,7 @@ MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 20, 256, 100
 [<gregtech:gt.multitileentity:10112>]);
 
 recipes.remove(<gregtech:gt.multitileentity:10113>);
-MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 80, 256, 1000,[10000],
+MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 64, 256, 1000,[10000],
 [<gregtech:gt.meta.stick:8636>*4,<gregtech:gt.multitileentity:28700>*16,<gregtech:gt.meta.plateCurved:8636>*2,<gregtech:gt.meta.foil:790>*2,<gregtech:gt.meta.stickLong:8646>,<gregtech:gt.multiitem.technological:30302>*2,<gregtech:gt.meta.machine.double:8636>],
 [null],
 [null],

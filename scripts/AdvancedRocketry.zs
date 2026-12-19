@@ -98,7 +98,7 @@ MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 16,  1200,0,
 
 // Crystallizer
 recipes.remove(<advancedRocketry:crystallizer>);
-MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 128, 400, 0, [10000],
+MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 64, 400, 0, [10000],
 [<minecraft:quartz>*2,<minecraft:repeater>*2,<libVulpes:blockStructureBlock>,<advancedRocketry:circuitIC:3>,<advancedRocketry:circuitIC:4>,<terrafirmacraft:item.Steel Sheet>],
 [n],[n],[<advancedRocketry:crystallizer>]);
 
@@ -579,7 +579,7 @@ recipes.addShaped(<advancedRocketry:tile.sawBlade>,[
 
 // Holo Projector
 recipes.remove(<libVulpes:item.holoProjector>);
-MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 128, 400, 0, [10000],
+MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 64, 400, 0, [10000],
 [<advancedRocketry:satellitePrimaryFunction>*2,<gregtech:gt.meta.wireFine:8660>*4,<advancedRocketry:circuitIC:3>,<gregtech:gt.meta.plateDouble:220>],
 [n],[n],[<libVulpes:item.holoProjector>]);
 //tou ying yi

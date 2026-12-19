@@ -1,8 +1,12 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 839
+      "questIDHigh:4": -5565682278632241720,
+      "questIDLow:4": -8380327504573951522
+    },
+    "1:10": {
+      "questIDHigh:4": 5130311117242844220,
+      "questIDLow:4": -8892839709914609259
     }
   },
   "properties:10": {
@@ -45,7 +49,7 @@
       "notification_title_scale:5": -1.0,
       "particle_count:3": -1,
       "partySingleReward:1": 0,
-      "questLogic:8": "AND",
+      "questLogic:8": "OR",
       "repeatTime:3": -1,
       "repeat_relative:1": 1,
       "simultaneous:1": 0,

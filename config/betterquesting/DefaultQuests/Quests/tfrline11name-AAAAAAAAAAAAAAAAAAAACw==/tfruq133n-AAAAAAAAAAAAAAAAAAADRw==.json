@@ -2,27 +2,23 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 241
+      "questIDLow:4": 238
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 242
+      "questIDLow:4": 239
     },
     "2:10": {
-      "questIDHigh:4": 7247506335206623786,
-      "questIDLow:4": -7437169303587374543
-    },
-    "3:10": {
       "questIDHigh:4": -6898165478910702981,
       "questIDLow:4": -7531591745879929889
     },
-    "4:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 238
+    "3:10": {
+      "questIDHigh:4": 7247506335206623786,
+      "questIDLow:4": -7437169303587374543
     },
-    "5:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 239
+    "4:10": {
+      "questIDHigh:4": 5130311117242844220,
+      "questIDLow:4": -8892839709914609259
     }
   },
   "properties:10": {
@@ -65,7 +61,7 @@
       "notification_title_scale:5": -1.0,
       "particle_count:3": -1,
       "partySingleReward:1": 0,
-      "questLogic:8": "AND",
+      "questLogic:8": "OR",
       "repeatTime:3": -1,
       "repeat_relative:1": 1,
       "simultaneous:1": 0,

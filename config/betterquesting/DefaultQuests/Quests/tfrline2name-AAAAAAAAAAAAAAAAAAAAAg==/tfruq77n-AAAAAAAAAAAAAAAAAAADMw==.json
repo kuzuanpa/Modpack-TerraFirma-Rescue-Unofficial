@@ -69,10 +69,10 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 0,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
+      "requireOnlyOneItem:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -81,7 +81,17 @@
           "id:8": "OpenBlocks:tank",
           "tag:10": {
             "tank:10": {
-              "Amount:3": 16000,
+              "FluidName:8": "liquid_light_oil"
+            }
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32064,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.multitileentity",
+          "tag:10": {
+            "gt.tank:10": {
               "FluidName:8": "liquid_light_oil"
             }
           }
@@ -93,10 +103,10 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 1,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
+      "requireOnlyOneItem:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -105,7 +115,17 @@
           "id:8": "OpenBlocks:tank",
           "tag:10": {
             "tank:10": {
-              "Amount:3": 16000,
+              "FluidName:8": "liquid_medium_oil"
+            }
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32064,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.multitileentity",
+          "tag:10": {
+            "gt.tank:10": {
               "FluidName:8": "liquid_medium_oil"
             }
           }
@@ -117,10 +137,10 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 2,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
+      "requireOnlyOneItem:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -129,7 +149,17 @@
           "id:8": "OpenBlocks:tank",
           "tag:10": {
             "tank:10": {
-              "Amount:3": 16000,
+              "FluidName:8": "oil"
+            }
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32064,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.multitileentity",
+          "tag:10": {
+            "gt.tank:10": {
               "FluidName:8": "oil"
             }
           }
@@ -141,10 +171,10 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 3,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
+      "requireOnlyOneItem:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -153,7 +183,17 @@
           "id:8": "OpenBlocks:tank",
           "tag:10": {
             "tank:10": {
-              "Amount:3": 16000,
+              "FluidName:8": "liquid_heavy_oil"
+            }
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32064,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.multitileentity",
+          "tag:10": {
+            "gt.tank:10": {
               "FluidName:8": "liquid_heavy_oil"
             }
           }
@@ -165,10 +205,10 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
+      "ignoreNBT:1": 0,
       "index:3": 4,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
+      "requireOnlyOneItem:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
@@ -177,7 +217,17 @@
           "id:8": "OpenBlocks:tank",
           "tag:10": {
             "tank:10": {
-              "Amount:3": 16000,
+              "FluidName:8": "liquid_extra_heavy_oil"
+            }
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 32064,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.multitileentity",
+          "tag:10": {
+            "gt.tank:10": {
               "FluidName:8": "liquid_extra_heavy_oil"
             }
           }

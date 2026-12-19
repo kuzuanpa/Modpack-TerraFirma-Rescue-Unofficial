@@ -87,12 +87,6 @@
         },
         "3:10": {
           "Count:3": 1,
-          "Damage:2": 32758,
-          "OreDict:8": "",
-          "id:8": "ktfruaddon:ktfru.multitileentity"
-        },
-        "4:10": {
-          "Count:3": 1,
           "Damage:2": 2516,
           "OreDict:8": "",
           "id:8": "ktfruaddon:ktfru.item.compact"
