@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 8100008758305178831,
-      "questIDLow:4": -5990484729487020370
+      "questIDHigh:4": 6253167370888108414,
+      "questIDLow:4": -8187127634884469503
     }
   },
   "properties:10": {
@@ -17,18 +17,18 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "tfru.q477d",
+      "desc:8": "tfru.q504d",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 30116,
+        "Damage:2": 30045,
         "OreDict:8": "",
         "id:8": "ktfruaddon:ktfru.multitileentity"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "tfru.q477n",
+      "name:8": "tfru.q504n",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -54,8 +54,8 @@
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": -8522056207388424869,
-  "questIDLow:4": -8567661705656297360,
+  "questIDHigh:4": 8393874570680031069,
+  "questIDLow:4": -7743058263070940951,
   "rewards:9": {},
   "tasks:9": {
     "0:10": {
@@ -69,33 +69,9 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 30116,
+          "Damage:2": 30045,
           "OreDict:8": "",
           "id:8": "ktfruaddon:ktfru.multitileentity"
-        },
-        "1:10": {
-          "Count:3": 1,
-          "Damage:2": 30086,
-          "OreDict:8": "",
-          "id:8": "ktfruaddon:ktfru.multitileentity"
-        }
-      },
-      "taskID:8": "bq_standard:retrieval"
-    },
-    "1:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
-      "index:3": 1,
-      "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
-      "requiredItems:9": {
-        "0:10": {
-          "Count:3": 1,
-          "Damage:2": 73,
-          "OreDict:8": "",
-          "id:8": "ktfruaddon:ktfru.item.research.0"
         }
       },
       "taskID:8": "bq_standard:retrieval"

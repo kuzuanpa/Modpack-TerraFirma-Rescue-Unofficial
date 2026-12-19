@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": -918957683885784361,
-      "questIDLow:4": -5266778036643446874
+      "questIDHigh:4": 1960796572174797829,
+      "questIDLow:4": -5383635396330134864
     }
   },
   "properties:10": {
@@ -17,18 +17,18 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "tfru.q476d",
+      "desc:8": "tfru.q516d",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 30115,
+        "Damage:2": 31118,
         "OreDict:8": "",
         "id:8": "ktfruaddon:ktfru.multitileentity"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "tfru.q476n",
+      "name:8": "tfru.q516n",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -54,8 +54,8 @@
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": 1960796572174797829,
-  "questIDLow:4": -5383635396330134864,
+  "questIDHigh:4": 6587434387595156007,
+  "questIDLow:4": -9048718609656647575,
   "rewards:9": {},
   "tasks:9": {
     "0:10": {
@@ -69,30 +69,12 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 30115,
+          "Damage:2": 31118,
           "OreDict:8": "",
           "id:8": "ktfruaddon:ktfru.multitileentity"
         }
       },
       "taskID:8": "bq_standard:retrieval"
-    },
-    "1:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
-      "index:3": 1,
-      "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
-      "requiredItems:9": {
-        "0:10": {
-          "Count:3": 1,
-          "Damage:2": 71,
-          "OreDict:8": "",
-          "id:8": "ktfruaddon:ktfru.item.research.0"
-        }
-      },
-      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

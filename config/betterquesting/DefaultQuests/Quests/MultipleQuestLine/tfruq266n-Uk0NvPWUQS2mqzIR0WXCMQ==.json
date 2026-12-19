@@ -1,26 +1,22 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 6170121485079956459,
-      "questIDLow:4": -6537176570766557842
-    },
-    "1:10": {
       "questIDHigh:4": -43200727588978408,
       "questIDLow:4": -6562656042799526159
     },
-    "2:10": {
+    "1:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 906
     },
-    "3:10": {
+    "2:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 890
     },
-    "4:10": {
+    "3:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 12
     },
-    "5:10": {
+    "4:10": {
       "questIDHigh:4": -4344297360104404203,
       "questIDLow:4": -5222339135443041405
     }

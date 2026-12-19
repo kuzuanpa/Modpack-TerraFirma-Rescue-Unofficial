@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 7023236789943944221,
-      "questIDLow:4": -5558604151446870232
+      "questIDHigh:4": -1584442685890339988,
+      "questIDLow:4": -6898665544276432143
     }
   },
   "properties:10": {
@@ -17,18 +17,18 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "tfru.q478d",
+      "desc:8": "tfru.q517d",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 30066,
+        "Damage:2": 30061,
         "OreDict:8": "",
         "id:8": "ktfruaddon:ktfru.multitileentity"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "tfru.q478n",
+      "name:8": "tfru.q517n",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -54,8 +54,8 @@
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": 5415353265107779868,
-  "questIDLow:4": -8754743719564490423,
+  "questIDHigh:4": 8787869114631540961,
+  "questIDLow:4": -7499739358278647136,
   "rewards:9": {},
   "tasks:9": {
     "0:10": {
@@ -65,29 +65,29 @@
       "ignoreNBT:1": 1,
       "index:3": 0,
       "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
+      "requireOnlyOneItem:1": 1,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 72,
+          "Damage:2": 30061,
           "OreDict:8": "",
-          "id:8": "ktfruaddon:ktfru.item.research.0"
-        }
-      },
-      "taskID:8": "bq_standard:retrieval"
-    },
-    "1:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
-      "index:3": 1,
-      "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
-      "requiredItems:9": {
-        "0:10": {
+          "id:8": "ktfruaddon:ktfru.multitileentity"
+        },
+        "1:10": {
           "Count:3": 1,
-          "Damage:2": 30066,
+          "Damage:2": 30062,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:ktfru.multitileentity"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 30063,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:ktfru.multitileentity"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 30064,
           "OreDict:8": "",
           "id:8": "ktfruaddon:ktfru.multitileentity"
         }

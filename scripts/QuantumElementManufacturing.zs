@@ -20,17 +20,14 @@
 import minetweaker.item.IIngredient;
 import minetweaker.item.IItemStack;
 
-/* 量子元素制造: 物质制造器/分子扫描仪/物质复制器不再有原版工作台配方, 这里按量子门槛补全.
- * GT6本体从未给这些机器注册过配方, 所以只需要添加, 不需要 remove.
- * 场发生器/发射器/传感器/处理器的meta对照: 12100+档位=力场发生器, 12120+档位=信号发射器,
- * 12140+档位=传感器(12140=ULV, 12141=LV, 12142=MV, 12143=HV, 12144=EV, 12145=IV),
- * 处理器: 30501=钻石晶体, 30502=红宝石晶体, 30503=绿宝石晶体, 30504=蓝宝石晶体.
+/* 物质制造器和物质复制器保留工作台配方。
+ * 分子扫描仪仅通过「量子元素制造」授权的研究组装配方制作（ResearchRecipes.java）。
+ * 场发生器为12100+档位；30502、30503、30504分别为红宝石、绿宝石、蓝宝石晶体处理器。
  */
 
 /* Variables */
 val CasOsm = <ore:casingMachineOsmiridium>;
 
-val ProcessorDiamond  = <gregtech:gt.multiitem.technological:30501>;
 val ProcessorRuby     = <gregtech:gt.multiitem.technological:30502>;
 val ProcessorEmerald  = <gregtech:gt.multiitem.technological:30503>;
 val ProcessorSapphire = <gregtech:gt.multiitem.technological:30504>;
@@ -40,8 +37,6 @@ val FieldGenMV = <gregtech:gt.multiitem.technological:12102>;
 val FieldGenHV = <gregtech:gt.multiitem.technological:12103>;
 val FieldGenEV = <gregtech:gt.multiitem.technological:12104>;
 val FieldGenIV = <gregtech:gt.multiitem.technological:12105>;
-val EmitterHV  = <gregtech:gt.multiitem.technological:12123>;
-val SensorHV   = <gregtech:gt.multiitem.technological:12143>;
 
 val AbsIj = <ore:absolutelyPureDustIntellite>;
 val AbsNq = <ore:absolutelyPureDustNaquadria>;
@@ -96,11 +91,6 @@ recipes.addShaped(ReplicatorT4,[[CasOsm, ProcessorEmerald, CasOsm],
 recipes.addShaped(ReplicatorT5,[[CasOsm, ProcessorEmerald, CasOsm],
                                 [FieldGenIV, Lattice, FieldGenIV],
                                 [CasOsm, AbsNq * 2, CasOsm]]);
-
-/* 分子扫描仪: 需要读出能力, 所以是处理器+发射器+传感器+场发生器, 不参与量金门槛. */
-recipes.addShaped(<gregtech:gt.multitileentity:20423>,[[CasOsm, ProcessorDiamond, CasOsm],
-                                                       [EmitterHV, Channel, SensorHV],
-                                                       [CasOsm, FieldGenHV, AbsIj]]);
 
 /* 大型物质制造器: 由T5物质制造器扩容而来, 仍然是量金场部件支撑. */
 recipes.addShaped(<gregtech:gt.multitileentity:17199>,[[CasOsm, FieldGenIV, CasOsm],
