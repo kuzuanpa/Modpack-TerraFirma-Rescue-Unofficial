@@ -7,7 +7,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFg.desc=你驾驶着逃生梭降落
 
 # Quest: tfr.quest223.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA3w.name=钻木取火
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA3w.desc=火是人类进步的第一个阶梯. 你需要一个起火器来获得这种能驱赶野兽, 照亮黑暗, 加热食物的力量. %n%n起火器是群峦中使用最频繁的几种工具之一, 未来你可能需要做……好多好多个！它可以点燃火堆, 锻造炉, 锻铁炉, 高炉等等. %n%n上收集的棍子此时可能不太够用了. 收集棍子最有效的方法是砍树. 当树叶随着砍伐被破坏时, 会有1/3的概率掉落棍子. 用镰刀破坏部分树的树叶时可以产出树苗, 但木棍掉落率会降至1/10. 用锤子敲碎原木会得到1~3根棍子.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA3w.desc=火是人类进步的第一个阶梯. 你需要一个起火器来获得这种能驱赶野兽, 照亮黑暗, 加热食物的力量. %n%n起火器是群峦中使用最频繁的几种工具之一, 未来你可能需要做……好多好多个！它可以点燃火堆, 锻造炉, 锻铁炉, 高炉等等. %n%n上收集的棍子此时可能不太够用了. 收集棍子最有效的方法是砍树. 当树叶随着砍伐被破坏时, 会有1/3的概率掉落棍子. 用镰刀破坏部分树的树叶时可以产出树苗, 但木棍掉落率会降至1/10. §e用锤子敲碎原木会得到1~3根棍子.§r
 
 # Quest: tfr.quest224.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA4A.name=淘金(筛铜)
@@ -19,11 +19,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAQ.desc=世界里存在着一些特殊�
 
 # Quest: tfr.quest2.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAg.name=陶器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAg.desc=类似于打制石器, 手持5个或更多的黏土打开黏土加工界面. 将它们捏成各种粘土制品. %n%n粘土制品必须经过烧制变为陶瓷才可使用. 怎么烧制呢？你需要一个「陶窑」. %n%n步骤：%n1. 挖一个1x1x1的泥土坑, 然后潜行右击放置4个你想烧制的物品, 空手潜行右击可以拾起. %n%n2. 手持8根干草右击该泥土坑底部, 直到方块半满. (瞄准地面, 而不是物品)%n%n3. 手持8根木头右键干草, 直到方块装满, 然后用起火器点燃. %n%n4. 等待火焰燃烧完毕, 之后便可以空手潜行右键来收集你的陶瓷物品. %n%n重要的是:在陶窑上燃烧的火焰会点燃附近易燃的方块. 出于这个原因, 建议不要在用木头、干草或其他易燃材料制成的房子里烧窑. %n陶窑不会被雨水扑灭.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAg.desc=类似于打制石器, 手持5个或更多的黏土打开黏土加工界面. 将它们捏成各种粘土制品. %n%n§e粘土制品必须经过烧制变为陶瓷才可使用.§r 怎么烧制呢？你需要一个「陶窑」. %n%n步骤：%n1. 挖一个1x1x1的泥土坑, 然后潜行右击放置4个你想烧制的物品, 空手潜行右击可以拾起. %n%n2. §e手持8根干草右击该泥土坑底部, 直到方块半满.§r (瞄准地面, 而不是物品)%n%n3. 手持8根木头右键干草, 直到方块装满, 然后用起火器点燃. %n%n4. 等待火焰燃烧完毕, 之后便可以空手潜行右键来收集你的陶瓷物品. %n%n重要的是:§c在陶窑上燃烧的火焰会点燃附近易燃的方块.§r 出于这个原因, 建议不要在用木头、干草或其他易燃材料制成的房子里烧窑. %n陶窑不会被雨水扑灭.
 
 # Quest: tfr.quest3.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAw.name="新西伯利亚"种土豆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAw.desc=§l谨以此整合包致敬所有在航天事业中做出贡献的人们, 你们的功绩永垂不朽. %n%n§r亚历山大·史蒂夫·二世的日记：%n%n1859年%n%n我叫亚历山大·史蒂夫·二世, 我是我父亲亚历山大·史蒂夫的儿子(女儿), 我父亲是格雷公司的高层之一. 可我不想活在我父亲的光环下, 我参加了一项伟大的任务：殖民宇宙计划. %n%n二十年前, 公司的天文学家们在距离地球68光年的DSB-1行星系观测到了一个处于宜居带边缘外的系外行星——一个气态巨行星——人们称之为鸭蛋星, 但是一些人认为该行星的卫星很可能接收到来自该行星的红外辐射, 从而获得足够的能量而产生一个适宜生命居住的环境. 而其中最大的那颗卫星, 被称为"群峦星". %n%n公司很重视这一发现：大量的资源被投入到一艘恒星际宇宙飞船的建造中——GTSS "格雷无疆" 号, 而它的目标则是带领一队最顶尖的格雷员工对该卫星进行殖民. 董事长称该计划为“格雷公司泛银河化的第一步”. 我以优异的身体素质和技术能力被选拔为殖民队的成员之一. %n%n格莱格里斯历, 1859年, 泛银河格雷科技有限公司发起星际殖民计划. 我随飞船冬眠200年, 抵达了DSB-1行星系. %n%n2127年%n%n经过了无数的时光, 我们到达了群峦星. 可让我苏醒的不是队友的呼唤. 而是一阵刺耳的警报声. 我往旁边一看, 队友的胸口上插着一片玻璃, 我听见他用如蚊子般的声音说道："你快走吧, 这艘船要坠毁了. 我身上有逃生仓的钥匙和帝国的科技指南. 希望你能好好的活下去". %n%n随后他就永远闭上了双眼, 我把他尸体平整放在地上拿走了他的钥匙和指南. 坐上逃生舱来到了这一片未知的世界. %n%n我把降落地点命名为"新西伯利亚", 拿起我的土豆种子, 穿上防冻服, 打开舱门. 望着头顶悬挂的巨月和蓝色的太阳, 我默默定下一个目标：返回地球！%n%n一场自我救援之旅正式拉开帷幕！%n%n点击右侧红色“X”完成任务%n%n§c重要：红色字为重要提示！%n%n重要：点击任务所需要的物品可以查看物品合成！%n%n重要：任务区分主线和支线, 由边框区分, 根据你的主题不同边框会变化, 与此任务相同的边框均为主线任务.%n%n重要：Tier开头的任务线为"主科技线", 是你通关此整合包所必须完成的. 但是, 其他任务线同样包含整合包的大量内容！%n%n(请认真查看每一个任务的介绍, 绝大部分常见问题都已在任务中讲解!)
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAw.desc=§l谨以此整合包致敬所有在航天事业中做出贡献的人们, 你们的功绩永垂不朽. %n%n§r亚历山大·史蒂夫·二世的日记：%n%n1859年%n%n我叫亚历山大·史蒂夫·二世, 我是我父亲亚历山大·史蒂夫的儿子(女儿), 我父亲是格雷公司的高层之一. 可我不想活在我父亲的光环下, 我参加了一项伟大的任务：殖民宇宙计划. %n%n二十年前, 公司的天文学家们在距离地球68光年的DSB-1行星系观测到了一个处于宜居带边缘外的系外行星——一个气态巨行星——人们称之为鸭蛋星, 但是一些人认为该行星的卫星很可能接收到来自该行星的红外辐射, 从而获得足够的能量而产生一个适宜生命居住的环境. 而其中最大的那颗卫星, 被称为"群峦星". %n%n公司很重视这一发现：大量的资源被投入到一艘恒星际宇宙飞船的建造中——GTSS "格雷无疆" 号, 而它的目标则是带领一队最顶尖的格雷员工对该卫星进行殖民. 董事长称该计划为“格雷公司泛银河化的第一步”. 我以优异的身体素质和技术能力被选拔为殖民队的成员之一. %n%n格莱格里斯历, 1859年, 泛银河格雷科技有限公司发起星际殖民计划. 我随飞船冬眠200年, 抵达了DSB-1行星系. %n%n2127年%n%n经过了无数的时光, 我们到达了群峦星. 可让我苏醒的不是队友的呼唤. 而是一阵刺耳的警报声. 我往旁边一看, 队友的胸口上插着一片玻璃, 我听见他用如蚊子般的声音说道："你快走吧, 这艘船要坠毁了. 我身上有逃生仓的钥匙和帝国的科技指南. 希望你能好好的活下去". %n%n随后他就永远闭上了双眼, 我把他尸体平整放在地上拿走了他的钥匙和指南. 坐上逃生舱来到了这一片未知的世界. %n%n我把降落地点命名为"新西伯利亚", 拿起我的土豆种子, 穿上防冻服, 打开舱门. 望着头顶悬挂的巨月和蓝色的太阳, 我默默定下一个目标：返回地球！%n%n一场自我救援之旅正式拉开帷幕！%n%n§e点击右侧红色“X”完成任务§r%n%n§c重要：红色字为重要提示！§r%n%n§e重要：点击任务所需要的物品可以查看物品合成！§r%n%n重要：任务区分主线和支线, 由边框区分, 根据你的主题不同边框会变化, 与此任务相同的边框均为主线任务.%n%n重要：Tier开头的任务线为"主科技线", 是你通关此整合包所必须完成的. 但是, 其他任务线同样包含整合包的大量内容！%n%n(请认真查看每一个任务的介绍, 绝大部分常见问题都已在任务中讲解!)
 
 # Quest: tfr.quest4.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAABA.name=砍树
@@ -31,15 +31,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAABA.desc=将斧头用力向树木根部�
 
 # Quest: tfr.quest7.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAABw.name=想要砍树?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAABw.desc=你尝试着对着树挥舞拳头, 但树纹丝不动. 你需要一把工具才能砍树! 请尝试利用你刚捡来的石头打造一把原始工具. %n%n你需要拿着两颗或以上石子右键, 会看到一个可以敲去部分石块的界面. 对着5x5的任意一块左键即可敲掉这一部分. 请按照NEI里的图样(按u查看石头用途)凿掉不需要的色块, 直到和你想要制作的工具头匹配. %n%n然后, 工具头与木棍合成即可得到第一把斧子.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAABw.desc=你尝试着对着树挥舞拳头, 但树纹丝不动. 你需要一把工具才能砍树! 请尝试利用你刚捡来的石头打造一把原始工具. %n%n§e你需要拿着两颗或以上石子右键, 会看到一个可以敲去部分石块的界面.§r 对着5x5的任意一块左键即可敲掉这一部分. 请按照NEI里的图样(按u查看石头用途)凿掉不需要的色块, 直到和你想要制作的工具头匹配. %n%n然后, 工具头与木棍合成即可得到第一把斧子.
 
 # Quest: tfr.quest8.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAACA.name=石砧
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAACA.desc=在泥土地面上对着红热的金属敲敲打打显然不可靠, 在初入锻造之门的当下, 你需要利用石块来制作石砧. 石砧是用任意材质的群峦锤子右键点击任意一种侵入岩或火成岩方块获得的, 它的高度比其他石头低. 右击砧打开GUI, 把锤子放在里面, 这样砧就不会变成普通的石块. %n%n什么是侵入岩、火成岩? 详见本章任务：地质探测. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAACA.desc=在泥土地面上对着红热的金属敲敲打打显然不可靠, 在初入锻造之门的当下, 你需要利用石块来制作石砧. 石砧是用任意材质的群峦锤子右键点击任意一种侵入岩或火成岩方块获得的, 它的高度比其他石头低. §e右击砧打开GUI, 把锤子放在里面, 这样砧就不会变成普通的石块.§r %n%n什么是侵入岩、火成岩? 详见本章任务：地质探测.
 
 # Quest: tfr.quest15.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAADw.name=不喝水怎么行
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAADw.desc=你注意到了你现在有水分度这一属性. 你可以右键淡水方块饮水(淡水湖中有芦苇生长)或者烧制一个陶瓷壶来随身携带淡水. %n%n这种不甚精致的陶瓷壶无法长期存水, 只能一口气喝完. 空的时候右键向里吹气可以发出声音. %n%n每个陶瓷制品在使用的过程中都有可能破碎. 当物品破碎时, 它会发出清脆的声音.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAADw.desc=你注意到了你现在有水分度这一属性. §e你可以右键淡水方块饮水(淡水湖中有芦苇生长)或者烧制一个陶瓷壶来随身携带淡水.§r %n%n这种不甚精致的陶瓷壶无法长期存水, 只能一口气喝完. 空的时候右键向里吹气可以发出声音. %n%n每个陶瓷制品在使用的过程中都有可能破碎. 当物品破碎时, 它会发出清脆的声音.
 
 # Quest: tfr.quest37.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJQ.name=金属烧烤
@@ -63,7 +63,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhA.desc=请记住, 本任务书和NEI�
 
 # Quest: tfr.quest137.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiQ.name=多人游戏
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiQ.desc=如果你想进行多人游戏, 请使用服务器开服, 局域网联机有许多bug且已被禁用. %n%n请参考./docs/tfru/server.txt搭建服务器. 注: 如果你联机的人不多, 就不需要租用专业的服务器. 直接在自己的电脑上运行服务器, 之后使用与局域网联机相同的方式(内网穿透, 端口映射等)将服务器提供给玩家即可. 服务器的端口默认为25565. %n%n如果你希望启用作弊, 请在世界创建时就启用作弊. %n%n组队系统可以在任务书打开时的选择界面找到, 也可以点击左下角返回键, 可以让一个队伍的玩家同步完成任务.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiQ.desc=§e如果你想进行多人游戏, 请使用服务器开服, 局域网联机有许多bug且已被禁用.§r %n%n请参考./docs/tfru/server.txt搭建服务器. 注: 如果你联机的人不多, 就不需要租用专业的服务器. 直接在自己的电脑上运行服务器, 之后使用与局域网联机相同的方式(内网穿透, 端口映射等)将服务器提供给玩家即可. 服务器的端口默认为25565. %n%n如果你希望启用作弊, 请在世界创建时就启用作弊. %n%n§e组队系统可以在任务书打开时的选择界面找到, 也可以点击左下角返回键§r, 可以让一个队伍的玩家同步完成任务.
 
 # Quest: tfr.quest157.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAnQ.name=你终于能做木板. . . 
@@ -75,11 +75,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAow.desc=不同于你熟悉的原版世�
 
 # Quest: tfr.quest271.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABDw.name=干草
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABDw.desc=通过用刀或镰刀在世界各地割草, 可以获得干草. 每破坏一株草会掉落一根干草. 在用刀给谷物脱粒时也会产出. %n%n干草可以通过2x2合成的方式做成干草块, 干草块是游戏中最早的屋顶砖之一. 与泥土和圆石不同, 它可以很容易地用手打掉, 而且不受重力的影响.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABDw.desc=§e通过用刀或镰刀在世界各地割草, 可以获得干草.§r 每破坏一株草会掉落一根干草. 在用刀给谷物脱粒时也会产出. %n%n干草可以通过2x2合成的方式做成干草块, 干草块是游戏中最早的屋顶砖之一. 与泥土和圆石不同, 它可以很容易地用手打掉, 而且不受重力的影响.
 
 # Quest: tfr.quest272.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.name=篝火
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.desc=夜晚太黑？点燃火堆吧! %n%n要创建一个篝火, 往一个方块上抛出(默认Q键)3个木棍, 然后用两根棍子合成的起火器持续右键点燃这个方块的顶部. 这一点火过程可能会失败多次, 别灰心！可以扔一个稻草在同一位置来增加生火成功率. %n%n篝火可能被雨水浇灭, 你应该一个方块放在篝火之上几格来保护它. %n%n燃料(原木)耗尽时, 篝火会熄灭. 为了重新点燃它, 你需要至少有一块燃料在燃料槽里, 再用起火器或打火石右键点击篝火即可. %n%n篝火可用于制造火把, 烹饪食物, 加热初级物品等. 将棍子放入火堆中点火加热, 过一会即可获得一些原始火把. 这些火把虽然会逐渐熄灭, 或是被雨水浇灭, 但它可是生存初期唯一便携的光源.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABEA.desc=夜晚太黑？点燃火堆吧! %n%n要创建一个篝火, §e往一个方块上抛出(默认Q键)3个木棍, 然后用两根棍子合成的起火器持续右键点燃这个方块的顶部.§r 这一点火过程可能会失败多次, 别灰心！§e可以扔一个稻草在同一位置来增加生火成功率.§r %n%n篝火可能被雨水浇灭, 你应该一个方块放在篝火之上几格来保护它. %n%n燃料(原木)耗尽时, 篝火会熄灭. 为了重新点燃它, 你需要至少有一块燃料在燃料槽里, 再用起火器或打火石右键点击篝火即可. %n%n篝火可用于制造火把, 烹饪食物, 加热初级物品等. 将棍子放入火堆中点火加热, 过一会即可获得一些原始火把. 这些火把虽然会逐渐熄灭, 或是被雨水浇灭, 但它可是生存初期唯一便携的光源.
 
 # Quest: tfr.quest276.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFA.name=木炭
@@ -103,7 +103,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABXA.desc=如果你有大量的干草, �
 
 # Quest: tfr.quest369.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABcQ.name=寻找矿物石子
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABcQ.desc=在探索的过程中, 你可能会发现地表的一些石子与众不同. 这些石子含有矿物. 在基础设施不完备的当下, 寻找铜似乎是最佳选择. 原生铜粒、小型孔雀石、小型黝铜矿都是铜的来源, 每个小型矿石都包含10单位铜, 相对地, 金属锭为100单位. 为了接下来的工作, 请寻找共计至少10个各类小型铜矿石. %n提示: 请记下发现每种矿石石子的位置, 以后会用到, 按B可以在自带地图上标记坐标点
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABcQ.desc=在探索的过程中, 你可能会发现地表的一些石子与众不同. 这些石子含有矿物. 在基础设施不完备的当下, 寻找铜似乎是最佳选择. 原生铜粒、小型孔雀石、小型黝铜矿都是铜的来源, 每个小型矿石都包含10单位铜, 相对地, 金属锭为100单位. 为了接下来的工作, §e请寻找共计至少10个各类小型铜矿石.§r %n提示: 请记下发现每种矿石石子的位置, 以后会用到, 按B可以在自带地图上标记坐标点
 
 # Quest: tfr.quest370.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABcg.name=§b§l你所记得的一切在这里都不适用
@@ -115,7 +115,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABzA.desc=在获取第一把铜镐之后�
 
 # Quest: tfr.quest461.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABzQ.name=支撑柱
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABzQ.desc=你可能注意到了这里的岩石可能会坍塌, 为此你需要支撑柱来维持矿洞的稳定. %n%n任何原木都可以制作支撑柱, 他们共同的作用都是防止矿洞坍塌. %n%n在两根竖直的柱子间, 右键柱子侧面可以建造横着的柱子, 仅有横着的柱子是有效的支撑.%n%n一根横柱子可以支撑起上方7x7x3的方块(半径仅有3), 挖矿时注意及时搭建支撑柱. %n注意：当下落的方块砸在横向的支撑柱上时会使相连的所有横向支撑柱断裂, 而断裂的支撑柱可能会导致更大范围的塌方.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABzQ.desc=你可能注意到了这里的岩石可能会坍塌, 为此你需要支撑柱来维持矿洞的稳定. %n%n任何原木都可以制作支撑柱, 他们共同的作用都是防止矿洞坍塌. %n%n§e在两根竖直的柱子间, 右键柱子侧面可以建造横着的柱子, 仅有横着的柱子是有效的支撑.§r%n%n一根横柱子可以支撑起上方7x7x3的方块(半径仅有3), 挖矿时注意及时搭建支撑柱. %n注意：§c当下落的方块砸在横向的支撑柱上时会使相连的所有横向支撑柱断裂, 而断裂的支撑柱可能会导致更大范围的塌方.§r
 
 # Quest: tfr.quest561.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACMQ.name=转换
@@ -160,7 +160,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2Q.desc=木桶是个重要的工具：�
 
 # Quest: tfr.quest218.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2g.name=皮革
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2g.desc=兽皮由猪、牛、鹿和剪去羊毛的绵羊所掉落, 并有三种大小. 每只动物只掉一张皮, 但更大的动物会掉落更大的皮. %n%n把兽皮变成浸泡皮革, 需要一桶石灰水. 把兽皮放在石灰水桶里, 然后密封. 在浸泡结束前打开桶会中断进度. 完成时, 桶里会出现浸泡皮革. %n%n刮制浸泡皮革需要一个皮革架. 首先, 需要放置一个原木. 然后, 右击将浸泡皮革放在原木上(放在原木的顶部, 而不是侧面或者底面！). 用刀把每一部分刮干净. 最后再次右键, 从原木上取下皮革. %n%n把刮制皮革变成预制皮革, 需要一桶水, 把兽皮放到水桶里, 然后密封. 完成时桶里就会出现预制皮革. %n%n预制皮革用于制造皮革. 这需要一桶鞣酸. 按相同操作, 放入后密封等待即可. 更大的兽皮需要更多的鞣酸, 但会产生更多的皮革. %n%n注意并非所有原木都能制作鞣酸
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2g.desc=兽皮由猪、牛、鹿和剪去羊毛的绵羊所掉落, 并有三种大小. 每只动物只掉一张皮, 但更大的动物会掉落更大的皮. %n%n把兽皮变成浸泡皮革, 需要一桶石灰水. §e把兽皮放在石灰水桶里, 然后密封. 在浸泡结束前打开桶会中断进度.§r 完成时, 桶里会出现浸泡皮革. %n%n刮制浸泡皮革需要一个皮革架. 首先, 需要放置一个原木. 然后, 右击将浸泡皮革放在原木上(放在原木的顶部, 而不是侧面或者底面！). §e用刀把每一部分刮干净. 最后再次右键, 从原木上取下皮革.§r %n%n把刮制皮革变成预制皮革, 需要一桶水, 把兽皮放到水桶里, 然后密封. 完成时桶里就会出现预制皮革. %n%n§e预制皮革用于制造皮革. 这需要一桶鞣酸.§r 按相同操作, 放入后密封等待即可. 更大的兽皮需要更多的鞣酸, 但会产生更多的皮革. %n%n注意并非所有原木都能制作鞣酸
 
 # Quest: tfr.quest219.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2w.name=§b§l§r§l§c§l氧气助燃
@@ -228,7 +228,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABQA.desc=你可以把杂酚油接入这�
 
 # Quest: tfr.quest349.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABXQ.name=锉刀
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABXQ.desc=好了, 该认识你人生中第一个格雷科技工具了！%n%n首先, 先了解一点：锉刀, 以及任何格雷科技的工具, 例如扳手, 锤子, 螺丝刀, 都可以使用多达百种材料制作. %n%n不同的材料有着不同的耐久度, 挖掘速度, 和挖掘等级. %n%n挖掘等级是一个很重要的概念：比如, 一个铅扳手(1级)无法破坏一个青铜燃烧室(2级)；一个青铜镐头(2级)无法挖掘黑色花岗岩矿石(3级). %n%n这里, 根据你的矿物储备, 你可以制作青铜, 铋青铜, 或者铜锉刀的任意一个提交. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABXQ.desc=好了, 该认识你人生中第一个格雷科技工具了！%n%n首先, 先了解一点：锉刀, 以及任何格雷科技的工具, 例如扳手, 锤子, 螺丝刀, 都可以使用多达百种材料制作. %n%n§e不同的材料有着不同的耐久度, 挖掘速度, 和挖掘等级.§r %n%n挖掘等级是一个很重要的概念：比如, 一个铅扳手(1级)无法破坏一个青铜燃烧室(2级)；一个青铜镐头(2级)无法挖掘黑色花岗岩矿石(3级). %n%n这里, 根据你的矿物储备, 你可以制作青铜, 铋青铜, 或者铜锉刀的任意一个提交.
 
 # Quest: tfr.quest351.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABXw.name=木桶
@@ -264,7 +264,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAChA.desc=高岭石和石墨是制作耐�
 
 # Quest: tfru.q309n
 betterquesting.quest._z1OBywoQOW-bq1j8c1DEg.name=原始辊压机
-betterquesting.quest._z1OBywoQOW-bq1j8c1DEg.desc=这个辊压机可以帮助你敲板, 你需要向它输入至少16RU/t的能量才可以抬起辊压锤. 可以右键将物品放置上去/拿下来, 使用放大镜可以查看运行状态和内容物. 这个方块支持使用漏斗输入, 向它输入(而非向砧本身)双层锭即可敲成板, 产出的板会自动放置在砧下面的容器.
+betterquesting.quest._z1OBywoQOW-bq1j8c1DEg.desc=这个辊压机可以帮助你敲板, §e你需要向它输入至少16RU/t的能量才可以抬起辊压锤.§r 可以右键将物品放置上去/拿下来, 使用放大镜可以查看运行状态和内容物. 这个方块支持使用漏斗输入, 向它输入(而非向砧本身)双层锭即可敲成板, 产出的板会自动放置在砧下面的容器.
 
 
 ## Quest Line: tfr.line1.name
@@ -273,7 +273,7 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAQ.desc=进入了灰铁时代的你
 
 # Quest: tfr.quest210.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA0g.name=自动化木炭生产
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA0g.desc=当你拥有一个林业的多方块农场(详见农业任务线)源源不断产出原木的时候, 你就可以制作大量焦炉来烧制木炭了. %n%n从上顶面可以输入物品, 从下底面可以抽出物品, 流体会主动从下底面输出. %n%n总而言之, 他是个完全支持自动化的设备. %n%n再制作三个焦炉以及相应的自动化设备足以支撑一个蒸汽时代的工厂.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA0g.desc=当你拥有一个林业的多方块农场(详见农业任务线)源源不断产出原木的时候, 你就可以制作大量焦炉来烧制木炭了. %n%n§e从上顶面可以输入物品, 从下底面可以抽出物品, 流体会主动从下底面输出.§r %n%n总而言之, 他是个完全支持自动化的设备. %n%n再制作三个焦炉以及相应的自动化设备足以支撑一个蒸汽时代的工厂.
 
 # Quest: tfr.quest214.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1g.name=耐热合金-殷钢
@@ -301,7 +301,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAADQ.desc=你意识到如果想更进一�
 
 # Quest: tfr.quest14.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAADg.name=原始高炉
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAADg.desc=按照思索页面摆放高炉结构, 注意高炉主方块需要最后放置. %n%n如何炼钢:%n%n%n%n1. 在高炉内放置一个风嘴. %n%n2. 要用高炉冶炼铁矿石, 需要将铁矿石扔进高炉炉顶, 同时投入等量的方解石粉和等量或更多的木炭. 高炉的每一层都可以加工4块矿石, 用起火器或打火石把高炉方块点燃. %n注意：为了保持高温, 在投掷最初的木炭后, 建议保持木炭与矿石的比例为1:1或更高. 如果有比木炭更多的矿石, 温度就会开始下降. %n%n3. 高炉GUI可以通过右击高炉方块打开. %n%n%n%n  a. 温度表:这显示了高炉的温度. 通过增加更多的木炭或将风箱安装在高炉的两侧并送气, 可以提高温度. %n%n%n%n  b. 矿石:在高炉中有多少未熔化的矿石. %n%n%n%n  c. 木炭:在高炉里有多少木炭. 普通煤炭不能用于高炉, 只能使用木炭! 注意:你要确保这个条永远等于或比矿石条更满!%n%n4. 木炭与矿石的比例至少为1:1, 而且随着风箱的使用, 温度保持足够高, 矿石就会开始融化. 矿石计数器最终会耗尽, 用产生的金属填充输出计数器. %n%n%n%n5. 铁矿石在高炉内被冶炼, 使用风箱继续加温, 直到铁矿融化后会流进底部的坩锅, 以接收液态生铁. 你需要用陶瓷模具将融化生铁取出来. %n%n6. 有了生铁钢也就不远了. 在锻铁或以上的砧里将生铁碇锻造为高碳钢锭, 再锻造为钢锭即可. %n%n
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAADg.desc=按照思索页面摆放高炉结构, 注意§e高炉主方块需要最后放置.§r %n%n如何炼钢:%n%n%n%n1. 在高炉内放置一个风嘴. %n%n2. 要用高炉冶炼铁矿石, 需要将铁矿石扔进高炉炉顶, §e同时投入等量的方解石粉和等量或更多的木炭.§r 高炉的每一层都可以加工4块矿石, 用起火器或打火石把高炉方块点燃. %n注意：为了保持高温, 在投掷最初的木炭后, 建议保持木炭与矿石的比例为1:1或更高. 如果有比木炭更多的矿石, 温度就会开始下降. %n%n3. 高炉GUI可以通过右击高炉方块打开. %n%n%n%n  a. 温度表:这显示了高炉的温度. 通过增加更多的木炭或将风箱安装在高炉的两侧并送气, 可以提高温度. %n%n%n%n  b. 矿石:在高炉中有多少未熔化的矿石. %n%n%n%n  c. 木炭:在高炉里有多少木炭. §c普通煤炭不能用于高炉, 只能使用木炭!§r 注意:你要确保这个条永远等于或比矿石条更满!%n%n4. 木炭与矿石的比例至少为1:1, 而且随着风箱的使用, 温度保持足够高, 矿石就会开始融化. 矿石计数器最终会耗尽, 用产生的金属填充输出计数器. %n%n%n%n5. 铁矿石在高炉内被冶炼, 使用风箱继续加温, 直到铁矿融化后会流进底部的坩锅, 以接收液态生铁. 你需要用陶瓷模具将融化生铁取出来. %n%n6. 有了生铁钢也就不远了. §e在锻铁或以上的砧里将生铁碇锻造为高碳钢锭, 再锻造为钢锭即可.§r %n%n
 
 # Quest: tfr.quest21.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAFQ.name=快速熔炉
@@ -321,11 +321,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAARA.desc=你可以将这个温度传感�
 
 # Quest: tfr.quest90.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAWg.name=焦炉+
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAWg.desc=你或许已经发现原版熔炉不再能够烧制木炭, 取而代之的是多方块GT焦炉. 焦炉是3x3x3的空心立方体, 正面中心是焦炉主方块, 其他为耐火砖. 每个焦炉需要25耐火砖和1焦炉主方块. 你需要收集大量的粘土去制作它. %n%n焦炉在放进原木或者褐煤/煤炭后需要用原版或者格雷科技的打火石/打火机点燃主方块, 而不是群峦传说的起火器. %n%n与原始焦炉不同, 这个焦炉完全支持自动化. 从上顶面可以输入物品, 从下底面可以抽出物品, 流体会主动从下底面输出.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAWg.desc=你或许已经发现原版熔炉不再能够烧制木炭, 取而代之的是多方块GT焦炉. 焦炉是3x3x3的空心立方体, 正面中心是焦炉主方块, 其他为耐火砖. §e每个焦炉需要25耐火砖和1焦炉主方块.§r 你需要收集大量的粘土去制作它. %n%n焦炉在放进原木或者褐煤/煤炭后需要用原版或者格雷科技的打火石/打火机点燃主方块, 而不是群峦传说的起火器. %n%n与原始焦炉不同, 这个焦炉完全支持自动化. §e从上顶面可以输入物品, 从下底面可以抽出物品, 流体会主动从下底面输出.§r
 
 # Quest: tfr.quest101.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZQ.name=温度
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZQ.desc=不同的熔炼坩埚有不同的熔毁温度, 你可以在tootip看到. 这决定了他们能够冶炼的金属的最高熔点. 比如, 用陶瓷坩锅无法冶炼铱, 但是铬坩埚可以. 制作更高熔点的坩埚十分重要, 他让你冶炼更强大的金属. 一般来说, 坩埚制作路线是：陶瓷-铬-铱 或者 陶瓷-铬-铌钛-钼. %n%n为了避免坩锅超过温度融毁, 你需要制作一个温度计来实时地查看坩锅的温度情况. %n%n首先准备一个玻璃瓶, 然后你需要三个朱砂粉, 丢进坩埚, 装一瓶需要144L液态汞. 丢两个木板进燃烧室点火(不能丢太多燃料, 汞很容易就蒸发了), 刚好可以让朱砂转化成汞, 而汞在常温下是液态的, 所以不用担心会凝固. 用玻璃瓶直接对着坩埚内的液体右键就可以获得汞瓶啦. 获得温度计之后我们就可以随时监控坩埚的温度再也不怕炸锅啦.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZQ.desc=不同的熔炼坩埚有不同的熔毁温度, 你可以在tootip看到. 这决定了他们能够冶炼的金属的最高熔点. 比如, 用陶瓷坩锅无法冶炼铱, 但是铬坩埚可以. 制作更高熔点的坩埚十分重要, 他让你冶炼更强大的金属. 一般来说, 坩埚制作路线是：陶瓷-铬-铱 或者 陶瓷-铬-铌钛-钼. %n%n为了避免坩锅超过温度融毁, §e你需要制作一个温度计来实时地查看坩锅的温度情况.§r %n%n首先准备一个玻璃瓶, 然后你需要三个朱砂粉, 丢进坩埚, 装一瓶需要144L液态汞. 丢两个木板进燃烧室点火(§c不能丢太多燃料, 汞很容易就蒸发了§r), 刚好可以让朱砂转化成汞, 而汞在常温下是液态的, 所以不用担心会凝固. 用玻璃瓶直接对着坩埚内的液体右键就可以获得汞瓶啦. 获得温度计之后我们就可以随时监控坩埚的温度再也不怕炸锅啦.
 
 # Quest: tfr.quest134.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhg.name=你挖的矿物太大了
@@ -365,7 +365,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABFg.desc=将蒸汽炉内放入木炭和�
 
 # Quest: tfr.quest284.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHA.name=胶水和储罐
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABHA.desc=储罐是相对便宜并且可以有效存储液体和气体的选择. %n%n在前期, 我们只能制作容量为8000L的简易木储罐. 其实只需要用一个骨头做出的胶水在搅拌盆中加水搅拌一下, 再用玻璃瓶右键就可以取出胶水瓶. %n%n当我们可以制取不锈钢之后, 可以选择适量制作几个不锈钢储罐, 性价比优秀, 容量64000L, 不漏气(可以存储液体), 抗腐蚀(可以存储硫酸等腐蚀性液体). %n%n性价比最高的储罐是塑料储罐, 塑料来自石油分馏. 将六个锭的量的塑料放入压模器, 并且放入一个钢制的低温处理模具(小型单元模具), 供能即可制成塑料储罐, 容量32000L, 不漏气. %n%n 注：储罐有耐温上限, 请不要盛装过高温度的液体, 否则将会罐毁人亡. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABHA.desc=储罐是相对便宜并且可以有效存储液体和气体的选择. %n%n在前期, 我们只能制作容量为8000L的简易木储罐. 其实只需要用一个骨头做出的胶水在搅拌盆中加水搅拌一下, 再用玻璃瓶右键就可以取出胶水瓶. %n%n当我们可以制取不锈钢之后, 可以选择适量制作几个不锈钢储罐, 性价比优秀, §e容量64000L, 不漏气(可以存储液体), 抗腐蚀(可以存储硫酸等腐蚀性液体).§r %n%n性价比最高的储罐是塑料储罐, 塑料来自石油分馏. 将六个锭的量的塑料放入压模器, 并且放入一个钢制的低温处理模具(小型单元模具), 供能即可制成塑料储罐, 容量32000L, 不漏气. %n%n 注：§c储罐有耐温上限, 请不要盛装过高温度的液体, 否则将会罐毁人亡.§r
 
 # Quest: tfr.quest286.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.name=好用的小工具
@@ -373,7 +373,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABHg.desc=铲子, 可以批量从坩埚�
 
 # Quest: tfr.quest294.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.name=橡胶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=首先你需要找到一颗三叶胶树, 或者种植它的树苗. %n%n成熟之后, 工具栏内持有任意锤子, 用液导管道右键三叶胶木树干, 然后管道就卡上去了. %n%n接下来用碗架再次右键该树干, 安装上去. %n%n最后安装盛胶碗, 手持小刀划开树干, 出现乳白色液体流出液导管道即可等待胶乳流出. %n%n胶乳装满后可以取下盛胶碗, 放到木桶里. 在木桶里放入硫化剂并密封, 即可获得橡胶混合液. %n%n橡胶混合液在火堆或者锻造炉加热获得橡胶. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABJg.desc=首先你需要找到一颗三叶胶树, 或者种植它的树苗. %n%n成熟之后, 工具栏内持有任意锤子, 用液导管道右键三叶胶木树干, 然后管道就卡上去了. %n%n接下来用碗架再次右键该树干, 安装上去. %n%n§e最后安装盛胶碗, 手持小刀划开树干§r, 出现乳白色液体流出液导管道即可等待胶乳流出. %n%n胶乳装满后可以取下盛胶碗, 放到木桶里. §e在木桶里放入硫化剂并密封, 即可获得橡胶混合液.§r %n%n橡胶混合液在火堆或者锻造炉加热获得橡胶.
 
 # Quest: tfr.quest296.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKA.name=红钢砧
@@ -445,19 +445,19 @@ betterquesting.quest.CB5C6iOOS-yaFv0Dmprntw.desc=
 
 # Quest: tfru.q463n
 betterquesting.quest.LG4Nr2e0Riej7X4eEKZdmQ.name=选择合适的燃烧室
-betterquesting.quest.LG4Nr2e0Riej7X4eEKZdmQ.desc=燃烧室应该放在坩埚正下方。由于坩埚经常需要控制温度，通常不推荐使用固体燃烧室。可以使用煤右键研钵得到煤粉，再拆成1/72粉来降低固体燃烧室的热量。不过更推荐使用液体、气体和1/72燃料粉的流化床燃烧室。%n%n由于燃烧室堵住正面后只会烧完目前这一份燃料，燃烧室功率通常是越高越好，不会相应影响停火时间
+betterquesting.quest.LG4Nr2e0Riej7X4eEKZdmQ.desc=§e燃烧室应该放在坩埚正下方。§r由于坩埚经常需要控制温度，通常不推荐使用固体燃烧室。可以使用煤右键研钵得到煤粉，再拆成1/72粉来降低固体燃烧室的热量。不过更推荐使用液体、气体和1/72燃料粉的流化床燃烧室。%n%n由于燃烧室堵住正面后只会烧完目前这一份燃料，燃烧室功率通常是越高越好，不会相应影响停火时间
 
 # Quest: tfru.q459n
 betterquesting.quest.P5kB_8NLTuKjg3tB0Xw1FA.name=工匠储罐
 betterquesting.quest.P5kB_8NLTuKjg3tB0Xw1FA.desc=点击坩埚可取出其中融化的物质。与坩埚逻辑类似，右键可以导出熔融内容物到紧贴的模具或者其他地方，不过可以放入箱子里保温。与储罐类似，他会向下导出其中700度以下的流体.
 
 # Quest: tfru.q229n
-betterquesting.quest.Tk94v6vvShWprSGhzvjBRA.name=
-betterquesting.quest.Tk94v6vvShWprSGhzvjBRA.desc=
+betterquesting.quest.Tk94v6vvShWprSGhzvjBRA.name=感应熔炼炉
+betterquesting.quest.Tk94v6vvShWprSGhzvjBRA.desc=制作一台TFCTech感应熔炼炉。铺设RF供电线路，把发电机接到炉上。先放入少量可熔炼的金属，检查供电和升温情况，再按需要扩大处理量。
 
 # Quest: tfru.q458n
 betterquesting.quest.TsNqYJItTJeNra2ccl5-jg.name=模具
-betterquesting.quest.TsNqYJItTJeNra2ccl5-jg.desc=坩埚内材料熔化后大多数时候需要进入模具. %n%n模具中间具有5*5网格的区域可以用凿子凿刻。根据被凿掉的区域形成的形状来判定产出形状, 如板, 锭, 杆, 齿轮. 可以nei搜索粘土模具，粘土模具的形状与你需要凿刻的形状相同, 可选任务列出了一部分. 不规则形状会做成多个粒.%n%n使用活动扳手点击边缘的四个耳可以开启对应方向的自动输入，使用钳子取出高温物品可以避免烫伤
+betterquesting.quest.TsNqYJItTJeNra2ccl5-jg.desc=坩埚内材料熔化后大多数时候需要进入模具. %n%n§e模具中间具有5*5网格的区域可以用凿子凿刻。§r根据被凿掉的区域形成的形状来判定产出形状, 如板, 锭, 杆, 齿轮. 可以nei搜索粘土模具，粘土模具的形状与你需要凿刻的形状相同, 可选任务列出了一部分. 不规则形状会做成多个粒.%n%n使用活动扳手点击边缘的四个耳可以开启对应方向的自动输入，§e使用钳子取出高温物品可以避免烫伤§r
 
 # Quest: tfru.q462n
 betterquesting.quest.aZrU6qoCQ627z2ZA0T1HLg.name=浇铸盆
@@ -465,11 +465,11 @@ betterquesting.quest.aZrU6qoCQ627z2ZA0T1HLg.desc=与模具基本完全一样，�
 
 # Quest: tfru.q457n
 betterquesting.quest.iKhEBH04Tc2LKCE76f7O8Q.name=古法自动点火
-betterquesting.quest.iKhEBH04Tc2LKCE76f7O8Q.desc=原版特性终于第一次发挥出了作用：工作台可以被点燃，但无法烧毁。%n%n原版岩浆可以周期性点燃附近的工作台，原版火在燃烧室前面燃烧一段时间后会点燃燃烧室。用活塞堵住燃烧室正面即可灭火。配合传感器和一点智慧，就可以在蒸汽时代早期就制作自动点火和灭火的装置。注：这样点火会比较慢，不太推荐用于坩埚
+betterquesting.quest.iKhEBH04Tc2LKCE76f7O8Q.desc=原版特性终于第一次发挥出了作用：工作台可以被点燃，但无法烧毁。%n%n原版岩浆可以周期性点燃附近的工作台，原版火在燃烧室前面燃烧一段时间后会点燃燃烧室。§e用活塞堵住燃烧室正面即可灭火。§r配合传感器和一点智慧，就可以在蒸汽时代早期就制作自动点火和灭火的装置。注：这样点火会比较慢，不太推荐用于坩埚
 
 # Quest: tfru.q228n
 betterquesting.quest.jBPHEKqYSyalUnqrFzYbJg.name=齿轮制造
-betterquesting.quest.jBPHEKqYSyalUnqrFzYbJg.desc=当前阶段齿轮即有两种方法制作, 使用tfctech物品制作的合金齿轮和使用砧敲的纯金属齿轮, 在当前阶段前者更节省材料, 但获得gt坩埚后便应使用gt坩埚浇筑, 效率最高. %n%n由于TFCTech的神奇喵喵代码, 你无法使用坩埚制作齿片. 使用装满未成形金属的锭模具, 右键打开GUI后将齿片模具或轴模具放进去即可.
+betterquesting.quest.jBPHEKqYSyalUnqrFzYbJg.desc=当前阶段齿轮即有两种方法制作, 使用tfctech物品制作的合金齿轮和使用砧敲的纯金属齿轮, 在当前阶段前者更节省材料, 但获得gt坩埚后便应使用gt坩埚浇筑, 效率最高. %n%n由于TFCTech的神奇喵喵代码, 你无法使用坩埚制作齿片. §e使用装满未成形金属的锭模具, 右键打开GUI后将齿片模具或轴模具放进去即可.§r
 
 # Quest: tfru.q461n
 betterquesting.quest.rfbUU0PiSdm0GBHh6qai6Q.name=浸洗盆
@@ -482,11 +482,11 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAg.desc=一天, 你在锻造的时�
 
 # Quest: tfru.q308n
 betterquesting.quest.1e9l81zDQrmq-aRxqCwq4w.name=机器工具
-betterquesting.quest.1e9l81zDQrmq-aRxqCwq4w.desc=大部分gt普通机器可以使用类似的工具切换一些属性: %n%n§a螺丝刀§r: 切换 仅在所有输出槽为空时工作或者某个输入槽是否仅在为空时接受输入 %n%n§a活动扳手§r: 对着自动输入输出面右键可以切换是否自动输入输出 %n%n§a软锤§r: 中止当前处理的配方, 不会返还原料. %n%n§a剪线钳§r: 可以切换是否在配方结束时一并输出催化剂, 用于方便ae自动化. 催化剂不会影响并行, 建议将该功能用于高并行机器时适当增大ae样板的倍数
+betterquesting.quest.1e9l81zDQrmq-aRxqCwq4w.desc=大部分gt普通机器可以使用类似的工具切换一些属性: %n%n螺丝刀: 切换 仅在所有输出槽为空时工作或者某个输入槽是否仅在为空时接受输入 %n%n§e活动扳手: 对着自动输入输出面右键可以切换是否自动输入输出§r %n%n§c软锤: 中止当前处理的配方, 不会返还原料.§r %n%n剪线钳: 可以切换是否在配方结束时一并输出催化剂, 用于方便ae自动化. 催化剂不会影响并行, 建议将该功能用于高并行机器时适当增大ae样板的倍数
 
 # Quest: tfru.q296n
 betterquesting.quest.3-dpLC-xSpSOYuR1qmnw0w.name=小漏斗, 龙头, 喷嘴
-betterquesting.quest.3-dpLC-xSpSOYuR1qmnw0w.desc=gt6与gt5不同, 不能通过右键GUI直接与流体交互, 必须使用储罐右键漏斗, 有盖喷嘴, 龙头, 喷嘴等工具进行输入输出. %n%n漏斗输入液体, 有盖喷嘴输入气体, 龙头输出液体, 喷嘴输出气体. %n%n不锈钢版本的可以与腐蚀性液体交互. %n%n大部分机器的输入槽中的流体仅能通过该方式取出.
+betterquesting.quest.3-dpLC-xSpSOYuR1qmnw0w.desc=gt6与gt5不同, 不能通过右键GUI直接与流体交互, 必须使用储罐右键漏斗, 有盖喷嘴, 龙头, 喷嘴等工具进行输入输出. %n%n§e漏斗输入液体, 有盖喷嘴输入气体, 龙头输出液体, 喷嘴输出气体.§r %n%n不锈钢版本的可以与腐蚀性液体交互. %n%n大部分机器的输入槽中的流体仅能通过该方式取出.
 
 # Quest: tfr.quest23.name
 betterquesting.quest.4c8xbI3bQuS6Iewxx8M2SA.name=多样化
@@ -502,7 +502,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA0Q.desc=解放你的双手！可以自�
 
 # Quest: tfr.quest16.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAEA.name=水从哪来？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAEA.desc=蒸汽锅炉干烧是会爆炸的, 所以你要往里加水…%n加水有两种方法, 手动加水和自动加水. 手动加水你需要一个原版的铁桶, 他很好造. %n但是非常麻烦, 你需要一个装置自动向锅炉中加水. %n%n首先你可以用蓄水器, 一个可能不够, 多做几个吧. %n%n普通水会导致锅炉钙化, 建议用干燥器生产蒸馏水. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAEA.desc=§c蒸汽锅炉干烧是会爆炸的, 所以你要往里加水…§r%n加水有两种方法, 手动加水和自动加水. 手动加水你需要一个原版的铁桶, 他很好造. %n但是非常麻烦, 你需要一个装置自动向锅炉中加水. %n%n首先你可以用蓄水器, 一个可能不够, 多做几个吧. %n%n§e普通水会导致锅炉钙化, 建议用干燥器生产蒸馏水.§r
 
 # Quest: tfr.quest18.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAEg.name=量产钢铁！
@@ -510,15 +510,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAEg.desc=钢是重要的原料, 燃烧�
 
 # Quest: tfr.quest20.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAFA.name=健康好水
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAFA.desc=锅炉可娇贵了, 普通的水会让锅炉钙化, 钙化会让锅炉的效率降低. 用凿子可以清除钙化, 但是必须在锅炉没有压力时清理否则会爆炸. %n非常麻烦不是吗？%n所以你需要蒸馏水, 蒸馏水不会使锅炉钙化. 用干燥器处理淡水、海水、污水等等含水的液体和固体, 甚至三氧化钨都能得到蒸馏水, 不过最快捷、效率最高的还是处理淡水. 群峦的水抽出来可以直接灌进干燥器, 不用再去抽原版水了. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAFA.desc=锅炉可娇贵了, 普通的水会让锅炉钙化, 钙化会让锅炉的效率降低. 用凿子可以清除钙化, §c但是必须在锅炉没有压力时清理否则会爆炸.§r %n非常麻烦不是吗？%n所以你需要蒸馏水, 蒸馏水不会使锅炉钙化. 用干燥器处理淡水、海水、污水等等含水的液体和固体, 甚至三氧化钨都能得到蒸馏水, 不过最快捷、效率最高的还是处理淡水. 群峦的水抽出来可以直接灌进干燥器, 不用再去抽原版水了.
 
 # Quest: tfr.quest24.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAGA.name=§b§l硫酸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAGA.desc=硫酸非常重要, 他可以制作盐酸, 氢氟酸, 处理矿物等. 为了制作他你需要制作至少两台青铜搅拌机. %n%n第一台需要一个通风口输入空气, 输入你在焙烧炉获得的二氧化硫, 以及一个铂粉或者五氧化二钒(不消耗)制作三氧化硫%n%n第二个搅拌机输入三氧化硫和水, 制作硫酸. 越多越好！%n%n提交任务你需要制作一个蓄水槽, 蓄水槽贴在机器的输出口就可以得到液体. 蓄水槽也可以放在机器的自动输入口输入流体, 所以不用担心浪费. 这里你需要提交16000mb的液体.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAGA.desc=硫酸非常重要, 他可以制作盐酸, 氢氟酸, 处理矿物等. 为了制作他你需要制作至少两台青铜搅拌机. %n%n第一台需要一个通风口输入空气, 输入你在焙烧炉获得的二氧化硫, 以及一个铂粉或者五氧化二钒(不消耗)制作三氧化硫%n%n§e第二个搅拌机输入三氧化硫和水, 制作硫酸.§r 越多越好！%n%n提交任务你需要制作一个蓄水槽, 蓄水槽贴在机器的输出口就可以得到液体. 蓄水槽也可以放在机器的自动输入口输入流体, 所以不用担心浪费. §e这里你需要提交16000mb的液体.§r
 
 # Quest: tfr.quest28.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHA.name=破碎机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHA.desc=矿物处理的第一台机器. 必做. %nTFC的小型矿石可以通过RC碎石机获得, 但是他们不能直接在GT坩锅熔炼. 所以你需要进一步处理他们. %n破碎机可以自动把小型矿石破碎成粉碎矿石或者把原矿破碎成粉碎矿石, 产出是你用锤子打碎矿石的两倍. 无论怎样, 他都能为你提供几乎八倍的增产. (告别原始时代吧)%n%n然而它要用钻石来做, 加油寻找金伯利岩矿脉吧. %n%n金伯利岩挖掘时有几率掉落不同品质的钻石, 而其本身可以破碎机加工为粉碎钻石矿. 粉碎钻石矿可以洗净后在筛滤台筛滤出不同品质的钻石. %n%n你至少需要两个钻石制作它, 找不到金伯利岩的话可以看看其他任务奖励或者万用商店. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHA.desc=矿物处理的第一台机器. 必做. %nTFC的小型矿石可以通过RC碎石机获得, 但是他们不能直接在GT坩锅熔炼. 所以你需要进一步处理他们. %n§e破碎机可以自动把小型矿石破碎成粉碎矿石或者把原矿破碎成粉碎矿石, 产出是你用锤子打碎矿石的两倍.§r 无论怎样, 他都能为你提供几乎八倍的增产. (告别原始时代吧)%n%n然而它要用钻石来做, 加油寻找金伯利岩矿脉吧. %n%n金伯利岩挖掘时有几率掉落不同品质的钻石, 而其本身可以破碎机加工为粉碎钻石矿. 粉碎钻石矿可以洗净后在筛滤台筛滤出不同品质的钻石. %n%n§e你至少需要两个钻石制作它, 找不到金伯利岩的话可以看看其他任务奖励或者万用商店.§r
 
 # Quest: tfr.quest29.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHQ.name=洗矿机
@@ -526,7 +526,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHQ.desc=矿物处理的第二台机器.
 
 # Quest: tfr.quest30.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHg.name=研磨机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHg.desc=矿物处理的第三台机器. 必做. %n把你的洗净矿石磨成粉, 比研钵磨得多一点. 研磨出来的粉是1/72粉. 建议用木质储物桶装上1份的粉, 然后用漏斗或者物流管道将1/72粉输入进去, 就可以自动整理为1份的粉. %n如果嫌慢, 可以制作钢材质的. %n%n钻石板可以用无暇的钻石用锯子得到, 也可以用圆锯切割钻石
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAHg.desc=矿物处理的第三台机器. 必做. %n把你的洗净矿石磨成粉, 比研钵磨得多一点. 研磨出来的粉是1/72粉. §e建议用木质储物桶装上1份的粉, 然后用漏斗或者物流管道将1/72粉输入进去, 就可以自动整理为1份的粉.§r %n如果嫌慢, 可以制作钢材质的. %n%n钻石板可以用无暇的钻石用锯子得到, 也可以用圆锯切割钻石
 
 # Quest: tfr.quest32.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIA.name=§b§l不锈钢
@@ -558,11 +558,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAANA.desc=解放你的双手！将板弯�
 
 # Quest: tfr.quest53.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAANQ.name=盐酸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAANQ.desc=借助硫酸, 你可以获取别的酸, 它们将在之后的化工与矿物处理中发挥作用 %n%n盐酸的获取不算难, 你只需要将硫酸和盐/岩盐搅拌就可以了. %n%n提交任务你需要制作一个蓄水槽, 蓄水槽贴在机器的输出口就可以得到液体. 蓄水槽也可以放在机器的自动输入口输入流体, 所以不用担心浪费. 这里你需要提交16000mb的液体.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAANQ.desc=借助硫酸, 你可以获取别的酸, 它们将在之后的化工与矿物处理中发挥作用 %n%n盐酸的获取不算难, §e你只需要将硫酸和盐/岩盐搅拌就可以了.§r %n%n提交任务你需要制作一个蓄水槽, 蓄水槽贴在机器的输出口就可以得到液体. 蓄水槽也可以放在机器的自动输入口输入流体, 所以不用担心浪费. 这里你需要提交16000mb的液体.
 
 # Quest: tfr.quest54.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAANg.name=氢氟酸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAANg.desc=借助硫酸, 你可以获取别的酸, 它们将在之后的化工与矿物处理中发挥作用 %n%n氟化氢的获取有些难度, 你需要将硫酸和氟石搅拌就可以了. 以后你也可以通过电解的方式获取氟气. %n%n氟石的获取方式有很多, 最方便的应该就是洗锡石矿了. %n%n提交任务你需要制作一个蓄水槽, 蓄水槽贴在机器的输出口就可以得到液体. 蓄水槽也可以放在机器的自动输入口输入流体, 所以不用担心浪费. 这里你需要提交8000mb的液体. 如果做多了, 可以把两个以上储罐相邻摆放就可以均分液体
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAANg.desc=借助硫酸, 你可以获取别的酸, 它们将在之后的化工与矿物处理中发挥作用 %n%n氟化氢的获取有些难度, §e你需要将硫酸和氟石搅拌就可以了.§r 以后你也可以通过电解的方式获取氟气. %n%n氟石的获取方式有很多, 最方便的应该就是洗锡石矿了. %n%n提交任务你需要制作一个蓄水槽, 蓄水槽贴在机器的输出口就可以得到液体. 蓄水槽也可以放在机器的自动输入口输入流体, 所以不用担心浪费. §e这里你需要提交8000mb的液体.§r 如果做多了, 可以把两个以上储罐相邻摆放就可以均分液体
 
 # Quest: tfr.quest56.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOA.name=搅拌机
@@ -626,15 +626,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABBw.desc=使用洗矿机可以洗净粉�
 
 # Quest: tfr.quest280.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABGA.name=各种能量
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABGA.desc=GU(格雷通用能量表示单位, 仅用于计量, 多用于nei表示处理配方所消耗的理论能量)%n§cHU热能§r(燃烧室产生)、%n§2KU动能§r(引擎产生)、%n§aRU旋转能§r(涡轮机或者电动机产生)、%n§7SU蒸汽能§r(锅炉产生)、%n§9EU电能§r(发电机产生)、%n§eLU激光能§r(CO2激光器产生)、%n§5QU量子能§r(复制东西用的, 由量子充能器产生)、%n§bCU冷能§r(由半导体制冷器产生)%n§8MU磁能§r(电磁铁产生)%n§1TU时间能§r(浸洗器, 凝结器等不消耗能量的机器所消耗的名义能量)%n§4RF红石通量§r(红石能量的流动, 常用于低端机器)%n%n能量之间的转换(无损情况)：%n1GU=1§cHU§r=1§2KU§r=1§aRU§r=2§7SU§r=1§9EU§r=1§eLU§r=1§5QU§r=1§bCU§r=1§8MU§r=1§1TU§r=4§4RF
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABGA.desc=GU(格雷通用能量表示单位, 仅用于计量, 多用于nei表示处理配方所消耗的理论能量)%n§cHU热能§r(燃烧室产生)、%n§2KU动能§r(引擎产生)、%n§aRU旋转能§r(涡轮机或者电动机产生)、%n§7SU蒸汽能§r(锅炉产生)、%n§9EU电能§r(发电机产生)、%n§eLU激光能§r(CO2激光器产生)、%n§5QU量子能§r(复制东西用的, 由量子充能器产生)、%n§bCU冷能§r(由半导体制冷器产生)%n§8MU磁能§r(电磁铁产生)%n§1TU时间能§r(浸洗器, 凝结器等不消耗能量的机器所消耗的名义能量)%n§4RF红石通量§r(红石能量的流动, 常用于低端机器)%n%n能量之间的转换(无损情况)：%n§e1GU=1HU=1KU=1RU=2SU=1EU=1LU=1QU=1CU=1MU=1TU=4RF§r
 
 # Quest: tfr.quest287.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.name=机器损坏与爆炸
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.desc=1.过压: 机器接受过高的能量时, 若机器输入输出的能量中包含§9EU§r或§5QU§r, 则会立刻§c爆炸§r, 包含§cHU§r会立刻§6熔毁§r, 否则会立刻§e损坏§r并留下一地废料. %n%n2.泡水: 输入输出的能量中包含§cHU§r或§9EU§r的机器泡水/雨淋时可能§c爆炸§r. %n%n3.雷击: 输入输出含§9EU§r的机器被雷击时可能§c爆炸§r. %n%n4.起火: 输入输出含§9EU§r的机器起火时可能§c爆炸§r, 含§bCU§r的机器会§6熔毁 %n%nPS: 机器六面§c任意一面§r与水,雨,火等接触, 即视为机器泡水,起火等. %n%n§r对于你即将接触的机器: %n蒸汽引擎过热便会停机, 不会§e损坏§r. 而蒸汽涡轮机过压时waila会提示, 及时断开输入可以避免§e损坏§r%n其他普通机器仍按以上的规则处理.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABHw.desc=1.过压: 机器接受过高的能量时, §c若机器输入输出的能量中包含EU或QU, 则会立刻爆炸§r, 包含HU会立刻熔毁, 否则会立刻损坏并留下一地废料. %n%n2.泡水: 输入输出的能量中包含HU或EU的机器泡水/雨淋时可能爆炸. %n%n3.雷击: 输入输出含EU的机器被雷击时可能爆炸. %n%n4.起火: 输入输出含EU的机器起火时可能爆炸, 含CU的机器会熔毁 %n%nPS: §c机器六面任意一面与水,雨,火等接触, 即视为机器泡水,起火等.§r %n%n对于你即将接触的机器: %n蒸汽引擎过热便会停机, 不会损坏. 而§e蒸汽涡轮机过压时waila会提示, 及时断开输入可以避免损坏§r%n其他普通机器仍按以上的规则处理.
 
 # Quest: tfr.quest375.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdw.name=虽然有限但是还是很多
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABdw.desc=如果你家附近刚好有一个很大的淡水湖, 你可以试试旋转泵. 把旋转泵安装在高于湖底1格的地方, 用扳手把正面调整为朝下, 然后在背面通过蒸汽涡轮机输入RU能量. %n%n旋转泵四周有四个孔可以输出抽到的水, 用管道接上来即可. %n%n本来到这里就结束了的, 但是这里是群峦. 旋转泵从群峦的水里抽出来的是群峦的水, 不能灌进锅炉. %n%n而锅炉至少需要原版的水或者蒸馏水才能使用, 所以我送给你一个转换器. 可以将淡水直接转换为原版水. 如果不想用的话就做台干燥器吧, 那样还能避免钙化. %n
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABdw.desc=如果你家附近刚好有一个很大的淡水湖, 你可以试试旋转泵. §e把旋转泵安装在高于湖底1格的地方, 用扳手把正面调整为朝下, 然后在背面通过蒸汽涡轮机输入RU能量.§r %n%n旋转泵四周有四个孔可以输出抽到的水, 用管道接上来即可. %n%n本来到这里就结束了的, 但是这里是群峦. §c旋转泵从群峦的水里抽出来的是群峦的水, 不能灌进锅炉.§r %n%n而锅炉至少需要原版的水或者蒸馏水才能使用, 所以我送给你一个转换器. 可以将淡水直接转换为原版水. 如果不想用的话就做台干燥器吧, 那样还能避免钙化. %n
 
 # Quest: tfr.quest376.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABeA.name=无限水源抽取
@@ -702,7 +702,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADMw.desc=你可能在地底找到了油�
 
 # Quest: tfr.quest710.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADNQ.name=机器自动超频
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADNQ.desc=当你准备进行第一次机器升级的时候, 你就可能遇到超频问题. 部分机器在处理低级配方时会进行有损超频, §c可能导致无法制造物品§r. %n%n首先规定"能量等级", 16-64GU/t为1级, 64-256GU/t为2级, 256-1024GU/t为3级,  以此类推. %n%n机器和配方均有一个这样的能量等级, 当机器的能量等级高于配方等级时, 机器将会自动超频, 该配方的所需功率提升至4倍, 所需时间降低一半 (即配方所需总能量提升至2倍), 机器等级高几级, 该操作便会执行几次%n%n配方功率处于两个等级交界处时, 高低两级的机器都可以正常处理, 高级机器不会超频%n%n§6注意: 如果超频后功率不足, 实际工作速度还不如不超频的低级机器%n§r比如32GU/t的配方, 二级机器需要输入128GU/t才会工作, 此时速度与输入64GU/t的一级机器相同 §6如果你无法给予足够的超频后功率, 机器将会罢工§r. %n%n部分机器会标有"§e此机器可无损超频§r"的提示, 这意味着该机器不执行前文的有损超频规定, 输入功率比配方高几倍, 速度就快几倍.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADNQ.desc=辛辛苦苦把机器升了一级, 做起原来的东西反而更慢了? 你可能碰到了§c有损超频§r. 整合包里改过GT6的超频方式, 换机器前建议先看看说明里的§e超频倍数§r.%n%n机器和配方都有能量等级, 16~64GU/t为1级, 64~256GU/t为2级, 256~1024GU/t为3级, 以此类推. 机器比配方高一级就会自动超频一次, 高两级就超频两次.%n%n在供给相同能量的情况下, 每超频一次, 工作速度就要乘一次这台机器的超频倍数. 如果这个数小于1, 你就知道为什么会越换越慢了…%n%n正好卡在两个等级交界处的配方比较特殊, 比如64GU/t的配方, 1级和2级机器都能做, 2级机器也不会因此超频.%n%n§6给超频后的机器供不够能量的话, 还不如接着用原来的低级机器.§r
 
 # Quest: tfru.q233n
 betterquesting.quest.BUw-V13KRDml_NDs2fWYbA.name=大型坩埚
@@ -711,6 +711,14 @@ betterquesting.quest.BUw-V13KRDml_NDs2fWYbA.desc=这个巨大的钢块块可以�
 # Quest: tfru.q376n
 betterquesting.quest.Bs7UGsj5QAaEACRfu0d02A.name=阀门
 betterquesting.quest.Bs7UGsj5QAaEACRfu0d02A.desc=橡胶的密封度足够你制作控制液体流量的阀门了. 阀门初始状态为关闭, 流量为0, 使用活动扳手右键拧开阀门以提高流量, 潜行右键关闭阀门以降低流量.
+
+# Quest: tfru.q480n
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=研究模块与监视器绑定
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=监视器旁边一共才四个面, 哪放得下这么多台子? 好在你不用一次把它们全摆上去.%n%n§e单方块的研究台要紧贴监视器的前后左右, 放在上下面是没用的.§r 交物品, 研究记录和核素用研究物品台, 交流体就往流体研究台接管道或漏斗, 比如激光基础要用的二氧化碳.%n%n研究精确激光控制要在电流控制台上接线, 赛特斯应用要去识别台做识别, 碰到排布掩膜之类的题目就用填料台. 研究计算台可以向集群借算力, 做完用打印台印出研究数据放进数据库.%n%n多方块的就好办了, 潜行拿USB棒右键监视器, 松开潜行再右键能源研究台, AI研究台或本地研究计算机即可. 早期需要的普通算力用本地研究计算机就能解决, 具体搭法见「基础电子电路(焊接完成)」.%n%n拿放大镜右键研究台能看到绑上了没有, 在研究什么, 还缺什么. 一根USB棒只能记一个坐标, 建议给监视器和算力集群各准备一根.
+
+# Quest: tfru.q506n
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.name=应用研究组装机
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.desc=当早期机器无法承担更高功率的配方时，按投影搭建应用研究组装机。控制器后方两格放置数据库，接入EU，再按目标产物核对授权。%n%n准备制作光学显微镜时，可以用「光刻理论」研究数据试一试。
 
 # Quest: tfru.q314n
 betterquesting.quest.HaeZPnjrQ6e4eSGDQAzFdQ.name=迈向电力时代的阶梯
@@ -722,7 +730,23 @@ betterquesting.quest.KhweLwFxQtiJKqHDy4POtg.desc=这里是蒸汽时代选做的�
 
 # Quest: tfru.q299n
 betterquesting.quest.L0zLWS2gTj6-4_XLA8gcsw.name=还是不想挖矿?
-betterquesting.quest.L0zLWS2gTj6-4_XLA8gcsw.desc=既然原始人能用淘金盘找到矿物, 蒸汽人就应该用更蒸汽的方式找到更多的矿! %n%n使用破碎机破碎石头, 再用筛选机找到砂砾,沙子中隐藏的矿石! 等到你有能力制作电路板的时候, 还可以自动挖掘大量的石头用于供给这一过程. %n%n筛选配方出矿的种类和概率是根据筛选的砂砾或沙子所属的岩层中矿物的种类和丰度确定的.
+betterquesting.quest.L0zLWS2gTj6-4_XLA8gcsw.desc=既然原始人能用淘金盘找到矿物, 蒸汽人就应该用更蒸汽的方式找到更多的矿! %n%n使用破碎机破碎石头, 再用筛选机找到砂砾,沙子中隐藏的矿石! 等到你有能力制作电路板的时候, 还可以自动挖掘大量的石头用于供给这一过程. %n%n§e筛选配方出矿的种类和概率是根据筛选的砂砾或沙子所属的岩层中矿物的种类和丰度确定的.§r
+
+# Quest: tfru.q503n
+betterquesting.quest.LOwAeESaW_Kppu-qmxzyUw.name=研究识别台
+betterquesting.quest.LOwAeESaW_Kppu-qmxzyUw.desc=把识别台放在监视器的水平相邻位置。研究「赛特斯应用」时打开识别台，按提示完成识别校准，查看项目剩余的识别次数。
+
+# Quest: tfru.q508n
+betterquesting.quest.OAvARkr8UsSYE2f83ij64Q.name=应用研究反应堆
+betterquesting.quest.OAvARkr8UsSYE2f83ij64Q.desc=按投影搭好应用研究反应堆。先查看NEI中的研究反应配方，按产物准备研究授权，再接好EU和原料管道。为产物预留输出空间。
+
+# Quest: tfru.q481n
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.name=能源任务的输入方式
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.desc=为什么明明发了这么多电, 研究进度却一点都没涨? %n%n点开研究项目看看, 能源一栏除了总量还写着§e每一包至少要有多少能量§r. 包太小, 送得再多也没用.%n%nEU, RU和LU接基础能源研究台, MU, CU, NU, QU和TU接进阶的. 每种都有自己的输入口, 别往监视器, 荧光屏或普通能源仓上接.%n%n用投影器看看结构, 再拿放大镜右键研究台. 确认已经成形并绑定监视器, 选好要研究的项目, 打开研究台的开关, 就能用放大镜看到进度了.
+
+# Quest: tfru.q501n
+betterquesting.quest.TPUIl315XO2gCr2ECzSNVg.name=流体研究台
+betterquesting.quest.TPUIl315XO2gCr2ECzSNVg.desc=把流体研究台紧贴研究监视器的水平侧面。选中「激光基础」，用管道或漏斗送入二氧化碳，观察监视器上的流体提交进度。%n%n若流体送不进去，先确认当前项目仍需要这种流体，再核对流体形态。
 
 # Quest: tfru.q312n
 betterquesting.quest.UrGjsOcLTAycXwnLjA-OUg.name=动力加速
@@ -732,17 +756,53 @@ betterquesting.quest.UrGjsOcLTAycXwnLjA-OUg.desc=拥有了制造致密板的能�
 betterquesting.quest.UwtRvLUHTRuELDGjMg8xog.name=计压瓶
 betterquesting.quest.UwtRvLUHTRuELDGjMg8xog.desc=这个瓶子相当于一个可精确设定容量的储罐, 把它放地上后在不同位置右键可以设定容量. %n%n可用于处理部分精确流体配方, 注意耐腐蚀性和温度上限.
 
+# Quest: tfru.q483n
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.name=完成研究并解锁机器
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=研究做完了, 组装机却还是不肯干活? 你得把研究成果拿给它看.%n%n在监视器旁放一台研究打印台, 打开开关, 输出格留空. 选中的项目全部做完后等5秒左右, 就能拿到一份研究数据了.%n%n普通的研究数据库有9个格子, 把需要的研究数据放进去就行. §e数据不会消耗, 但拿出来相应的配方就不能用了.§r 嫌来回换麻烦的话, 把在线研究数据库紧贴监视器摆放, 只要监视器还在, 上面研究完的东西都可以直接用.%n%n第一次用可以照着「早期研究组装机」和「第一台电磁铁」试试. 用应用研究组装机的话, 数据库放在主方块正后方第2格, 别漏了工作台和外壳.
+
 # Quest: tfru.q203n
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.name=铬从哪来?
-betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.desc=你很快就会需要很多铬…不管是MV和HV的不锈钢塔, 还是EV的机械外壳. %n%n直接挖掘铬铁矿后洗矿可以获得少量铬, 前期的浸洗盆等足够了 %n处理铬铁矿粉需要MV电压, 但会剩余一些产物, 到HV才可以完全处理.%n你也可以离心洗矿获得的废水获取一些铬
+betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.desc=你很快就会需要很多铬…不管是MV和HV的不锈钢塔, 还是EV的机械外壳. %n%n直接挖掘铬铁矿后洗矿可以获得少量铬, 前期的浸洗盆等足够了 %n§e处理铬铁矿粉需要MV电压, 但会剩余一些产物, 到HV才可以完全处理.§r%n你也可以离心洗矿获得的废水获取一些铬
+
+# Quest: New Quest
+betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.name=
+betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.desc=
+
+# Quest: tfru.q522n
+betterquesting.quest.ZMIhMS7KVFOAFGtn7gdHFQ.name=气体压缩机
+betterquesting.quest.ZMIhMS7KVFOAFGtn7gdHFQ.desc=从青铜到铱任选一档气体压缩机。把气源接到输入侧，输出接压缩气体储罐，先用少量气体确认储量增长。
+
+# Quest: tfru.q502n
+betterquesting.quest._gUNnEa_VcKxYK4pVvSFEQ.name=研究电流控制台
+betterquesting.quest._gUNnEa_VcKxYK4pVvSFEQ.desc=把控制台放在研究监视器的水平相邻位置，选中「精确激光控制」。打开控制台，按题面调整线路，完成后回到监视器查看电流控制进度。
 
 # Quest: tfru.q286n
 betterquesting.quest._uhgx_QUTbCDSw32pU5tAA.name=传感器
-betterquesting.quest._uhgx_QUTbCDSw32pU5tAA.desc=使用传感器可以检测许多参数并§6输出红石信号§r, 具体请看各个传感器的详情. 使用§a螺丝刀§r右键左侧的图标处可以切换红石输出模式, §b空手§r右键按钮可以调整"<"">"等几个模式的边界值, 使用§a螺丝刀§r右键屏幕可以切换10/16进制, 使用§a螺丝刀§r右键按钮可以平滑数字变化.
+betterquesting.quest._uhgx_QUTbCDSw32pU5tAA.desc=使用传感器可以检测许多参数并输出红石信号, 具体请看各个传感器的详情. §e使用螺丝刀右键左侧的图标处可以切换红石输出模式§r, 空手右键按钮可以调整"<"">"等几个模式的边界值, §e使用螺丝刀右键屏幕可以切换10/16进制§r, 使用螺丝刀右键按钮可以平滑数字变化.
+
+# Quest: tfru.q504n
+betterquesting.quest.dH0IcwqRV12UiyGIwoDg6Q.name=早期研究组装机
+betterquesting.quest.dH0IcwqRV12UiyGIwoDg6Q.desc=用工作台制作控制器。按投影搭成宽3、深2、高2的结构，控制器在前排左侧，工作台在前排中央。%n%n§e沿控制器正后方数两格§r，在后墙外放研究数据库，留出插入研究数据的位置。用放大镜检查结构和授权状态。
 
 # Quest: tfru.q237n
 betterquesting.quest.dUhtgFPPTtum9Bx-e1kk4g.name=橡胶树
 betterquesting.quest.dUhtgFPPTtum9Bx-e1kk4g.desc=使用gt的橡胶树可以更快速获取橡胶, 种下树苗后找到树干上的洞, 放置收集袋, 橡胶就会开始产出了.
+
+# Quest: tfru.q523n
+betterquesting.quest.f4HJkCf2Xnq4tlT1-YM4RQ.name=大型压缩气体储罐
+betterquesting.quest.f4HJkCf2Xnq4tlT1-YM4RQ.desc=按所用罐体选择钢或不锈钢主阀门，按投影搭好储罐。接入气体压缩机，确认结构成型并能进出气体。
+
+# Quest: tfru.q507n
+betterquesting.quest.kQpKLyHMWOuZeSxDe5zjMQ.name=在线研究数据库
+betterquesting.quest.kQpKLyHMWOuZeSxDe5zjMQ.desc=将在线数据库贴在研究监视器旁，同时让它位于组装机的数据库位置。选一项已完成的研究，检查对应的组装配方能否启动。%n%n在线库直接读取监视器中的研究进度。移动监视器后记得重新检查连接。
+
+# Quest: tfru.q479n
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=研究系统总览
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=以前你只需要知道一台机器怎么合成, 现在还得让你的组装机也知道它怎么合成了…%n%n右键研究监视器, 在研究树上点一个可以研究的项目. 下面会告诉你需要哪些物品, 多少能量和算力, 还有哪些小游戏要做. 需要什么就给它配什么研究台, 暂时用不上的可以先不做.%n%n等每一项都做完, 用研究打印台印一份研究数据放进研究数据库, 研究装配机就能用这份数据做机器了.%n%n§c整棵研究树和你辛辛苦苦做出来的进度都存在监视器里, 别随手挖了!§r
+
+# Quest: New Quest
+betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.name=
+betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.desc=
 
 # Quest: tfru.q370n
 betterquesting.quest.rvVJI6xtQk62odF1ZkjGeg.name=不锈钢浸洗盆
@@ -752,9 +812,13 @@ betterquesting.quest.rvVJI6xtQk62odF1ZkjGeg.desc=木质浸洗盆无法承受高�
 betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.name=压缩气体储罐
 betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.desc=这种储罐可以以液态存储大量气体, 但需要使用气体压缩机输入. %n%n该储罐也有多方块版本的, 具有恐怖的气体储量
 
+# Quest: tfru.q466n
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.name=基础能源研究台
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.desc=研究要用电, 你却发现监视器哪一面都接不上电线…%n%n用投影器搭好3×1×3的研究台, 用青铜研究机壳和EU, RU, LU三个专用端口, 拿记有监视器坐标的USB棒右键研究台. 电线, 传动轴和激光各接各的口.%n%n§e先在监视器里选好研究项目, 看清要求的能量种类和每包大小.§r 研究台搭好并开启后, 符合当前任务要求的能量才会计入进度.
+
 # Quest: tfru.q443n
 betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.name=研究监视器
-betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=研究监视器保存整棵研究树、当前研究项目以及所有研究进度。普通右键打开研究界面，点击已解锁节点选择当前项目；潜行手持USB右键，可以把监视器坐标写入USB。%n%n所有研究模块最终都向“当前项目”推进。监视器被拆毁会丢失这棵树上的研究进度，竣工后不要随手挖掉。它本身不需要电力，但需要周围的研究模块、能源研究台和算力研究台实际完成各项任务。
+betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=§c先想好放在哪再放, 挖掉研究监视器会丢失研究进度!§r%n%n右键可以看到整棵研究树, 点一下已经开放的项目就可以开始研究了. 监视器自己不用电, 提交材料, 供能和提供算力是周围各个研究台的事, 它们只会帮你研究当前选中的项目.%n%n潜行拿USB棒右键监视器可以记下它的坐标, 搭建多方块研究台的时候会用到.
 
 
 ## Quest Line: tfr.line5.name
@@ -818,6 +882,10 @@ betterquesting.quest.lFZSqCy8SxihQZFVwtHQqQ.desc=将一开始的集成电路集�
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAw.name=Tier 4 - 电力时代
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAw.desc=一种高效的二级能源, 能够便捷的转换为其他能源, 还有更多独特的特性…它将陪伴你走向星辰大海.
 
+# Quest: tfru.q512n
+betterquesting.quest.1RDlfXgrVEyRwYS9MO6dMA.name=大型电路组装机
+betterquesting.quest.1RDlfXgrVEyRwYS9MO6dMA.desc=用T5电路组装机、双层钨钢板、机械臂、大师电路和细铂线，在应用研究组装机升级控制器。授权沿用「精确激光控制」。%n%n按投影搭建，给光能输入端供给LU。运行高功率配方时，同时核对单包大小和每刻的总输入。
+
 # Quest: tfru.q240n
 betterquesting.quest.1YS3AQyfTsq2xODMXTVhhA.name=网状任务线的真正起点
 betterquesting.quest.1YS3AQyfTsq2xODMXTVhhA.desc=从这里开始, 复杂的任务线被分到了数个子板块中, 这里将仅会留下最主要的时代节点, 请依次到石化革命, 计算学, AE, 航天子板块继续你的旅程. %n%n当你不知道做什么的时候，记得去参考科技线主研究台的主线
@@ -830,9 +898,13 @@ betterquesting.quest.3tBtgGcKSHWxbAOCaG5ifw.desc=使用精细线缆制作蚀刻�
 betterquesting.quest.4EjbsU9lTbaZbAwfH_T8Ug.name=光刻
 betterquesting.quest.4EjbsU9lTbaZbAwfH_T8Ug.desc=获得光刻胶后你便可以制作高算力, 高集成度的计算机了, 它们将会改变你生活的方方面面.
 
+# Quest: tfru.q467n
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.name=进阶能源研究台
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.desc=用基础能源研究台合成, 大小仍是3×1×3. 对照投影换上屏蔽研究机壳和MU, CU, NU, QU, TU五种输入口, 重新绑定监视器. 接线前照例看看要多大一包能量.%n%n§e建议再做一台基础能源研究台.§r 进阶的可没有EU口, 好在两台可以共用一个监视器.
+
 # Quest: tfru.q230n
 betterquesting.quest.90w0BotNQFSAHI8QhMcUwg.name=智能控制
-betterquesting.quest.90w0BotNQFSAHI8QhMcUwg.desc=这些飞轮组集成了控制单元, 可以在你用放大镜右键时显示当前功率和存储能量等, 同时, 飞轮到达最大转速时会自动切断输入, 输入电流过大时会仅接受可接受的电流, 不会因此损毁%n但是, 当输入电压超过外壳允许电压时仍会损坏外壳, 请注意. %n%n由于加入了润滑油, 智能版本的自然能量衰减更低, 还可以升级真空版本以尽可能降低衰减.
+betterquesting.quest.90w0BotNQFSAHI8QhMcUwg.desc=这些飞轮组集成了控制单元, 可以在你用放大镜右键时显示当前功率和存储能量等, 同时, 飞轮到达最大转速时会自动切断输入, 输入电流过大时会仅接受可接受的电流, 不会因此损毁%n但是, §c当输入电压超过外壳允许电压时仍会损坏外壳, 请注意.§r %n%n由于加入了润滑油, 智能版本的自然能量衰减更低, 还可以升级真空版本以尽可能降低衰减.
 
 # Quest: tfru.q254n
 betterquesting.quest.9hHfX_wWQLiEO6oAUGe-PA.name=MV电路组装
@@ -852,7 +924,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIg.desc=电解器或许是最能体现�
 
 # Quest: tfr.quest38.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJg.name=基础电子电路(焊接完成)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJg.desc=和制作镀锌钢的方式类似, 在不锈钢浸洗盆内导入熔融焊料, 再浸洗电路板就能得到电子电路. %n%n 要注意的是, 焊料一共有三种：铅, 锡, 钎焊合金(锡和锑9:1制成). 若分别使用铅或者锡作为焊料, 得到的电子电路会比电路板的等级§c低2/1级§r. §6焊接时请使用熔融钎焊合金焊接以避免不必要的损失.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJg.desc=和制作镀锌钢的方式类似, 在不锈钢浸洗盆内导入熔融焊料, 再浸洗电路板就能得到电子电路. %n%n 要注意的是, 焊料一共有三种：铅, 锡, 钎焊合金(锡和锑9:1制成). 若分别使用铅或者锡作为焊料, 得到的电子电路会比电路板的等级§c低2/1级§r. §6焊接时请使用熔融钎焊合金焊接以避免不必要的损失.%n%n§l§6第一份 Normal 算力§r%n留两枚基础电子电路，配合两根细铜线和一个青铜研究机壳，在工作台合成基础电路计算块。再准备一个本地研究计算机主方块和十个青铜研究机壳。%n%n搭成宽3、高2、深2的长方体。正面下排中央放主方块，正上方放计算块，其余位置填满机壳。%n%n手持USB棒潜行右键研究监视器，松开潜行后右键主方块。选中「低级电路设计」，确认Normal进度向512增长。主机无需外接电源，项目所需能量仍由能源研究台提供。
 
 # Quest: tfr.quest42.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKg.name=高温搅拌机
@@ -876,7 +948,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPA.desc=格雷6的进阶材料之一, �
 
 # Quest: tfr.quest61.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.name=§b§l铝
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.desc=格雷6的进阶材料之一. %n格雷5原版用电力高炉一烧就能得到的东西竟然变成了制作流程最复杂的材料之一…%n初期使用铝土矿与氢氧化钠浸洗, 之后与苏打水搅拌, 获得的氢氧化铝放入坩埚加热即可获得氧化铝, 之后与氟化铝和冰晶石一同电解即可.%n同样建议自动化. %n*氟化铝和冰晶石用量很小, 可以一次做一堆, 屯着用一年. %n你或许可以试着寻找冰晶石矿石.%n%n铝可以用来做无限水井和液体过滤器, 很重要的材料！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPQ.desc=格雷6的进阶材料之一. %n格雷5原版用电力高炉一烧就能得到的东西竟然变成了制作流程最复杂的材料之一…%n初期使用铝土矿与氢氧化钠浸洗, 之后与苏打水搅拌, §e获得的氢氧化铝放入坩埚加热即可获得氧化铝, 之后与氟化铝和冰晶石一同电解即可.§r%n同样建议自动化. %n*氟化铝和冰晶石用量很小, 可以一次做一堆, 屯着用一年. %n你或许可以试着寻找冰晶石矿石.%n%n铝可以用来做无限水井和液体过滤器, 很重要的材料！
 
 # Quest: tfr.quest62.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAPg.name=§l钨
@@ -912,7 +984,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAXw.desc=有了铝, 炼这玩意就不�
 
 # Quest: tfr.quest96.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYA.name=自动化！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYA.desc=过滤器有着只让特定种类物品/流体通过的作用, 在自动化中有着非常广泛的用途. 它的原材料之一是铝, 所以在得到铝前难以获得. %n%n手持装有要过滤液体的OB蓄水槽或者GT储罐右击液体过滤器就能标记流体, 物品过滤器则用物品, 用螺丝刀右击设置黑白名单. %n%n你已经拥有过滤器了, 去把钛、铝、铬、钨的自动化都做出来吧！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYA.desc=过滤器有着只让特定种类物品/流体通过的作用, 在自动化中有着非常广泛的用途. 它的原材料之一是铝, 所以在得到铝前难以获得. %n%n§e手持装有要过滤液体的OB蓄水槽或者GT储罐右击液体过滤器就能标记流体, 物品过滤器则用物品, 用螺丝刀右击设置黑白名单.§r %n%n你已经拥有过滤器了, 去把钛、铝、铬、钨的自动化都做出来吧！
 
 # Quest: tfr.quest103.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAZw.name=第六号元素
@@ -924,7 +996,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAcg.desc=需要一个 2xMV / 8xLV 级别
 
 # Quest: tfr.quest267.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABCw.name=低级电子电路
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABCw.desc=低级电子电路
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABCw.desc=有了基板和元件还不能组装低级电子电路, 你得先研究一下低级电路设计.%n%n卡在那512点Normal算力了? 翻回基础电子电路(焊接完成)看看怎么绑定本地研究计算机, 再拿放大镜看看它到底有多少算力.
 
 # Quest: tfr.quest568.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACOA.name=微型电机(LV)
@@ -1016,7 +1088,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADNg.desc=这种开关可以贴在机器�
 
 # Quest: tfru.q207n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADNw.name=红石开关
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADNw.desc=这种开关可以启停机器/能源, 一般与活动传感器配合, 在机器可以工作时才启动能源, 可以大幅节省燃料.%n%n红石开关只需要LV电路板, 但活动传感器需要MV的电路板, 但它节省的能源或许可以帮你许多. %n%n此外: 自动红石开关仅是额外允许完成当前生产进程, 却需要MV电路板. 可以后期再做.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADNw.desc=这种开关可以启停机器/能源, §e一般与活动传感器配合, 在机器可以工作时才启动能源, 可以大幅节省燃料.§r%n%n红石开关只需要LV电路板, 但活动传感器需要MV的电路板, 但它节省的能源或许可以帮你许多. %n%n此外: 自动红石开关仅是额外允许完成当前生产进程, 却需要MV电路板. 可以后期再做.
 
 # Quest: New Quest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADOA.name=
@@ -1036,7 +1108,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADjQ.desc=利用从地狱挖掘到的辉�
 
 # Quest: tfru.q403n
 betterquesting.quest.ClYjLYC5TZ2z_fIa5c2yiw.name=涡轮增压内燃
-betterquesting.quest.ClYjLYC5TZ2z_fIa5c2yiw.desc=使用数控车床制作的部件不会在产生令人不安的剧烈振动，气密性也更好。%n%n这意味着引擎有足够的强度使用涡轮增压，你可以制造涡轮泵入压缩空气，使燃料燃烧更充分的同时动力更强。%n%n所有手作内燃机都有对应的增压升级版本，此外，也可以制造锇和碳化特林-钍瑞铌合金材质的增压内燃机了
+betterquesting.quest.ClYjLYC5TZ2z_fIa5c2yiw.desc=使用数控车床制作的部件不会在产生令人不安的剧烈振动，气密性也更好。%n%n这意味着引擎有足够的强度使用涡轮增压，你可以制造涡轮泵入压缩空气，使燃料燃烧更充分的同时动力更强。%n%n§e所有手作内燃机都有对应的增压升级版本§r，此外，也可以制造锇和碳化特林-钍瑞铌合金材质的增压内燃机了
 
 # Quest: tfru.q327n
 betterquesting.quest.FxJEWODJSHaLqSyXYhj-qw.name=电弧高炉
@@ -1058,21 +1130,25 @@ betterquesting.quest.OYIaLDRCTG2x7y6hbaDMfA.desc=使用了大量珍贵的魔力�
 betterquesting.quest.SY6acegSQmKM7QRDrUFx8w.name=ae自动化
 betterquesting.quest.SY6acegSQmKM7QRDrUFx8w.desc=上天后你将会找到智金, 它可以帮助你控制me网络中物质数据流的规则流动, 使得更高级而智能的自动化成为可能. %n%n你应该尽量自动化你的大部分机器, 这样可以减少很多繁杂的工作.
 
+# Quest: tfru.q511n
+betterquesting.quest.W7-DdmbeVgi6bcIgofgh4Q.name=电路组装机升级
+betterquesting.quest.W7-DdmbeVgi6bcIgofgh4Q.desc=「精确激光控制」解锁T3至T5电路组装机。在应用研究组装机中按需制作任意一档。%n%n选型前先看目标配方需要多少LU/t，再核对光源和机器能接受的输入范围。准备扩建时留一台T5。
+
 # Quest: tfr.quest40.name
 betterquesting.quest.WhUkruM8Sn-3k9Rgk70ZaA.name=不想洗矿了就学化学吧
 betterquesting.quest.WhUkruM8Sn-3k9Rgk70ZaA.desc=请查看nei了解具体配方,当前阶段铬处理会剩下一种较难处理的含铬产物, 当你进入HV后可以将铬铁矿彻底处理为铬. 注意铬铁矿处理中的副产物并不是完全自循环的,你需要额外补充少量硫酸和许多氧气.
 
 # Quest: tfr.quest593.name
 betterquesting.quest._z-uPJ-MQAWQqg353HXdVw.name=存储电力
-betterquesting.quest._z-uPJ-MQAWQqg353HXdVw.desc=电池盒里可以放四个电池, 每个电池可输出1A的电流, 但是不能高于电池盒的电压. 放进电池盒里的电池可以被充电, 也可以被放电. 电力工具和装备可以充电但不能放电, 比如电动扳手, 电钻, 喷气背包等. 充电之前, 注意电压等级哦. %n%n有塑料之前你只能制作铅酸电池, 碱性电池和镍镉电池的容量相同, 取决于你有哪种矿物. 电池单元可以右键装有合适流体的储罐上的龙头来罐装, 并不一定要灌装机.
+betterquesting.quest._z-uPJ-MQAWQqg353HXdVw.desc=电池盒里可以放四个电池, §e每个电池可输出1A的电流, 但是不能高于电池盒的电压.§r 放进电池盒里的电池可以被充电, 也可以被放电. 电力工具和装备可以充电但不能放电, 比如电动扳手, 电钻, 喷气背包等. 充电之前, 注意电压等级哦. %n%n有塑料之前你只能制作铅酸电池, 碱性电池和镍镉电池的容量相同, 取决于你有哪种矿物. 电池单元可以右键装有合适流体的储罐上的龙头来罐装, 并不一定要灌装机.
 
 # Quest: tfru.q326n
 betterquesting.quest.eJHPEyhHT56gxt-wtagwhw.name=电磁坩埚
-betterquesting.quest.eJHPEyhHT56gxt-wtagwhw.desc=利用线圈对金属进行隔空加热, 可以达到极高的温度, 而且效率很高. 但与此同时, 它的耗电量相当高, 还具有一定限制和风险: %n%n它无法处理完全由非金属组成的物品, 不能用于制作合金, 输入功率低于下限时内部所有物质都会损毁. %n%n电磁坩埚屏幕是操控坩埚内物质流向内部磁控模具的, 内部磁控模具有冷却, 可以导出的更快, 空手右键可以以当前形状导出物质, 不会检测坩埚内剩余物质是否足够, 使用其他形状的物品右键可以将成型目标设置为该形状, 点击蓝条开启红石控制的自动导出(有红石充能时不导出), 点击红条销毁模具内物质. 在屏幕下面放置漏斗即可导出物品.
+betterquesting.quest.eJHPEyhHT56gxt-wtagwhw.desc=利用线圈对金属进行隔空加热, 可以达到极高的温度, 而且效率很高. 但与此同时, 它的耗电量相当高, 还具有一定限制和风险: %n%n它无法处理完全由非金属组成的物品, 不能用于制作合金, §c输入功率低于下限时内部所有物质都会损毁.§r %n%n电磁坩埚屏幕是操控坩埚内物质流向内部磁控模具的, 内部磁控模具有冷却, 可以导出的更快, 空手右键可以以当前形状导出物质, 不会检测坩埚内剩余物质是否足够, 使用其他形状的物品右键可以将成型目标设置为该形状, §e点击蓝条开启红石控制的自动导出(有红石充能时不导出)§r, 点击红条销毁模具内物质. 在屏幕下面放置漏斗即可导出物品.
 
 # Quest: tfru.q236n
 betterquesting.quest.ebL6rnt9Tdie--ANgC0sAw.name=发电,变压,输电,耗电
-betterquesting.quest.ebL6rnt9Tdie--ANgC0sAw.desc=GT6的电路规则众说纷纭, 这里是根据gt代码确定的规则, 可以确保正确, 当你建设电网遇到困难时, 记得使用万用表(MV电路板后的任务有)详细检测§b电流§a电压§r, 根据该任务确定修改方法. %n%n大部分发电机会输出§anEU/A§r的§b1A电流§r, 通过变压器可以降低§a电压§r到原来的1/4, 并将§b电流§r提高到§b4A§r, 一个变压器仅能降压§b1A§r高电压到原来的1/4, 但可以升压最多§b16A§r电流至尽量接近输出上限(仅接受整数电流).机器§6仅§r在§a电压§r大于输入下限时接受电流%n%n供能充足时, 机器会接受刚好使缓存大于输入上限的(整数)§b电流§r, 从缓存中消耗(输入上限)的能量, 剩余的能量会保存在缓存中, 使得下一刻接受的§b电流§r可能更少. §7(大部分机器频繁闪烁的情况均是此条规则作祟)§r%n%n供能不足时, 机器会使用掉全部§b电流§r, 计算出提供功率=§a电压§r*§b电流§r, 若提供功率小于需求功率§7(即配方功率或超频后的配方功率, 超频规则见蒸汽时代任务线"机器自动超频")§r, 机器会罢工, 否则会加速(提供功率/需求功率)倍, 但右下角进度条的总时间不会变化, 而是进度增加的更快.%n%n举例: 为普通MV机器(2级机器)供能§a120EU/A§r * §b1A/t§r时, 若配方需求功率为§e80EU/t§r(2级配方), 机器会以1.5倍速工作, 进度每秒增加1.5秒, 若配方需求§e32EU/t§r(1级配方), 机器会有损超频(功率*4, 速度*2), 需求功率变为§e128EU/t§r, 机器罢工, 若输入功率加至128EU, 机器会以2倍速工作. 标有无损超频的机器会运行无损超频规则, 既不会因超频罢工也不会减速, 此时输入128EU会以4倍速工作. %n%n为普通MV机器供能§a120EU/A §r* §b16A/t§r时, 初始缓存为0, 因而机器需求功率为§e256EU§r(输入上限), 机器会接受§b3A电流§r(§e360EU§r)并消耗§e256EU§r, 缓存变为§e104EU§r, 下一刻时机器需求功率是§e256-104EU(152EU)§r, 将只接受2§bA电流§r(§e240EU§r)存入缓存(§e345EU§r), 消耗§e256EU§r后缓存变为§e89EU§r, 以此类推.
+betterquesting.quest.ebL6rnt9Tdie--ANgC0sAw.desc=GT6的电路规则众说纷纭, 这里是根据gt代码确定的规则, 可以确保正确, 当你建设电网遇到困难时, 记得使用万用表(MV电路板后的任务有)详细检测电流电压, 根据该任务确定修改方法. %n%n大部分发电机会输出nEU/A的1A电流, §e通过变压器可以降低电压到原来的1/4, 并将电流提高到4A§r, 一个变压器仅能降压1A高电压到原来的1/4, 但可以升压最多16A电流至尽量接近输出上限(仅接受整数电流).§e机器仅在电压大于输入下限时接受电流§r%n%n供能充足时, 机器会接受刚好使缓存大于输入上限的(整数)电流, 从缓存中消耗(输入上限)的能量, 剩余的能量会保存在缓存中, 使得下一刻接受的电流可能更少. (大部分机器频繁闪烁的情况均是此条规则作祟)%n%n供能不足时, 机器会使用掉全部电流, §e计算出提供功率=电压*电流§r, 若提供功率小于需求功率(即配方功率或超频后的配方功率, 超频规则见蒸汽时代任务线"机器自动超频"), 机器会罢工, 否则会加速(提供功率/需求功率)倍, 但右下角进度条的总时间不会变化, 而是进度增加的更快.%n%n举例: 为普通MV机器(2级机器)供能120EU/A * 1A/t时, 若配方需求功率为80EU/t(2级配方), 机器会以1.5倍速工作, 进度每秒增加1.5秒, 若配方需求32EU/t(1级配方), 机器会有损超频(功率*4, 速度*2), 需求功率变为128EU/t, 机器罢工, 若输入功率加至128EU, 机器会以2倍速工作. 标有无损超频的机器会运行无损超频规则, 既不会因超频罢工也不会减速, 此时输入128EU会以4倍速工作. %n%n为普通MV机器供能120EU/A * 16A/t时, 初始缓存为0, 因而机器需求功率为256EU(输入上限), §e机器会接受3A电流(360EU)并消耗256EU, 缓存变为104EU§r, 下一刻时机器需求功率是256-104EU(152EU), 将只接受2A电流(240EU)存入缓存(345EU), 消耗256EU后缓存变为89EU, 以此类推.
 
 # Quest: tfru.q244n
 betterquesting.quest.iiBWGawQQS-Lxd_EkIUekg.name=入门计算机
@@ -1096,7 +1172,11 @@ betterquesting.quest.q-ciLTrGScO7ESytMQub2g.desc=集耐高温和大容量于一�
 
 # Quest: tfru.q246n
 betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.name=保持绝对纯洁
-betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.desc=不管怎样, 你应该获得了足够数量的稀有气体, 使用它们保护你的单晶硅尽可能的纯净, 这可以进一步提高晶体管的密度, 提升算力. %n前往计算机线构建下一种计算机, 你需要从头开始, 制作极度纯净的单晶硅.
+betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.desc=不管怎样, 你应该获得了足够数量的稀有气体, 使用它们保护你的单晶硅尽可能的纯净, 这可以进一步提高晶体管的密度, 提升算力. %n前往计算机线构建下一种计算机, 你需要从头开始, 制作极度纯净的单晶硅.%n%n下一代芯片需要「计算机T3」研究。先在「入门计算机」之后依次完成「原子结构」和「原子核理论」。
+
+# Quest: tfru.q509n
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.name=本地研究计算机
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.desc=制作本地研究计算机主方块和任一档电路计算块。基础档只需两个基础电路、两根细铜线和一个青铜研究机壳。%n%n§e单块配置§r%n搭成宽3、高2、深2的长方体，正面下排中央放主方块，正上方放计算块，剩下十格填青铜研究机壳。后排中列两格也可改装计算块。%n%n手持USB棒潜行右键研究监视器，松开潜行后右键主方块。在「低级电路设计」中观察512 Normal的进度。主机无需外接电源，研究所需能量另由能源研究台提供。
 
 
 ## Quest Line: tfru.l0n
@@ -1125,7 +1205,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADeA.desc=在外星能找到的铀矿, �
 
 # Quest: tfru.q173n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADfQ.name=裂变机制详解
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADfQ.desc=可控核裂变反应, 即为燃料棒中的重原子核因受到中子, 转为高能态后分裂变成其他原子并放出热能和更多中子的过程. 这个过程中涉及的重要概念包括以下内容：%n%n§l燃料棒§r：即核燃料, 核裂变反应的主要消耗物质. 在GT6中有以下几个参数：%n- 1.§an§r：中子数, 当前(燃料、控制)棒上的中子数. GT6中, 核燃料棒的数据每隔一定时间更新一次, 其中棒上最重要的属性就是当前时刻棒上含有的中子数, 这个中子数涉及到后续的热量产生与向外释放的数量. %n- 2.§aSelf§r：核燃料棒自身反应发送给自己的中子数, 维持了核反应的基础运行. %n- 3.§aEmission§r：燃料棒向四周其他(燃料、控制)棒发送的中子, 这与上面的Self是互不相干的属性. %n- 4.§aFactor§r：增殖比率, 当燃料棒除去向自己发送的的中子数外, 剩余数量的中子会按这个比率进行缩放并释放. %n- 5.§aMaximum§r：最大稳定中子数, 一个燃料棒如果接受过量的中子, 它的反应会加快, 同时对棒本身的耐久会非线性的增大. 这个过量的边界值就是这个§aMaximum§r值. %n%n§l控制棒§r：对核反应进行调控的棒, 包括以下4种：%n- 1.中子吸收棒§r：吸收中子热量, 并高效率转化为热能的控制棒, 产热量有：§aQ §r= §an §r* §b2 其中§aQ§r单位为§cHU/t§r, §an§r为中子数%n- 2.中子反射棒§r：将某个方向发射来的中子完整地原路反射回去. %n- 3.慢化剂棒§r：对射入的 中子减速并反射, 这会导致有效反应的中子数增加. 在标准情况下, 它会反射某个射来的中子, 如果多个方向, 那么根据射来的方向数, 每一个方向反射的中子数将会乘上这个方向数量, 如东方向射来§aa§r个中子, 西方向射来§ab§r个中子, 北方向射来§ac§r个中子, 则慢化棒向东反射§a3a§r个中子, 向西方反射§a3b§r个, 向北方反射§a3c§r个. 同时, 慢化剂棒会对相邻的燃料棒附加慢化的属性, 加快燃料棒的消耗. %n- 4.增殖棒§r：接收中子转化为含有另外一种元素燃料棒的控制棒, 接收中子并转化, 并且速度会越来越快, 慢化的中子不能用于进行转化. %n%n§l反应堆核心§r：核反应发生的环境, 存储冷却液, 热冷却液, 反应棒. 可以通过红石以类似控制机器的方式控制核心的运行与否, 也可以通过软锤敲击的方式禁止或开启某个(燃料、控制)棒工作. %n冷却液：与棒直接接触的液体, 起到承受核反应堆热量和中子辐照的介质. 不仅仅是传递能量的媒介, 还会影响到燃料棒的各项属性, 同时不同的冷却液在被加热和被中子辐照后会有不同的效果, 核燃料棒与冷却液的配套选择是核反应设计的高阶技巧, 常用的冷却液通常会是IC工业冷却液和二氧化碳. %n%n§l中子增殖判定与计算§r%n%n核裂变反应的核心在于利用不断增长的中子进行产热和再利用, 所以计算每个燃料棒获得和发射的中子是必要的. 在GT6中, 一个棒只能和相邻的棒交换中子. 如图中在同一红圈内的棒都视为相邻%n%n每一个棒会向相邻的棒发射中子, 发射量的数值为：%n%n    §aE_n §r= §aEmission §r+ §c( §an§r-§aSelf §c) §r* §aFactor§r%n若§c( §an§r-§aSelf §c)§r<0, 则视为0 %n参数含义见上方的解释. 注意燃料棒的各项数值会根据冷却液变化而不同. %n%n而某一个棒上的中子量为棒向自身发射的中子数与周围向自己发射的中子数之和：%n%n    §an §r= §aSelf§r + §aE_1 §r+ §aE_2 §r+ ⋯%n%n注意, 中子数不是一个存量, 它不是你电池盒里面的电, 而是一个累计的接收值, 这个值同时也是你的棒产生热量的标准值, 在燃料棒中, 中子数就是你产热量的数值, 在吸收棒中, 产热量会变成这个数值的2倍, 反射棒不会产热. %n%n但很明显, 这个中子数在某种情况下会不断不断地增加, 比如在某一种燃料棒的§aFactor§r为§b1/3§r, §aEmission§r是§b2048§r, §aSelf§r是§b512§r, 有5个棒以十字排列, 中间是燃料棒, 四周是反射棒. %n%n刚刚开机时. 这个棒发射的中子数是：%n%n    §aE_0 = §b2048§r%n%n由于四周都是反射棒, 向四周发射的中子全部反射回来了, 所以下一刻的中子数将从0变为%n%n    §an_1 §r= §b512 §r+ §b2048 §r* §b4 §r= §b8704§r%n%n发射量变为%n%n    §aE_1 §r= (§b8704§r - §b512 §r)* §b1/3 §r+ §b2048 §r= §b4778§r%n%n而下一个时刻的中子数%n%n    §an_2 §r= §b512 §r+ §b4778 §r* §b4 §r= §b19642§r%n%n如果你一直计算下去, 你会发现中子数越来越多. 事实上, 如果我们列一个递推公式：%n%n    §an_i §r= §aself §r+( §an_{i-1} §r- §aself §r)* §afactor §r* §b4 §r+ §b4 §r* §aEmission §r= §an_{i-1} §r*§b 4 §r* §afactor §r+( §b1 §r- §b4 §r* §afactor §r)* §aself §r+ §b4 §r* §aEmission§r%n%n如果要让上面的 §an_i§r 比 §an_{i-1}§r 大, 只需要%n%n    §an_{i-1} §r>= §aself §r+ §aEmmision §r/ ( §b1/4 §r- §afactor §r)%n%n注意启动时是没有中子的, 即如果 §aself §r+ §aEmmision §r/ ( §b1/4 §r- §afactor §r)< §b0 §r, 那么就能顺利实现中子从开机就一直不断增长增长增长增长, 直到你的冷却液全部耗尽, 你的燃料和控制棒全部溶解. %n%n但是以上的情况可以通过强行关机来制止, 所以无限增长往往是高功率的关键, 不能无限增加的反应堆我们称为稳定反应堆, 通过红石控制, 保证反应堆工作在无限增长状态但中子数不至于过多的反应堆我们称为超临界反应堆. 一般来说超临界反应堆具有更高的应用价值.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADfQ.desc=可控核裂变反应, 即为燃料棒中的重原子核因受到中子, 转为高能态后分裂变成其他原子并放出热能和更多中子的过程. 这个过程中涉及的重要概念包括以下内容：%n%n§l燃料棒§r：即核燃料, 核裂变反应的主要消耗物质. 在GT6中有以下几个参数：%n- 1.n：中子数, 当前(燃料、控制)棒上的中子数. GT6中, 核燃料棒的数据每隔一定时间更新一次, 其中棒上最重要的属性就是当前时刻棒上含有的中子数, 这个中子数涉及到后续的热量产生与向外释放的数量. %n- 2.Self：核燃料棒自身反应发送给自己的中子数, 维持了核反应的基础运行. %n- 3.Emission：燃料棒向四周其他(燃料、控制)棒发送的中子, 这与上面的Self是互不相干的属性. %n- 4.Factor：增殖比率, 当燃料棒除去向自己发送的的中子数外, 剩余数量的中子会按这个比率进行缩放并释放. %n- 5.Maximum：最大稳定中子数, 一个燃料棒如果接受过量的中子, 它的反应会加快, 同时对棒本身的耐久会非线性的增大. 这个过量的边界值就是这个Maximum值. %n%n§l控制棒§r：对核反应进行调控的棒, 包括以下4种：%n- 1.中子吸收棒：吸收中子热量, 并高效率转化为热能的控制棒, 产热量有：Q = n * 2 其中Q单位为HU/t, n为中子数%n- 2.中子反射棒：将某个方向发射来的中子完整地原路反射回去. %n- 3.慢化剂棒：对射入的 中子减速并反射, 这会导致有效反应的中子数增加. 在标准情况下, 它会反射某个射来的中子, 如果多个方向, 那么根据射来的方向数, 每一个方向反射的中子数将会乘上这个方向数量, 如东方向射来a个中子, 西方向射来b个中子, 北方向射来c个中子, 则慢化棒向东反射3a个中子, 向西方反射3b个, 向北方反射3c个. 同时, 慢化剂棒会对相邻的燃料棒附加慢化的属性, 加快燃料棒的消耗. %n- 4.增殖棒：接收中子转化为含有另外一种元素燃料棒的控制棒, 接收中子并转化, 并且速度会越来越快, 慢化的中子不能用于进行转化. %n%n§l反应堆核心§r：核反应发生的环境, 存储冷却液, 热冷却液, 反应棒. 可以通过红石以类似控制机器的方式控制核心的运行与否, 也可以通过软锤敲击的方式禁止或开启某个(燃料、控制)棒工作. %n冷却液：与棒直接接触的液体, 起到承受核反应堆热量和中子辐照的介质. 不仅仅是传递能量的媒介, 还会影响到燃料棒的各项属性, 同时不同的冷却液在被加热和被中子辐照后会有不同的效果, 核燃料棒与冷却液的配套选择是核反应设计的高阶技巧, 常用的冷却液通常会是IC工业冷却液和二氧化碳. %n%n§l中子增殖判定与计算§r%n%n核裂变反应的核心在于利用不断增长的中子进行产热和再利用, 所以计算每个燃料棒获得和发射的中子是必要的. 在GT6中, 一个棒只能和相邻的棒交换中子. 如图中在同一红圈内的棒都视为相邻%n%n每一个棒会向相邻的棒发射中子, 发射量的数值为：%n%n    §eE_n = Emission + ( n-Self ) * Factor§r%n若( n-Self )<0, 则视为0 %n参数含义见上方的解释. 注意燃料棒的各项数值会根据冷却液变化而不同. %n%n而某一个棒上的中子量为棒向自身发射的中子数与周围向自己发射的中子数之和：%n%n    §en = Self + E_1 + E_2 + ⋯§r%n%n注意, 中子数不是一个存量, 它不是你电池盒里面的电, 而是一个累计的接收值, 这个值同时也是你的棒产生热量的标准值, 在燃料棒中, 中子数就是你产热量的数值, 在吸收棒中, 产热量会变成这个数值的2倍, 反射棒不会产热. %n%n但很明显, 这个中子数在某种情况下会不断不断地增加, 比如在某一种燃料棒的Factor为1/3, Emission是2048, Self是512, 有5个棒以十字排列, 中间是燃料棒, 四周是反射棒. %n%n刚刚开机时. 这个棒发射的中子数是：%n%n    E_0 = 2048%n%n由于四周都是反射棒, 向四周发射的中子全部反射回来了, 所以下一刻的中子数将从0变为%n%n    n_1 = 512 + 2048 * 4 = 8704%n%n发射量变为%n%n    E_1 = (8704 - 512 )* 1/3 + 2048 = 4778%n%n而下一个时刻的中子数%n%n    n_2 = 512 + 4778 * 4 = 19642%n%n如果你一直计算下去, 你会发现中子数越来越多. 事实上, 如果我们列一个递推公式：%n%n    n_i = self +( n_{i-1} - self )* factor * 4 + 4 * Emission = n_{i-1} * 4 * factor +( 1 - 4 * factor )* self + 4 * Emission%n%n如果要让上面的 n_i 比 n_{i-1} 大, 只需要%n%n    n_{i-1} >= self + Emmision / ( 1/4 - factor )%n%n注意启动时是没有中子的, 即如果 self + Emmision / ( 1/4 - factor )< 0 , 那么就能顺利实现中子从开机就一直不断增长增长增长增长, §c直到你的冷却液全部耗尽, 你的燃料和控制棒全部溶解.§r %n%n但是以上的情况可以通过强行关机来制止, 所以无限增长往往是高功率的关键, 不能无限增加的反应堆我们称为稳定反应堆, 通过红石控制, 保证反应堆工作在无限增长状态但中子数不至于过多的反应堆我们称为超临界反应堆. 一般来说超临界反应堆具有更高的应用价值.
 
 # Quest: tfru.q372n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADfg.name=裂变指南
@@ -1165,48 +1245,56 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADhw.desc=沥青铀矿处理后剩下的�
 
 # Quest: tfru.q221n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADkA.name=增殖棒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADkA.desc=用于吸收中子产出独特的材料. 查看tooltip即可了解机制. 使用时需要注意燃料棒的慢化情况. 慢化的燃料棒在右下角的waila上有一个橙色的M. 同时注意损耗值是每个输入都会减一次. 你需要钴-60棒来制作探伤仪, 以保证检测出高速涡轮等部件的隐藏弱点和裂纹, 不会在运行中突然爆炸.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADkA.desc=用于吸收中子产出独特的材料. 查看tooltip即可了解机制. 使用时需要注意燃料棒的慢化情况. 慢化的燃料棒在右下角的waila上有一个橙色的M. 同时注意损耗值是每个输入都会减一次. §e你需要钴-60棒来制作探伤仪, 以保证检测出高速涡轮等部件的隐藏弱点和裂纹§r, 不会在运行中突然爆炸.
+
+# Quest: tfru.q521n
+betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.name=中子液体增殖附件
+betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.desc=查看NEI的中子吸收配方，按配方准备输入流体。将附件装到能够接收中子的位置，并为不同产物分别预留输出。%n%n可以先试用液氯制氩，检查中子输入和流体输出。
 
 # Quest: tfru.q200n
 betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.name=正在制作..
 betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.desc=你来到了世界的尽头
 
-# Quest: tfru.q200n
-betterquesting.quest.ZQ7nu2i9S7-Qzw8jGlvk9Q.name=正在制作..
-betterquesting.quest.ZQ7nu2i9S7-Qzw8jGlvk9Q.desc=你来到了世界的尽头
-
 # Quest: tfru.q398n
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.name=坏了坏了...
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.desc=§a关于辐射§r: 反应堆运行时会在周围产生辐射, 范围最远可达200格以上, 当你身上携带有含辐射的物品时也会辐射你自己. 辐射会产生多种负面效果, 并且§6死亡无法完全清除§r. %n%n§6关于爆炸§r: 很遗憾(?), GT6的核反应堆目前§a还不会产生任何爆炸§r. 当反应堆某个核心方块上产生的热量无法被冷却剂吸收时, 这个方块便会过热, 此时该方块上的四个槽位的棒会§6立刻消失§r. 冷却剂失效的情况如下: 冷却剂不足, 热的冷却剂储量已满, 中子数过高以至于反应堆内的冷却剂吸收不全.
 
-# Quest: tfru.q200n
-betterquesting.quest.hJzaNKdXToizIObp7zP1-g.name=正在制作..
-betterquesting.quest.hJzaNKdXToizIObp7zP1-g.desc=你来到了世界的尽头
+# Quest: tfru.q468n
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.name=裂变堆中子能转换器
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=以前你要想办法把从裂变堆里跑出来的中子挡住, 现在可以顺便把它们收集起来用了.%n%n将转换器水平贴在裂变堆侧面, 正面留给NU输出. 每吸收一个未慢化的中子就能攒下1NU, §e攒够8,192NU才会从正面输出一包.§r%n%n可以接进阶能源研究台的NU口或强力物质合成炉的亚量子束流接口. 攒够了还不输出的话, 看看开关和正面的连接.
 
 
 ## Quest Line: tfru.l4n
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.name=Tier 6 - 膨胀时代
-betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=利用多方块的能源和多方块的机器极大的提升你的产能.
+betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=机器越造越大, 芯片倒是越做越小了…%n%n把计算机连成集群, 在失重环境里生长单晶, 再试试两种不同的核聚变. 如果家里的电和矿跟不上了, 不妨看看大涡轮, 大型机器和小行星采矿.
 
 # Quest: tfru.q441n
 betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=计算集群
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=计算节点、存储节点、交换设备、冷却与高压配电被装进同一座建筑，算力第一次成为可以扩建的生产资料。%n%n本节点解锁三档无线集群控制器：§e3×3×3的标准控制器、5×3×5的大型控制器和7×6×7的巨型控制器§r。外壳使用不锈钢壁板，大型与巨型型号夹有结构玻璃；顶部计算槽分别提供1、4和18个计算节点位置。%n%n控制器之间可以加入同一个集群，把算力聚合起来对外提供。§c所有算力用户和控制器都必须在可加载、可连通的512格范围内。§r
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=一台计算机算得太慢, 多装几台不就好了? %n%n研究计算机T4后就可以研究计算集群了. 把数据放进数据库, 用研究装配机做出无线集群控制器, 再用投影器看看结构.%n%n标准, 大型和巨型控制器分别能装1, 4和18个计算节点, §e空着的槽可不会帮你算东西§r, 记得装上简易计算集群或计算集群. 用柱塞建立集群, 再把其它控制器和研究计算台等接进去, 详见「创建与合并集群」和「绑定算力用户与无线节点」.
+
+# Quest: tfru.q482n
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=算力任务的输入方式
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=还没做出计算集群就要用算力了? 早期用本地研究计算机直接给监视器提供Normal就行了.%n%n有了集群以后, 把研究计算台紧贴监视器放在同一高度. §e拿记有集群控制器坐标的USB棒潜行右键研究计算台.§r 这次记的是控制器的坐标, 别顺手又去点监视器了.%n%n选一个还缺算力的研究, 打开计算台, 用放大镜看看. 假如还差100点, 集群空着200点, 它只会借100点. 只空着50点就先用50点. 做完, 关机, 集群离线或结构断开后都会归还.%n%n借不到的话看看控制器在不在线, 还有没有空闲算力. Normal, Biology, Quantum和Spacetime四种算力不能混用.
 
 # Quest: tfru.q333n
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=小行星勘测塔
-betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=§l§6小行星勘测塔§r%n%n使用它进行小行星勘测, 该机器需要上方没有方块遮挡, 否则§c不会§r成型, 同时需要周围亮度足够低才可以正常工作. 当显示工作完成时可以放入U盘获得小行星数据
+betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=大白天的你能看到几颗星星? %n%n给勘测塔找个足够暗的地方, §e正上方不要有遮挡§r, 接上电就可以开始勘测了. 等主方块显示勘测完成后再插入U盘, 把小行星的数据带到发射塔去.
 
 # Quest: tfru.q448n
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.name=感应无线输电
-betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=§l§6感应无线输电§r%n%n感应无线输电把变压器尺度的磁耦合扩展为厂区级配电网。%n%n用分析纯铜、分析纯银、PEEK绝缘、石墨烯细线和感应耦合部件制作感应式无线储能塔与感应式无线能量接收端。能量可以跨过没有实体电缆的区域传输，但距离越远损耗越高，并且当前只能稳定传输EU。它适合连接§c无法§r铺线的移动设备、跨峡谷设施和危险区域，§c不会§r替代厂内高效率短距离导线。
+betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=跨过走廊的那几根电线终于可以拆了.%n%n研究完成后用研究装配机制作感应式无线储能塔, 对照投影搭好, 在用电的地方放一个感应式接收端. 拿USB棒右键接收端, 再普通右键储能塔即可.%n%n一座塔最多带8个接收端, §e只能在同一维度64格内传输EU§r, 离得越远损耗越大. 别忘了加载接收端所在的区块.
+
+# Quest: tfru.q484n
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=四种算力与来源
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=你家里那一屋子的普通计算机加起来, 也提供不了1点量子算力.%n%n§eNormal§r 普通算力, 来自本地研究计算机, 普通计算机和计算集群节点, 也可以用无线计算节点从集群里借.%n§eBiology§r 生物算力, 由生物计算阵列提供.%n§eQuantum§r 量子算力, 来自量子计算阵列, 本地量子计算部件和量子算力中心.%n§eSpacetime§r 时空算力, 由时空计算阵列提供, 研究强力物质和零点场时会用到.%n%n研究树里可以看到每种要多少, 集群控制器里可以看到一共有多少, 用掉了多少, 还剩多少.%n%n嫌最初的本地研究计算机太慢? 主方块正上方和后排中间上下两格都能换, 从基础到终极六种电路计算块也能混装. 研究计算机系统后可以换成有两个槽的简易计算集群, 研究计算机T3后还有四个槽的计算集群. §e记得往槽里放计算机.§r
 
 # Quest: tfru.q332n
 betterquesting.quest.7h4r4rVFS_m8cth130qScQ.name=小行星采矿火箭
-betterquesting.quest.7h4r4rVFS_m8cth130qScQ.desc=§l§6小行星采矿火箭§r%n%n获取资源的全新方式！使用该机器构建小行星采矿火箭, 等级越高的火箭可以挖掘的矿物越硬, 运行速度越快的火箭挖掘和往返的速度越高
+betterquesting.quest.7h4r4rVFS_m8cth130qScQ.desc=自己挖矿太累, 让火箭替你去挖吧! %n%n用投影器搭好火箭组装机, 再去NEI挑一枚采矿火箭. §e等级决定它能挖多硬的矿, 速度则关系到飞一趟和挖矿各要花多长时间.§r%n%n火箭有了, 还得有发射塔和小行星勘测塔. 毕竟你得告诉它去哪儿挖…
 
 # Quest: tfru.q412n
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.name=T5计算机
-betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.desc=§l§6T5计算机§r%n%n平面晶体管已经缩到极限: 栅极越短漏电越多, 芯片空有频率却全在发热.%n%n把沟道立起来, 让栅极从三个方向包住它, 这就是鳍式场效应晶体管(FinFET). 漏电大幅减小, 晶体管也允许做得更薄.%n%n本节点§a解锁§r36v2系列: GT3660v2(256330 MFLOPS)、GT3680v2(305680)与GT3699v2(561300), 算力是36系列的2~3倍. 这一代的提升来自工艺而不是规模, 要改的是晶体管结构, 而不是把机器造得更大.
+betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.desc=你的GT3699又要负责设计自己的替代品了…%n%n研究终极塑料后就可以研究计算机T5了. 用GT3699和这份研究数据在EDA里制作80nm的CPU和内存掩模版, 做出36v2系列计算机.%n%n§e从这代开始, CPU和内存都要用T2二氧化钼晶圆.§r 建议提前准备好失重舱和微重力晶体生长机. 光刻部分见「干式首片 · T6（80 nm）」.
 
 # Quest: tfru.q
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.name=模板任务
@@ -1214,51 +1302,71 @@ betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.desc=模板任务
 
 # Quest: tfru.q450n
 betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.name=商用托卡马克
-betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.desc=§l§6商用托卡马克§r%n%n商用堆把实验堆的数据变成能并网的能源设施: 同一套磁笼, 但可以长时间稳定运行.%n%n结构是27x27x14的环, 磁场强度上限1000, 空转时每t要消耗8192 EU维持磁场, 充能上限1,073,741,824, 计算部件槽要接入8,192 Normal算力. 氘氚反应输出氦等离子体与中性物质, 氘与氦-3反应输出氦与中子, 还有烧4U氘氚的高功率配方可以多产中子.%n%n代价是氚的供应与维护: 氚增殖靶、燃料循环与更高温的等离子体是后续聚变电站的前提.
+betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.desc=把实验堆得到的等离子体数据和中子诊断数据放入研究物品台. 研究完打印数据放入数据库, 就能做商用堆的主方块了.%n%n建议先找块空地, 这个环足有27×27×14大…按投影搭好后仍然用EU维持磁场, LU点火, 计算槽则至少要有8,192点普通算力.%n%n右键看看磁场和等离子体充能情况, 选好NEI里的燃料配方后记得给产物留好出口. 例如烧氘氚就可以收集氦等离子体和中性物质.
 
 # Quest: tfru.q446n
 betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.name=聚醚醚酮
-betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=§l§6聚醚醚酮§r%n%n性能最优秀的塑料之一，是后期不可或缺的重要材料，§e必须§r通过新式的优质催化体系来制作
+betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=聚醚醚酮, 简称PEEK, 是接下来研究计算机T5要用到的终极塑料.%n%n研究终极塑料时需要观察样品, 做填料, 供电和提供算力. 用打印出的数据做一台进阶催化反应器, 装上§e缩聚催化团§r, 加入二氟二苯甲酮, 对苯二酚和碳酸钾就可以得到PEEK粉了.%n%n前两样东西的做法也可以在NEI的催化反应器配方里找到.
+
+# Quest: tfru.q465n
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=数字建模研究
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=有了这么多台计算机, 你可以先在计算机里试试几种物质会怎么反应, 省得挨个去做实验了.%n%n研究计算集群后, 把研究计算台绑到集群上提供普通算力, 能源研究台接EU. 做完填料和识别, 打印一份数字建模研究数据. 接下来就该研究催化剂原理了.
 
 # Quest: tfru.q
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.name=模板任务
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.desc=模板任务
 
+# Quest: tfru.q518n
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.name=生物阵列部件
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.desc=各档阵列使用的部件不同。查看控制器投影，按需准备生物皮层框架、生物培养槽、生物灌流总线或生物基因存储阵列。取得其中任意一种即可。
+
 # Quest: tfru.q
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.name=模板任务
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.desc=模板任务
 
+# Quest: tfru.q487n
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=绑定算力用户与无线节点
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=上一项让你松开潜行再点另一台控制器, 这次绑定研究计算台的时候§e两下都要按住潜行§r. 拿USB棒先点控制器, 再点研究计算台, 看见§a已成功加入集群§r就可以用放大镜查看了. AI研究控制器等要用集群算力的机器也得绑定, 距离任意一台在线控制器不能超过512格, 集群里还得有空闲的对应算力.%n%n无线计算节点用起来方便, 不过从集群里借来的普通算力要在路上损失一些. 下面前一个数是机器拿到的, 后一个数是集群扣掉的.%nT1  2,000 / 3,000  多用50%% %nT2  20,000 / 26,000  多用30%% %nT3  200,000 / 240,000  多用20%% %nT4  2,000,000 / 2,200,000  多用10%% %n%n§c别把无线节点接回装着它自己的控制器!§r 这么干只会让节点停机, 顺便在事件记录里给你记上一笔.
+
 # Quest: tfru.q410n
 betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.name=电子显微镜
-betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.desc=§l§6电子显微镜§r%n%n光学显微镜的分辨率被光的波长锁死, 而刻蚀出的沟槽、蒸镀出的薄膜与晶体管之间的连线都比这更小, 你需要波长更短的"光".%n%n把钨丝加热到白炽让它发射电子, 再用磁透镜把电子束聚焦、偏转, 逐行扫过样品, 这就是电子显微镜: 外壳是不锈钢壁板、钛壁板与玻璃, 按投影仪摆放即可.%n%n用记录了研究监视器的USB§b右键§r它完成链接, 通入16-4096 EU/t后投入样品, 每件消耗4096 EU, 内部可缓存131072 EU. 它只推进项目中"电子显微镜观察若干个某物"这类任务, 后面的研究会大量用到它, 记得让它和研究台挨着放.
+betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.desc=随着你制作的电路越来越小, 光学显微镜也逐渐看不清上面的东西了. 好在你还可以用电子代替光来观察它们.%n%n研究电子显微技术后打印数据放入研究数据库, 在研究装配机制作主方块. 外壳需要不锈钢壁板, 钛壁板和玻璃, 用投影器就能看到摆法.%n%n用记录了监视器坐标的USB棒右键显微镜, 接上EU就可以放样品了. §e注意区分两种显微镜的样品, 普通物品仍然放在研究物品台里.§r
 
 # Quest: tfru.q417n
 betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.name=宇宙辐射研究
-betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.desc=
+betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.desc=平时你大概只关心怎么把宇宙辐射挡在外面, 这次得好好看看挡住的都是些什么了.%n%n研究微重力应用后, 用研究装配机制作宇宙辐射分析室. 接上电, 放入分析纯金粉, 每次能得到什么数据就看运气了.%n%n研究物品台需要32份背景数据, 32份能谱数据和16份高能粒子数据. 等数据的工夫可以先去做识别, 看显微镜和提供算力. 记得打印研究数据, 研究计算机T6要用到它.
+
+# Quest: tfru.q515n
+betterquesting.quest.L2RFoYS9VneHgM3ztEdQ6Q.name=感应式无线接收端
+betterquesting.quest.L2RFoYS9VneHgM3ztEdQ6Q.desc=用USB棒右键接收端记录坐标，再普通右键感应式无线储能塔添加连接。两端放在同一维度，距离不超过64格。%n%n保持两端区块加载，给塔供EU，在接收端连接负载，检查用电设备能否持续运行。
 
 # Quest: tfru.q452n
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.name=商用激光聚变
-betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=§l§6商用激光聚变§r%n%n工业靶室把实验靶室放大成核合成炉: 11x11x11, 72个聚焦阵列与8个脉冲储能模块, 脉冲上限约1,073,741,824 LU, 点火后只冷却4秒.%n%n除了氘氚与Li-6靶, 它还能烧铅、钽与石墨靶, 分别产出中子富集铋、亚稳态钽与高密度石墨烯前驱体; 铋超重靶配合α粒子, 在900,000,000 LU的脉冲下产出超重核素前驱体.%n%n这些中间体接的是后面的核材料链: 亚稳态钽与铂细线、Naquadah板组装成量子控制元件, 超重核素前驱体再与核素靶基底、亚稳态钽拼成Naquadria前驱体, 最后精炼成Nq_522粉.
+betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=14个聚焦阵列好像不太够, 那就装72个吧! %n%n用实验靶室得到的两种数据研究商用激光聚变, 打印数据放入数据库后制作主方块. 这次靶室有11×11×11大, 对照投影装好聚焦阵列和8个脉冲储能模块.%n%n打钽靶能得到做量子控制元件用的亚稳态钽. 做铋超重靶需要的中子可以先打氘氚靶来收集, 得到的超重核素前驱体还能继续精炼成Naquadria.%n%n换靶时记得去NEI看看要换什么流体, 高能靶点火前还得多攒些能量.
 
 # Quest: tfru.q
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.name=模板任务
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.desc=模板任务
 
+# Quest: tfru.q486n
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=创建与合并集群
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=拿GT6的柱塞右键搭好的控制器. 对, 就是那个通管道用的柱塞…%n%n如果这台控制器还没加入集群, 聊天栏里就会提示§a已创建新集群§r. 接下来拿USB棒§e潜行右键§r这台控制器记下坐标, 再§e松开潜行右键§r第二台. 打开控制器列表, 两台都在里面就行了. 以后从集群里随便挑一台记坐标都可以, 集群总览里能看到四种算力各有多少.%n%n无线集群的作用距离是512格, 控制器, 用它的机器和接收端所在的区块都得加载. 一根USB棒只能记住一个坐标, 别把刚写好的又给盖掉了.
+
 # Quest: tfru.q411n
 betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.name=催化原理
-betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.desc=反应并非不能发生, 只是能垒太高. 催化剂不提供能量, 它改变的是能量如何通过整个系统.%n%n本节点解锁镍系、铂钯、分子筛与齐格勒-纳塔四种催化团, 以及催化反应器(EV). 催化配方只出现在催化反应器自己的NEI分类里, 不会混进高温搅拌机.%n%n四种催化团各有分工: 镍系用于加氢与氧化, 铂钯用于重整与偶联, 分子筛提供择形催化, 齐格勒-纳塔控制烯烃聚合. 甲烷、苯等基础原料可以借它们§a一步§r生成通用塑料、PVC、丁苯橡胶、环氧树脂、PMMA与聚碳酸酯.
+betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.desc=之前为了得到某种化工原料, 你可能不得不绕上好大一圈. 有了合适的催化剂后, 很多东西都可以换个做法了.%n%n数字建模研究完成后, 取铂, 钯和镍的小撮粉放在电子显微镜下观察, 给催化剂原理研究提供能量和算力, 做完识别就可以打印了.%n%n催化反应器要装入对应的催化团. 镍系用于加氢和氧化, 铂钯用于重整和偶联, 分子筛用于择形反应, 齐格勒-纳塔催化剂用于烯烃聚合. 建议去NEI的催化反应器配方里翻翻你常用的原料.
 
 # Quest: tfru.q421n
 betterquesting.quest.TedO8HnISEmv61EimBiirw.name=聚变系列
-betterquesting.quest.TedO8HnISEmv61EimBiirw.desc=§l§6聚变系列§r%n%n恒星靠轻核聚变发光发热, 现在你要在自己的厂房里做同样的事, 而它会分成目标相反的两条路.%n%n托卡马克聚变堆用磁笼关住上亿度的等离子体: 运行时持续供应EU维持磁场, 氘氚循环输出氦等离子体与中性物质. 实验堆(Te)点火时间很短, 能量收支勉强打平, 主要价值是收集等离子体数据; 商用堆(T1)才能长时间稳定运行, 代价是对燃料供应与维护的苛刻要求.%n%n激光惯性约束聚变靶室用数百束激光在极短时间内压缩靶丸, 峰值脉冲取决于激光阵列与储能模块. 实验靶室(Te)验证压缩与诊断链, 工业靶室(T1)开始量产超重同位素、短寿命核素与人工元素, 后续的量子控制元件与Naquadria都由这条线提供.%n%n两条线最后都要做: 硅岩性质理论需要工业激光靶室, 计算机T7需要商用托卡马克.
+betterquesting.quest.TedO8HnISEmv61EimBiirw.desc=托卡马克和激光聚变选哪个好? 很遗憾, §e两个都得做.§r%n%n托卡马克消耗EU维持磁场, 用LU点火. 激光聚变则是把LU攒起来, 一下子打在靶丸上. 两种实验堆得到的数据分别交给各自的商用聚变研究.%n%n商用托卡马克是研究计算机T7的前提, 商用激光聚变则关系到硅岩性质的研究, 还可以生产以后要用的核材料.
 
 # Quest: tfru.q339n
 betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.name=石墨烯
-betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=§l§6石墨烯§r%n%n通过改变原子排布制作的石墨烯与原来的石墨区别很大, 它具有良好的导热和导电性, 可以用于制作许多ev,iv的部件
+betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=往搅拌机里加入石墨粉和甲基吡咯烷酮, 得到的悬浮液再去超声波搅拌一次就可以得到石墨烯了. §e分离出来的溶剂可以直接送回去接着用.§r%n%n这样可以做板也可以做箔, 这里需要的是箔. 如果你已经有了化学气相沉积机, 用甲烷和氢气也能直接做出箔来.
 
 # Quest: tfru.q451n
 betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.name=实验激光聚变
-betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=§l§6实验激光聚变§r%n%n激光聚变走的是另一条路: 用14个聚焦阵列把LU压成脉冲, 在极短时间内打在靶丸上, 而不是持续加热.%n%n结构是7x7x7的靶室, 需要聚焦阵列、脉冲储能模块、靶丸注入器与产物收集器. 2个储能模块合计约16,777,216 LU的脉冲上限, 每次点火后要冷却12秒, 靶丸、流体与产物在点火时一次性结算.%n%n氘氚靶产出氦、氚与4个中子, Li-6靶产出氚、氦与1个中子, 实验靶室只把它们记成压缩与中子诊断数据. 数据交够之后才能做工业靶室.
+betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=除了用磁场约束等离子体, 你还可以从四面八方同时用激光去挤一个很小的靶丸.%n%n按投影搭好7×7×7的靶室, 一共要14个聚焦阵列, 另外还要脉冲储能模块, 靶丸注入器和产物收集器. 通入LU储能, 按NEI配方送入靶丸和流体, 点火后要冷却12秒.%n%n§e氘氚靶出激光压缩数据, 锂-6靶出中子诊断数据.§r 记得两种靶都打一打, 商用激光聚变的研究都要用.
 
 # Quest: tfru.q
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.name=模板任务
@@ -1274,51 +1382,59 @@ betterquesting.quest.Y0MiWgyUQMCrRkAC098dng.desc=模板任务
 
 # Quest: tfru.q373n
 betterquesting.quest.Y1W4MGSgQI2OkhU1Znuwqw.name=大型机器
-betterquesting.quest.Y1W4MGSgQI2OkhU1Znuwqw.desc=§l§6大型机器§r%n%n获得T5电路板之后, 你就可以制作iv传感器, 进而制作大型机器的控制器了. 它们将极大提高你的工作效率.
+betterquesting.quest.Y1W4MGSgQI2OkhU1Znuwqw.desc=哪台机器又把你的生产线堵住了? 用高新科技电子电路做两个IV传感器, 试试给它换个大号的吧.%n%n用传感器做出主方块后先看看结构说明, 尤其是物品, 流体和能量从哪面进出. 等外壳都搭好了再去墙后面钻孔可就麻烦了.
 
 # Quest: tfru.q413n
 betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.name=微重力环境应用
-betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=§l§6微重力环境应用§r%n%n微重力并非只有上天才能得到: 用双轴反向旋转的质量环不断改变重力矢量, 再用陀螺稳定锚抵消残余加速度, 地面也能得到长时间维持的准惯性加工区.%n%n离心式高屏蔽失重舱: 9x9x9外壳, 内部空间7x7x7, 需要8个反向旋转质量环、8个陀螺稳定锚、1个密闭舱门与1个能源接口, 控制器放在底层中央. 外壳同时提供高屏蔽, 持续通入2048 EU/t并起旋600 tick后, 舱内就开始提供微重力与高屏蔽能力.%n%n微重力晶体生长机§e必须§r放在这种环境里(或者搬到空间站上), 它是3x3x3的多方块. 结构破损会让起旋进度归零, 断电会让起旋进度倒退.
+betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=你可以把晶体生长机搬到空间站上, 也可以把失重环境搬到家里来.%n%n研究空间站理论和微重力应用后, 你还可以用打印出来的数据在研究装配机里制作宇宙辐射分析室.%n%n地面上用的离心式高屏蔽失重舱有9×9×9那么大, 主方块在底面中心, 里面留出7×7×7的空间. 对照投影搭好后持续输入2048EU/t, 等它转上600刻就能在里面长晶了.%n%n§c断电会让转速慢慢降下来, 拆掉外壳则要从头再转一遍.§r
 
 # Quest: tfru.q418n
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.name=硅岩性质研究
-betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=
+betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=烧了这么久的硅岩, 你有没有想过它除了当燃料还能用来干什么? %n%n商用激光聚变研究完成后, 在电子显微镜下观察两种硅岩粉和铅板, 为硅岩性质理论提供EU, NU和普通算力, 完成识别后打印数据.%n%nNU可以用贴在裂变堆上的中子能转换器供给进阶能源研究台. 之后无论是研究计算机T7还是量子通信, 都得先弄清楚硅岩的性质.
 
 # Quest: tfru.q
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.name=模板任务
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.desc=模板任务
 
+# Quest: tfru.q513n
+betterquesting.quest.aCFjMz8AVquw8naIQzdcGA.name=地面微重力实验室
+betterquesting.quest.aCFjMz8AVquw8naIQzdcGA.desc=如果选择在地面长晶，制作离心式高屏蔽失重舱控制器。按投影搭建9×9×9外壳，给舱内留下7×7×7空间。%n%n保持供电，等待起旋完成，再启动舱内的晶体生长机。已有空间站的玩家可以跳过这条支线。
+
 # Quest: tfru.q449n
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.name=实验托卡马克
-betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=§l§6实验托卡马克§r%n%n把上亿度的等离子体关进磁笼, 这是把恒星的燃烧方式搬进厂房的第一步.%n%n结构是7层高的环形磁笼: 磁场线圈、磁导体、磁壁、等离子体管道、冷却泵与能源接口都要齐全, 环中央的计算部件槽需要接入算力, 运行时要求1,024 Normal算力, 算力不足会让磁场强度持续下降.%n%n点火先用LU给等离子体充能, 再用EU维持磁场: 磁场强度上限400, 充能上限16,777,216. 氘氚反应产出中子诊断数据, 氘氘反应产出等离子体数据. 实验堆点火时间很短, 能量收支只是勉强打平, 它的任务是交出这两种数据, 而不是发电.
+betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=要把这么热的等离子体装在什么容器里才不会烧穿? 你可以用磁场把它约束在一个环里, 让它碰不到容器壁.%n%n研究完成后做出主方块, 用投影器摆好环形磁笼和各个接口. EU用来维持磁场, LU给等离子体充能, 中间的计算槽至少要有1,024点普通算力. 右键主方块可以看到磁场和充能情况.%n%n按NEI配方只通氘可以得到等离子体数据, 通氘和氚则能得到中子诊断数据. §e两种都留着, 研究商用托卡马克要用.§r
 
 # Quest: tfru.q414n
-betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.name=微重力蚀刻
-betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.desc=
+betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.name=微重力晶体生长
+betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.desc=之前生长单晶的时候, 熔体里总有些东西会沉到底下去, 现在你终于可以让它们老老实实呆在原地了.%n%n对照投影把3×3×3的晶体生长机整个放进转起来的失重舱里, 或者放在空间站上. 通入氧气和氪, 氙, 氡中的一种, 按NEI里的比例加入分析纯钼粉即可.%n%n每颗高纯二氧化钼单晶可以用激光切割机切出9片T2晶圆.
 
 # Quest: tfru.q
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.name=模板任务
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.desc=模板任务
 
+# Quest: tfru.q517n
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.name=生物计算阵列
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.desc=按需制作任一档生物计算阵列。对照所选控制器的投影准备结构部件，接入计算集群后查看Biology算力。%n%n§e量子有机生产研究使用Quantum。§r这条支线用于了解生物算力，不影响量子有机生产。
+
 # Quest: tfru.q340n
 betterquesting.quest.ewBwp_KjSle20Lt94olfVw.name=高新电路
-betterquesting.quest.ewBwp_KjSle20Lt94olfVw.desc=§l§6高新电路§r%n%n你终于能制作高新科技电子电路, 用它制作新一批机器吧
+betterquesting.quest.ewBwp_KjSle20Lt94olfVw.desc=把刚做好的石墨烯拉成细线, 配合之前的电路就可以组装高新科技电子电路了.%n%n建议多做一些, 光是接下来做大型机器主方块用的IV传感器就要吃掉不少.
 
 # Quest: tfru.q335n
 betterquesting.quest.hINTTUTxQKyNzfVlve3Arw.name=高能发电
-betterquesting.quest.hINTTUTxQKyNzfVlve3Arw.desc=§l§6高能发电§r%n%n获得了大型涡轮后, 你应该有足够的能力产生IV等级的旋转能了, 使用这些发电机可以将它们转换为更加通用的电能. 大型发电机的电压可能看起来不高, 但它们具有16A的吞吐量, 这是消化超频模式下的涡轮的最好方法. %n%n同时, 推荐你使用储能变电站来对你的工厂电力进行管理, 详见能源任务线
+betterquesting.quest.hINTTUTxQKyNzfVlve3Arw.desc=你的大涡轮终于有了个相称的发电机. 把输出RU的一端接上去就行了.%n%n§e大型发电机最多接受16A, 给涡轮超频时别光顾着看电压.§r 如果不想让发电机跟着机器开开停停, 可以去能源任务线看看储能变电站.
 
 # Quest: tfru.q341n
 betterquesting.quest.hYrcJfWTRf6sbUWxJhGK-w.name=纳米钛酸钡
-betterquesting.quest.hYrcJfWTRf6sbUWxJhGK-w.desc=§l§6纳米钛酸钡§r%n%n纳米钛酸钡陶瓷, 具有优良的介电常数和低介电损耗, 可以进一步提高不同部分的绝缘性能, 后面你会经常见到它的
+betterquesting.quest.hYrcJfWTRf6sbUWxJhGK-w.desc=乙酰钛和醋酸钡这两样东西你可能从来没做过, 在NEI里查一下它们的做法吧. 将两种流体一起泵入高温搅拌机就能得到纳米钛酸钡粉, 用来制作更高级的电路元件.
 
 # Quest: tfru.q338n
 betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.name=超声震荡
-betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.desc=§l§6超声震荡§r%n%n利用压电陶瓷产生超声波, 具有许多独特的用途, 是你制作石墨烯的必经之路
+betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.desc=利用压电陶瓷制成的超声波搅拌机可以把石墨悬浮液里的石墨一层层剥开, 得到你接下来会大量用到的石墨烯.
 
 # Quest: tfru.q415n
 betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.name=微重力组装机
-betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.desc=
+betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.desc=这里要做的是微重力组装机的主方块. 目前它和宇宙辐射分析室共用配方, 放入分析纯金粉就可以得到观测数据.%n%n制作T2二氧化钼晶圆要用的是旁边的微重力晶体生长机, 长好单晶再用激光切割即可.
 
 # Quest: tfru.q
 betterquesting.quest.kLatqVh5TxiY15gtEdg8Eg.name=模板任务
@@ -1334,7 +1450,7 @@ betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.desc=模板任务
 
 # Quest: tfru.q416n
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.name=T6计算机
-betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.desc=§l§6T6计算机§r%n%n地面上的重力会在熔体里造成对流, 掺杂被搅乱, 杂质会沉降, 晶圆很难长到位.%n%n高纯MoO2单晶只能由微重力晶体生长机生产: 用8份分析纯钼, 配合氪、氙或氡与氧气生长纯MoO2单晶, 再切成T2晶圆. 普通结晶炉只能出T1晶圆, CPU T6与内存T6§e必须§r使用T2晶圆.%n%n本节点§a解锁§r36v3系列: GT3660v3(453110 MFLOPS)、GT3680v3(533120)与GT3699v3(1100230), 单台算力突破百万.
+betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.desc=有了宇宙辐射的观测数据, 你可以在计算机T5的基础上继续研究T6了.%n%n把打印出的数据和GT3699v2放入EDA, 做出32nm的CPU和内存掩模版. 这次还是用T2二氧化钼晶圆, 不过光刻机得改一改了, 详见「浸没改装 · T7（32 nm）」.%n%n三种36v3都要做, §e记得给EDA留一台GT3699v3.§r
 
 # Quest: tfru.q
 betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.name=模板任务
@@ -1342,56 +1458,72 @@ betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.desc=模板任务
 
 # Quest: tfru.q378n
 betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.name=究极电子电路
-betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=§l§6究极电子电路§r%n%n在体积很小的情况下拥有很高的算力, 可以用于制作晶体电路，这是原生gt6最终极的用途特化的电路，用于一些特殊的用途.
+betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=刚做高新科技电子电路的组装线又能派上用场了. 换上NEI里究极电子电路所需的元件, 先组装4块试试.%n%n当然, 要是还打算做研究装配机和晶体电路, 4块可远远不够…
 
 # Quest: tfru.q
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.name=模板任务
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.desc=模板任务
 
+# Quest: tfru.q524n
+betterquesting.quest.uWhtihJzXCyUB4Jb8v0loQ.name=空间站理论
+betterquesting.quest.uWhtihJzXCyUB4Jb8v0loQ.desc=先完成「太空基础理论」和「空间概论」，另需完成「入门计算机」。在监视器选择「空间站理论」，准备32块钛板、32块不锈钢板和8个钛齿轮，交给电子显微镜观察。%n%n完成算力、填料和电流控制任务后打印研究数据。§e地面失重舱路线只需要这份理论，无需建造空间站。§r
+
 # Quest: tfru.q420n
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.name=T7计算机
-betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=§l§6T7计算机§r%n%n晶体管已经小到接近物理极限, 这一代的提升靠层间堆叠, 而不是把栅极做得更小.%n%n先由EDA把GT3699v3(或GT3699v4)与对应研究数据做成层间掩模版, 再经掩膜对准、显影、烘烤、掺杂、检测与激光切割得到层间互连, 最后把CPU核心、基板与互连层一起组装起来.%n%n本节点§a解锁§r7台计算机: GT3660v4(806320 MFLOPS)、GT3680v4(911310)、GT3699v4(1830770), 以及用层间互连T1/T2配合v3核心的e系列GT3680v3e(939090)、GT3699v3e(1566570)、GT3680v4e(1025630)与GT3699v4e(2285670).
+betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=没想到做台计算机还得先造两种聚变堆吧…计算机T7需要硅岩性质理论和商用托卡马克两项研究.%n%n用GT3699v3和打印出的T7数据在EDA里制作36v4系列用的掩模版, CPU版还要放入T6的数据, 详见「钼硅反射掩模坯」.%n%n这次封装CPU还要用到层间互连. GT3699v3配T6数据设计第一代互连掩模版(T1), GT3699v4配T7数据设计第二代互连掩模版(T2). 和做芯片一样, 用掩模版曝光后显影, 烘烤, 掺杂, 检测再切割. 做带e的型号时注意别拿错了.%n%n右边要求的机型收集齐了就可以塞进集群帮你做研究了.
+
+# Quest: tfru.q485n
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=搭建无线计算集群
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=用不锈钢壁板和结构玻璃搭好无线计算集群控制器. 至于做多大的, 就看你有多少台计算机想往里塞了.%n%n普通的只有3×3×3, 顶面中心能放1个计算节点. 大型的有5×3×5, 顶上能放4个. 巨型的足有7×6×7, 中间两层一共能放18个.%n%n先放主方块再用投影器看剩下的方块放在哪. 计算槽里可以放计算集群或简易计算集群. §e控制器本身没有算力§r, 拿放大镜右键看看结构是否完整, 节点类型对不对, 有没有开机. 把各个节点的算力加起来就是这台控制器的算力了.
+
+# Quest: tfru.q488n
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=集群状态与排错
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=集群昨天还好好的, 今天怎么少了这么多算力? 空手右键控制器看看吧.%n%n§e集群总览§r里能看到四种算力的总量, 用量和余量. 普通算力有剩余, 缺的却是量子算力的话, 还是得换计算节点或本地算力部件.%n%n§e控制器列表§r里看看哪台离线了, 再去查它的壁板, 结构玻璃, 计算节点和开关. 连集群都没建的话先用柱塞右键第一台搭好的控制器.%n%n§e用户列表§r里可以看到是哪台机器在要哪种算力. 没绑上的拿记有控制器坐标的USB棒潜行右键, 绑了还用不了就看看有没有超过512格, 两边的区块有没有加载.%n%n还找不到原因就翻翻§e事件记录§r, 控制器的进出, 结构损坏, 无线节点接回自己和机器失去联系都会记在里面.%n%n也可以用下面的指令查看集群状态, 检查控制器和用算力的机器能否加入.%n§b/kTFRUWireless compute status%n/kTFRUWireless compute add controller <x> <y> <z> [维度]%n/kTFRUWireless compute add user <x> <y> <z> [维度]§r
+
+# Quest: tfru.q442n
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=无线计算节点
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=有些机器只需要一点算力, 单独给它塞台计算机实在有些浪费. 你可以在计算槽里放一个无线算力部件, 装入无线计算节点, 再用写有集群坐标的USB棒右键部件, 把家里的普通算力借一点过来.%n%n当然, 隔空传输多少会有点损耗. 下面是机器实际得到的算力和集群要空出来的算力.%nT1  2,000 / 3,000%nT2  20,000 / 26,000%nT3  200,000 / 240,000%nT4  2,000,000 / 2,200,000%n%n想换档的话得重新做个节点.
 
 
 ## Quest Line: tfru.l5n
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.name=Tier 7 - 量子时代
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.desc=科学的尺度终于深入到量子，带来了极大的性能提升.
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.desc=两台中继器里凭空多出来的一锭镜银, 够你研究好一阵子了. 接下来你会用到量金, 还得给家里那一大堆计算机添些能提供量子和时空算力的新成员.
 
 # Quest: tfru.q447n
 betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.name=量子通信
-betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=§l§6量子通信§r%n%n经过对硅岩的深入研究，我们发现他在量子领域有着极度特殊的性质，将它与智金分别置于量子通信桥两端，可以将量子通信的成功率由几乎不可能变为约30%%的成功率，推测与杂质干扰关系很大，进一步提高纯度可能能继续使成功率上升。代价是硅岩和智金都会被消耗，转而产生一种奇特的新物质……
+betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=研究量子通信要用到QU, 而你还没做出中继器…用LU带动T3或更高级的量子激发器就行了. 如果你手头正好有个还有电的零点能模块, 也可以用ZPM放电器.%n%n把打印的数据放进数据库, 用研究装配机做§e两台§r中继器, 按投影搭在同一维度, 拿同一把螺丝刀依次右键配对. 每台都需要65,536点普通算力.%n%n拿放大镜看看哪台是主端. 主端输入EU和4份分析纯智金粉, 另一端输入LU和4份分析纯Nq_522粉. 一轮下来主端会多出65,536QU, 以及一锭两边都没放进去过的东西…%n%n把这锭镜银留着做镜银应用研究.
 
 # Quest: tfru.q435n
 betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=零点物质生成
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=§l§6零点物质生成§r%n%n把零点能量重新组织成物质，建立从能量直接制造原子、同位素、材料、复杂分子和特殊晶体的工业体系。%n%n本节点要求137,438,953,472 QU、536,870,912 Quantum算力、134,217,728 Spacetime算力和2,048次填料校准。%n%n完成后打印零点物质生成研究数据，并§a解锁§r时空计算阵列（T2）。更低阶的表征设备只能覆盖局部，T2阵列才开始具备处理完整物质结构所需的时空计算能力。
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=既然可以从真空里取得能量, 再进一步, 能不能用它生成物质呢? %n%nQU和两种算力(量子, 时空)继续接着, 这次换你做填料了. 当然也可以让AI装配规划中心做. 用打印出的研究数据就可以在研究装配机里制作T2时空计算阵列了.
 
 # Quest: tfru.q419n
 betterquesting.quest.8z802vhfQte26KVHvwm_pg.name=镜银应用
-betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=量子通信产出了第一批镜银样品, 接下来研究镜银本身: 它如何在宏观尺度保存量子关联, 以及怎样复现.%n%n本节点解锁镜银合成腔: 用1锭镜银做种子, 配上2份分析纯智金、2份分析纯Nq_522与4个智金粒, 一次产出2锭镜银, 相当于每净增1锭只消耗通信配方一半的分析纯材料, 但它不能提供最初的镜银.%n%n合成腔的另一条配方把1锭镜银、16个智金粒与8份绝对纯智金、4份绝对纯Nq_522、4份绝对纯Pt做成2块正式镜银板, §a这是后续所有量子结构件的基材§r; 入门用的量子稳定衬底只需要分析纯Pt、镜银箔、Naquadah细线与精英电路.
+betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=§e先别把中继器里得到的第一锭镜银敲成板!§r 取一锭放到电子显微镜下研究, 打印数据后就能用研究装配机制作镜银合成腔了.%n%n将1锭镜银, 分析纯智金粉, 分析纯Nq_522粉和智金粒一起放进去, 出来的就是2锭镜银. 留一锭接着合成, 以后就不用守着中继器了.%n%n镜银板也在合成腔里做, 还要用到绝对纯的智金, Nq_522和铂.
 
 # Quest: tfru.q437n
 betterquesting.quest.9636fE62Tumxo946gsOSTg.name=无尽
-betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=§l§6无尽§r%n%n能源可以无限，物质可以从场中生成，信息可以被计算，那么最后还剩下什么限制？答案是物质本身。%n%n无尽物质不是无限金属，而是能够在不依赖外部资源输入的条件下维持自身结构，并无限延伸可制造状态空间的终极存在。%n%n本节点要求4,398,046,511,104 QU、274,877,906,944 TU，并同时满足Normal、Quantum与Spacetime三类算力，以及8,192次填料、识别与电流控制校准。完成无尽研究数据后，资源、能量、制造、物质与信息才真正全部获得自由。
+betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=还记得你做的第一把石斧吗? %n%n一路从两块石头敲到现在, 终于轮到你研究「无尽」了.%n%n为「无尽」准备好QU和TU, 普通, 量子和时空算力这次都要用到. 填料, 识别和电流控制各要8,192次, 让三个AI研究中心一起忙去吧.%n%n等它们忙完, 再去研究打印台取回最后一份研究数据吧.
 
-# Quest: tfru.q426n
-betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=
-betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=
+# Quest: tfru.q426organicn
+betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=量子有机生产研究
+betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=费了这么大劲做出量子计算机, 能不能帮你省掉家里那一大片化工厂呢? %n%n研究量金应用后, 取分析纯碳粉和硫粉各16份放在电子显微镜下. 量子有机生产的研究需要16,777,216QU和131,072点量子算力, 算力可以由「量子计算」里做的阵列提供.%n%n做完填料, 打印数据放入数据库, 就可以用研究装配机制作量子有机生产单元了. 你还需要一台分子扫描仪来告诉它要合成什么.
 
 # Quest: tfr.quest215.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium+
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=§l§6Draconium+§r%n%nDr+
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=来都来了, 总不能空手回去吧? %n%n在德拉克纳星的地下可以找到龙元素矿, 挖一些回来加工成一锭龙元素.
 
 # Quest: tfr.quest153.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.name=物质拆解
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.desc=§l§6物质拆解§r%n%n物质制造器把元素材料拆成带电物质与中性物质，数量由材料的质子数和中子数决定。用它可以把已有元素转化成可用于复制的质子和中子流体。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.desc=你大概已经习惯了把铁锭磨成铁粉, 现在可以把它拆得更彻底一些了…%n%n物质制造器可以将元素拆解为带电物质和中性物质, 两者的比例取决于质子数和中子数. 记得给它准备§e两个储罐§r, 也可以直接接到物质复制器上. 嫌慢的话还有多方块版本.
 
 # Quest: tfr.quest630.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.name=德拉克纳星
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=§l§6德拉克纳星§r%n%n位于邻近星系的德拉克纳星蕴藏着龙元素这一珍贵元素, 看来是要去一趟了.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=研究了跃迁理论, 总得找个远一点的地方试试你的跃迁飞船. 就去德拉克纳星吧! %n%n到了记得记下着陆点的坐标, 一会儿还得下矿呢.
 
 # Quest: tfr.quest667.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.name=分子扫描
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.desc=先完成「量子元素制造」，打印研究数据并放进研究数据库，或让在线数据库读取已完成的项目。在应用研究组装机中按NEI配方制作T3分子扫描仪。%n%n§e扫描仪工作时使用QU。§r把目标材料和T3数据棒送入扫描仪，取出写有材料信息的数据棒，供物质复制器或量子有机生产单元读取。
 
 # Quest: tfr.quest668.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.name=物质复制
@@ -1403,95 +1535,103 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=
 
 # Quest: tfru.q428n
 betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.name=跃迁理论
-betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=§l§6跃迁理论§r%n%n跃迁的统一规律是：把可控自由度从电子能级逐级放大到原子、物质状态、宏观物体，最后是空间本身。%n%n本节点要求268,435,456 QU、4,194,304 TU、2,097,152 Quantum算力和768次识别校准，完成后打印跃迁理论研究数据。它不直接§a解锁§r飞船，但会为远距离传送、空间站与后续跨星航行建立理论条件。
+betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=火箭飞过去得花多长时间? 也许你可以连中间这段路都省了.%n%n有了量子计算T1, 在进阶能源研究台输入QU和TU, 给研究计算台提供量子算力, 再做完识别就可以打印跃迁理论的研究数据了. 接下来去德拉克纳星看看吧!
 
 # Quest: tfru.q432n
 betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=强力物质理论
-betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=§l§6强力物质理论§r%n%n时空计算让约束场的尺度与演化第一次可以被描述。%n%n以刻金作为稳定的亚量子结构基准，在亚量子干涉仪中用中子辐照分析纯铀-238，分别测量核束缚响应和核尺度约束响应。两类记录各提交8份，并结合Quantum与Spacetime算力建立强相互作用约束模型。%n%n本节点只完成材料理论，不直接制造强力物质；完成理论后才会开放紧接的强力物质生产。
+betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=质子带正电, 一堆质子挤在那么小的原子核里面, 是什么让它们没飞出去呢? %n%n研究时空计算后, 用亚量子干涉仪处理分析纯铀-238得到核束缚响应数据, 再处理亚量子干涉数据得到核尺度约束数据. 两种各取8份放入研究物品台.%n%n还需要QU, NU, 量子和时空算力. 做完识别打印数据, 接下来就可以试着利用这种力制作材料了.
 
 # Quest: tfru.q433n
 betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=零点场论
-betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=§l§6零点场论§r%n%n真空并非真正意义上的空无。%n%n研究真空涨落、零点能、场、真空结构、虚粒子与真空极化，完成8,589,934,592 QU、134,217,728 Quantum算力、8,388,608 Spacetime算力与1,536次识别校准。完成后打印零点场论研究数据。%n%n此时研究对象已经从物质转向物质存在的背景，但还需要专门的真空结构与能量提取设施，才能把理论变成可运行的工程。
+betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=你已经能摆弄原子核里的东西了, 接下来试试把里面的东西全拿走. 剩下的真空里还有能量吗? %n%n研究零点场论时注意§e每包QU至少要有262,144§r, 接好能源研究台后记得看看供能设备的输出. 计算台需要量子和时空算力, 识别可以自己做, 也可以交给AI模式识别中心. 打印数据后就可以研究怎么取得这些能量了.
 
 # Quest: tfru.q383n
 betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=纳米制造机
-betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.desc=§l§6纳米制造机§r%n%n量子操作最简单的应用是直接改变原子间的微观结构. 利用它你可以制造出独特的新纳米材料, 也可以直接制作一些之前难以制作的纳米材料.
+betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.desc=先去NEI的纳米制造里看看你想做的东西要多少QU, 再决定做哪一档纳米制造机. 至于QU从哪来…还记得那台吃光的量子激发器吗?
 
-# Quest: tfru.q422n
+# Quest: tfru.q476n
 betterquesting.quest.GzYmF_lITAW1SXwheYXisA.name=量子无线输电
-betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=§l§6量子无线输电§r%n%n量子通信证明了纠缠信道可以在不搬运实体导体的前提下保存关联。把镜银、绝对纯智金与绝对纯Nq_522组织成量子无线能量枢纽，就可以在目标区块已加载时跨距离、跨维度传输EU、RU、LU与QU，并保持原始能量类型。%n%n本节点§a解锁§r量子无线能量枢纽。它§c不会§r把能量转换成其他类型；距离§c不会§r带来传输衰减，但接收端区块§e必须§r加载，发送端仍要承担建立和维护量子信道的能源成本，因此适合连接分散的超大型设施，而不是取代厂内普通导线。
-
-# Quest: tfru.q325n
-betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.name=量子通信
-betterquesting.quest.H9wJU--lQuOjf2Jo349mKw.desc=经过对硅岩的深入研究, 你发现它在量子领域有着极度特殊的性质: 把它和智金分别放在两台量子通信中继器的两端, 量子通信的成功率就从几乎不可能变成约30%%.%n%n用螺丝刀依次右键两台同维度的中继器完成配对. 主端消耗4份分析纯智金并提供8,192 EU/t, 另一端消耗4份分析纯Nq_522并提供8,192 LU/t, 一轮校准需要3,600 tick, 完成后主端产出1锭镜银并把65,536 QU输出到顶部, 研究任务要求的1,048,576 QU需要多轮累计.%n%n代价是硅岩和智金都会被消耗, 转而产生那种奇特的新物质——镜银. 这是你第一次能自己生产QU, 也是整条量子主线的入口.
+betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=64格不够远? 这次你可以把接收端放到另一个维度去了.%n%n研究完成后制作量子无线能量枢纽和量子接收端, 按投影搭好枢纽. 和感应式一样, 拿USB棒右键接收端记下坐标, 再普通右键枢纽. 记得加载两端的区块.%n%n送进去什么能量, 收到的就是什么能量. §e一个枢纽同时只能存一种能量, 想换的话先把里面剩下的用完.§r
 
 # Quest: tfru.q381n
 betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.name=蓝宝石晶体处理器
-betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=§l§6蓝宝石晶体处理器§r%n%n蓝宝石制成的晶体处理器，可以助你走入量子的世界.
+betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=在刚做好的底座上装上蓝宝石晶体元件, 就得到了蓝宝石晶体处理器. 从T2到T5的量子激发器都要用到它, 多做几个总没坏处.
 
 # Quest: tfru.q379n
 betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.name=晶体处理器电路板
-betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.desc=§l§6晶体处理器电路板§r%n%n使用高算力精确控制晶体电路的工作，激发它们产生独特而实用的性质.
+betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.desc=好几种晶体处理器用的都是同一种底座. 用上一档的电子电路配合NEI里列出的元件多做几个, 一会儿装上蓝宝石晶体元件就能用了.
 
 # Quest: tfru.q456n
 betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.name=量子有机生产
-betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=§l§6量子有机生产§r%n%n量子观测让你第一次读到了分子的“结构”，而量子有机生产把这份结构直接变成产物。用 GT6 分子扫描仪给目标材料写一根 T3 数据棒，把它放进量子有机生产单元的特殊槽；机器§c不会§r消耗数据棒，只会按数据棒里的材料 ID 消耗 QU 与量子纯粉，重建扫描到的有机材料。%n%n量子有机生产单元是 3×3×4 多方块：22 面相干腔壁、4 个量金驱动模块、1 个量金晶格稳定器、4 块量子稳定衬底和 1 个纠缠信道模块；底层留出 QU 能源端口与物品/流体端口，顶层中央放算力部件。运行需要 65,536 Normal 算力/t，能源端口只接受 QU。%n%n原料统一使用量子纯粉：碳、氮、硫是基础，含氯、氟或硅的目标会额外消耗对应的量子纯氯/氟/硅粉。首批白名单包括 PVC、环氧树脂、硅橡胶、特氟龙、PEEK、PMMA、DNQ/PMMA 光刻胶与 PFSA。数据棒指向白名单外材料时§c不会§r启动。
+betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=还记得第一次做PEEK时为了那几种原料接了多少管道吗? 现在你只需要留个样品了.%n%n完成量子有机生产研究后用投影器搭好3×3×4的生产单元, 底层接QU和物料端口, 顶层计算槽要给65,536点§e普通算力§r.%n%n用GT6的分子扫描仪把样品写进T3数据棒, 插到机器的特殊槽里, 按NEI里的用量送入量子纯粉即可. 数据棒不会消耗, 除了PEEK还可以试试PVC和特氟龙.
 
 # Quest: tfru.q434n
 betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=零点能量生成
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=§l§6零点能量生成§r%n%n从真空中提取能量需要极复杂的场稳定与量子控制，需要镜银、量金、刻金与超级计算共同维持约束。%n%n本节点要求34,359,738,368 QU、536,870,912 Quantum算力、33,554,432 Spacetime算力与2,048次电流控制校准。%n%n零点能并不是免费电力：能量来源近乎无限，真正的上限仍然是控制能力、场稳定性与散热。完成后打印零点能量生成研究数据。
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=上一项研究用的量子激发器可能又不够用了…这次§e每包至少要有1,048,576QU.§r%n%n量子和时空算力照旧, 这次要做的是电流控制, 有AI流程控制中心的话就让它代劳吧. 打印数据后接着研究零点物质生成.
 
 # Quest: tfru.q454n
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=量金应用
-betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=§l§6量金应用§r%n%n镜银保存量子关系，量金则把这种关系变成宏观可操作的工程对象。%n%n先由镜银量子化炉试制首锭量金，再提交1锭量金和4份Nq_522小撮粉，完成16,777,216 QU、68,719,476,736 Normal算力、512次电流控制与384次识别校准。%n%n研究完成后§a解锁§r量金合成腔、量子观测塔和量子态分析器。合成腔继续负责批量生产量金；只有先把第一锭样品跑通，后面的量子观测、量子计算与结构研究才有材料基础。
+betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=用电子显微镜看看你刚从镜银量子化炉里取出来的第一锭量金, 还有一小撮Nq_522粉. 研究量金应用还需要QU, 普通算力, 电流控制和识别.%n%n有了打印出的数据就能做量金合成腔, 量子观测塔和量子态分析器了. 想大量生产量金的话, 用量子化炉做些量金驱动模块和晶格稳定器, 按投影搭好合成腔就可以用NEI里的合成配方了.
 
-# Quest: tfru.q430n
+# Quest: tfru.q478n
 betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=量子计算T2
-betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=§l§6量子计算T2§r%n%n把亚原子观测得到的结构响应变成可容错控制的逻辑量子比特。%n%n量子计算阵列（T2）以三组独立算力部件同时完成编码、纠错与读出，使纠错开销第一次不再吞掉全部量子收益。%n%n本节点需要1,073,741,824 QU、4,194,304 Quantum算力、512次电流控制、256次亚量子结构分析，并投入16个量子控制元件和16份绝对纯Nq_522粉。完成后打印量子计算T2研究数据。
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=第一代量子计算机已经能帮你研究自己的下一代了.%n%n研究完量子结构理论, 把量子控制元件和绝对纯Nq_522粉各16份放到电子显微镜下, 结构分析交给已经绑定的亚量子结构解析站. 接好QU和量子算力, 做完电流控制, 取打印出的数据去研究装配机制作T2量子计算阵列.%n%n§e研究刻金性质之前得先研究完这一项.§r
 
 # Quest: tfru.q431n
 betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=强力物质生产
-betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=§l§6强力物质生产§r%n%n完成强力物质理论后，可以把核束缚模型用于工业生产。%n%n打印强力物质生产研究数据并录入研究数据库，在研究装配机制作强力物质合成炉、核尺度稳定器、强力物质约束环和亚量子束流接口。%n%n用投影器搭建17×13×17的合成炉，分别接入QU与NU，并在控制器斜上方的两个算力槽提供至少262,144 Quantum与1,024 Spacetime。每批投入2锭刻金、4份Naquadria粉、8份绝对纯智金粉和8份绝对纯Nq_522粉；先注入8,388,608 NU，再以1,048,576 QU/t运行7,200刻，产出2锭强力物质。
+betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=两锭强力物质要多大的炉子? 17×13×17. 这还没算给它供能的机器…%n%n研究强力物质生产后将打印的数据放入数据库, 用研究装配机制作合成炉和专用部件. 按投影搭好后, §eNU接亚量子束流接口, QU接能源端口§r, 两个计算槽分别要有至少262,144点量子算力和1,024点时空算力.%n%n按NEI里的用量放入刻金, Naquadria粉和绝对纯的智金粉, Nq_522粉. 每炉先攒够8,388,608NU, 再以1,048,576QU/t运行7,200刻, 就能得到上面说的两锭了.
 
-# Quest: tfru.q430n
+# Quest: tfru.q464n
 betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=时空计算
-betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=§l§6时空计算§r%n%n刻金把可控自由度推进到量子内部结构。%n%n以此为基础，把场演化、尺度变换与因果约束纳入统一计算模型，建造能够处理时空变量的计算阵列。%n%n本节点需要2,147,483,648 QU、16,777,216 Quantum算力和1,024次电流控制校准；完成后打印时空计算研究数据并§a解锁§r时空计算阵列（T1）。时空计算是强力物质理论、零点场论以及后续零点工程的主线算力基础。
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=研究完刻金性质后就可以着手研究时空计算了. 需要QU和量子算力, 做完电流控制, 拿打印出的数据去研究装配机做一座T1时空计算阵列.%n%n§e先别拆你的量子计算阵列!§r 把新阵列也接到研究计算台所用的集群里, 从强力物质理论开始这两种算力就得一起用了.
+
+# Quest: tfru.q516n
+betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.name=量子无线接收端
+betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.desc=用USB棒记录量子接收端坐标，再右键量子无线能量枢纽添加连接。先用一种能源测试，确认接收端的负载能正常工作。%n%n跨维度使用时，两端区块都要保持加载。换能源类型前先放空枢纽缓存。
+
+# Quest: tfru.q453n
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=人工智能研究
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=做了这么多次识别, 你大概早就想让计算机自己去认了. 好消息, 研究计算机T7后就可以教它了. 坏消息, §e你还得亲自做8,192次识别.§r%n%n给人工智能研究提供普通算力和每包至少8192EU的电能, 完成后打印数据放入数据库.%n%nAI流程控制中心可以替你做电流控制, AI装配规划中心负责填料, AI模式识别中心负责识别. 哪个不想做就造哪个, 记得绑定研究监视器并接好能源和算力.
+
+# Quest: tfru.q514n
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.name=量子计算阵列 T3
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.desc=打印「刻金性质」研究数据并录入数据库，在应用研究组装机制作T3控制器。按投影完成阵列，加入计算集群，比较扩容前后的Quantum总量和空闲量。
 
 # Quest: tfru.q427n
 betterquesting.quest.YXeMplYQRB2y2975mf9nKA.name=量子结构理论
-betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=§l§6量子结构理论§r%n%n亚量子干涉数据稳定出现了六类不同夸克响应，说明量子并不是不可再分的终点。%n%n本节点同时需要量子有机生产与亚原子观测：前者提供把分子结构写入物质的工艺，后者提供可重复读出亚量子结构的仪器。提交六类夸克证据、512次亚量子结构分析、536,870,912 QU和4,194,304 Quantum算力后，打印量子结构理论研究数据并§a解锁§r夸克耦联器。
+betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=研究完量子有机生产和亚原子观测, 就该看看组成质子和中子的夸克了.%n%n用亚量子干涉仪取得六种夸克的证据, 各拿一份到电子显微镜下观察. 另外将亚量子结构解析站用USB绑定到监视器上, 按配方送入亚量子干涉数据做结构分析.%n%n研究还需要QU和量子算力, 打印出的数据可以用来制作夸克耦联器.
 
 # Quest: tfru.q429n
 betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=刻金性质
-betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=§l§6刻金性质§r%n%n已经能合成刻金，并不代表已经知道它能怎样使用。%n%n在亚量子干涉仪中制备基准刻痕试样，撤去样品维持场后重新读出，再定点改写并施加受控扰动，复查相邻刻痕。向研究台提交结构保持、寻址改写与局域隔离三份记录，并把最终试样交给电子显微镜复核。%n%n本节点需要1,073,741,824 QU、8,388,608 Quantum算力和1,024次电流控制校准，完成后打印刻金性质研究数据。撤去的是样品维持场，仪器仍需能源与算力。
+betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=研究完量子计算T2后, 用夸克耦联器做一些刻金. 既然能在上面刻东西, 不妨试试刻下的东西能留多久, 能不能改, 改一处会不会把旁边的一起改了.%n%n在亚量子干涉仪里依次做基准刻痕, 保持检验, 寻址改写和隔离检验. 结构保持, 寻址改写和局域隔离的记录放进物品台, 最后的验证样品则放到电子显微镜下.%n%n接上QU和量子算力, 做完电流控制就能打印数据了. 之后可以研究时空计算, 也可以试着把量子计算机做小一些.
 
 # Quest: tfru.q425n
 betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=量子计算
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=§l§6量子计算§r%n%n真正意义上的量子计算终于实现，但初代机仍有严重的退相干、高错误率、散热和量子纠错开销。%n%n本节点需要134,217,728 QU、134,217,728 CU、137,438,953,472 Normal算力，并完成768次电流控制、512次识别校准。完成后打印量子计算T1研究数据并§a解锁§r量子计算阵列（T1）。它是新的计算范式，不代表所有任务都会比经典计算机更快。
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=把刚打印好的8份量子观测研究数据放进研究物品台, 智金粒放到电子显微镜下. 用进阶能源研究台输入QU和CU, 再提供普通算力, 完成电流控制和识别.%n%n终于可以用普通计算机研究出量子计算机了! 将T1的研究数据打印出来放进数据库, 搭好量子计算阵列, 接下来的跃迁, 量子制造和亚原子观测都要用它提供的量子算力.
 
 # Quest: tfru.q455n
 betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.name=量子元素制造
-betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=§l§6量子元素制造§r%n%n在量子层面直接编排核子与电子的排布，按需合成元素与同位素，包括自然界中不存在的核素。%n%n本节点要求67,108,864 QU、16,777,216 NU、524,288 Quantum算力、512次识别校准，并投入32个中子和16份激光聚变中子数据。%n%n完成后打印量子元素制造研究数据，开放GT6中的元素制造机器与人工元素配方。它从量金应用分支，不需要等待量子计算T1。
+betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=如果把原子拆开再装回去的时候多放几个质子, 会怎么样? %n%n研究量金应用后, 在电子显微镜下观察32个中子, 研究物品台里放16份激光聚变中子数据. 除了QU, NU和识别, 还需要量子计算阵列提供524,288点量子算力, 阵列的做法见「量子计算」.%n%n打印数据放入数据库后就能做物质制造器, 分子扫描仪和物质复制器了. 用制造器把原料拆成带电物质和中性物质, 再把扫描仪写好的数据棒和这两种流体一起送进复制器, 试着做点别的元素吧.
 
 # Quest: tfru.q424n
 betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.name=量子观测
-betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=§l§6量子观测§r%n%n知道一个系统, 和对系统做测量, 完全是两回事: 测量本身就会破坏被测的量子态, 没有这一环, 量子设备连自己算错了都§c不会§r知道.%n%n量子观测塔是3x3x5的多方块, 运行需要65,536 Normal算力/t: 投入量金板、镜银箔与绝对纯的智金、Nq_522, 或者用读出线圈走一次便宜的去相干校准, 就能换回量子观测数据.%n%n观测数据§c不能§r直接用于研究, 要送进量子态分析器: 它每20 tick消耗1份观测数据与65,536 Normal算力, 把进度推给当前项目的数据分析任务. 量子计算要的控制与纠错数据就出自这里.
+betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=研究了量金的应用后, 你就能制作量子观测塔和量子态分析器了. 观测塔负责收集数据, 分析器负责弄明白你到底看到了些什么.%n%n按投影搭好两台机器, §e两边的计算槽里都要装能提供普通算力的部件.§r 用USB棒将分析器绑定到监视器, 研究量子观测时把塔里按NEI配方得到的观测数据送进去即可.%n%n这次建议多放点纸, 研究量子计算T1要用8份研究数据.
 
 # Quest: tfru.q430n
 betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=量子计算微型化
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=§l§6量子计算微型化§r%n%n初代量子计算机巨大、脆弱且昂贵。经过集成化、模块化、小型化和工程化，量子计算从科研设备变成工业基础设施。%n%n本节点需要2,147,483,648 QU、16,777,216 Quantum算力、1,024次电流控制和768次填料校准，完成后打印微型量子计算研究数据并§a解锁§r量子计算阵列（T4）、量子算力中心以及本地量子计算部件（T1至T4）。%n%n该节点只是刻金性质之后的便捷部署支线，不是时空计算或强力物质主线的前置。
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=能把一整座量子计算阵列塞进一台机器里就好了…%n%n弄清刻金的性质后, 你可以用QU和量子算力研究微型量子计算. 做完电流控制和填料, 打印的数据就可以用来制作T4量子计算阵列, 量子算力中心和各档本地量子计算部件.%n%n如果你急着研究时空计算, 做完刻金性质就可以去了.
 
 # Quest: tfru.q422n
 betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=镜银量子化
-betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=§l§6镜银量子化§r%n%n镜银能保存量子关系, 但那些关系还是被动的, 量子化就是把它变成可以被外部驱动的自由度.%n%n本节点§a解锁§r镜银量子化炉与量金合成腔. 量子化炉把镜银与绝对纯核心做成两种量金场部件: 量金驱动模块(镜银板, 8份绝对纯智金, 4份绝对纯Nq_522, LuV发射器)与量金晶格稳定器(镜银箔, 4份绝对纯Nq_522, 1块量子稳定衬底, Nq_522细线). 这两种部件不是可搬运的材料, 只作为合成腔内部的量子化场存在, 所以没有"量子化镜银"这种物品.%n%n量金合成腔是3x3x3: 4个量金驱动模块、1个量金晶格稳定器、8块量子稳定衬底、1个纠缠信道模块与10面相干腔壁, 再投入镜银板、8份Nq_522小撮粉、16个智金粒与8份绝对纯智金, 才能产出量金锭. 量金只有这里能产, 得先把它跑通, 后面才有东西可以研究.
+betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=将镜银量子化的研究数据放入数据库, 就可以在研究装配机里制作镜银量子化炉了. §e做出的第一锭量金又得拿去做研究…§r%n%n先别急着拆炉子, 量金合成腔和观测设备上用的量金驱动模块和晶格稳定器也得在这里做.
 
-# Quest: tfru.q427n
+# Quest: tfru.q477n
 betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.name=亚原子观测
-betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=§l§6亚原子观测§r%n%n量子计算与跃迁实验暴露出原子内部更细小的响应。%n%n建立亚量子干涉和结构解析所需的观测标准，把§c无法§r直接看见的自由度转换成可重复分析的实验数据。%n%n本节点需要536,870,912 QU、4,194,304 Quantum算力、512次识别和128次数据分析，完成后打印亚原子观测研究数据并§a解锁§r亚量子干涉仪与亚量子结构解析站。它是量子结构理论的两个前置之一。
+betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=研究完量子计算T1, 还得靠量子观测塔提供观测数据, 让绑定了监视器的量子态分析器再分析128次.%n%n研究还要用到QU, 量子算力和识别. 打印数据放进数据库后, 就能做亚量子干涉仪和亚量子结构解析站了. 前者用来取得样品, 后者负责帮你分析样品的结构, 记得绑定监视器.
 
 # Quest: tfru.q436n
 betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=科魔统一理论
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=§l§6科魔统一理论§r%n%n科学描述规则，工程利用规则，而所谓魔法只是直接操作现实底层自由度的一种技术。%n%n本节点要求549,755,813,888 QU、34,359,738,368 TU、2,147,483,648 Quantum算力、2,147,483,648 Spacetime算力，并完成4,096次识别与4,096次电流控制校准。%n%n完成后打印科魔统一理论研究数据，开始研究规则编译器、因果控制器、现实场发生器、概念稳定器和物理规则接口。
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=到了现在, 你还能分得清自己做的这些事里哪些是科技, 哪些是魔法吗? %n%n进阶能源研究台需要QU和TU, 研究计算台需要量子和时空算力. 另外还有4,096次识别和4,096次电流控制…建议让两个AI研究中心一起干活, 你来负责打印.
 
 
 ## Quest Line: tfru.l6n
@@ -1509,7 +1649,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAMg.desc=21X1年8月10日%n%n距离核�
 
 # Quest: tfr.quest633.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACeQ.name=鸣谢
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACeQ.desc=鸣谢%n%n所有TeamMoeg的支持者和黄金支持者, 感谢他们对我们的赞助. %n%n所有MoegCraft-3-Alpha的玩家. LebN, woyun, Sui_Fei, Ruo_Fei, 031110, Contrl_, Gloa, Xiao_JJ, true, 65t7tyyu, Melon_rinds, 2333_guizu, ZinX, xiaozhen, MICU, China12580, Small_Mo, 等. %n%n所有MoegCraft玩家对我们的支持. %n%nMCBBS 整合包版版主. YPXiaoK, 没糖的葫芦, 梨木利亚, 感谢他们给了我们展示TFR的机会. %n%nMCMOD创始人：重生是希望, 感谢对我们的支持. %n%nGregoriousT, TFC-Team, zmaster587, 以及所有在TFR中的Mod作者, 感谢他们为我们创造了精彩的Mod. %n%nMinecraftForge和Mojang, 感谢他们为TFR创造了如此美妙的平台. %n%nAllen Steele, Coyote三部曲的作者, 感谢他给予我灵感. %n%n我的物理、化学老师Mr.C、Mr.S、Mr.L和Ms.R, 感谢他们赋予我知识. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACeQ.desc=所有TeamMoeg的支持者和黄金支持者, 感谢他们对我们的赞助. %n%n所有MoegCraft-3-Alpha的玩家. LebN, woyun, Sui_Fei, Ruo_Fei, 031110, Contrl_, Gloa, Xiao_JJ, true, 65t7tyyu, Melon_rinds, 2333_guizu, ZinX, xiaozhen, MICU, China12580, Small_Mo, 等. %n%n所有MoegCraft玩家对我们的支持. %n%nMCBBS 整合包版版主. YPXiaoK, 没糖的葫芦, 梨木利亚, 感谢他们给了我们展示TFR的机会. %n%nMCMOD创始人：重生是希望, 感谢对我们的支持. %n%nGregoriousT, TFC-Team, zmaster587, 以及所有在TFR中的Mod作者, 感谢他们为我们创造了精彩的Mod. %n%nMinecraftForge和Mojang, 感谢他们为TFR创造了如此美妙的平台. %n%nAllen Steele, Coyote三部曲的作者, 感谢他给予我灵感. %n%n我的物理、化学老师Mr.C、Mr.S、Mr.L和Ms.R, 感谢他们赋予我知识.
 
 # Quest: tfr.quest634.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACeg.name=尾声
@@ -2711,8 +2851,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADRQ.name=水银温度计
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADRQ.desc=主要用于合成温度传感器与测量坩埚温度. %n右键坩埚读取温度. 
 
 # Quest: tfru.q97n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADRg.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADRg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADRg.name=USB 1.0 数据棒
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADRg.desc=制作一根USB 1.0数据棒。绑定研究设备时，手持它潜行右键研究监视器，再松开潜行右键需要绑定的设备。%n%n§e写入新坐标会覆盖旧坐标。§r建议给研究监视器和计算集群各留一根。
 
 # Quest: tfru.q103n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADSA.name=擀面杖
@@ -2982,11 +3122,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAlg.desc=输送机是一种覆盖版, �
 
 # Quest: tfr.quest151.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAlw.name=更好的物流管道
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAlw.desc=更好的物流管道
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAlw.desc=当你发现箱子里堆满了原料, 机器却时不时的停下来等原料时, 就该换些一次能运更多物品的管道了. %n%n换完别忘了用扳手把管道接上.
 
 # Quest: tfr.quest152.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.name=最好的物流管道
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.desc=最好的物流管道
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmA.desc=如果十几台机器共用一根管道输入物品, 只换机器旁边的几截可没什么用. 建议优先把共用的那一截换成这种管道.
 
 # Quest: tfr.quest156.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAnA.name=开门, 顺丰快递
@@ -3084,9 +3224,13 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=等同于抽屉模组的抽屉�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.desc=
 
+# Quest: tfru.q519n
+betterquesting.quest.XUEuwq8ZV0-c0PkJMsQbgQ.name=粉末存储
+betterquesting.quest.XUEuwq8ZV0-c0PkJMsQbgQ.desc=制作粉末存储控制器和存储单元，按投影搭好结构。先用一种粉末测试存取，确认可以取回后，再接入生产线。
+
 # Quest: tfru.q306n
 betterquesting.quest.iDadcjd-SNqPXMHEpBK-8w.name=物流基础
-betterquesting.quest.iDadcjd-SNqPXMHEpBK-8w.desc=一个方块具有6个面, 每个面都可能具有单独的(§6物品§r/§9流体§r)(§a输入§r/§c输出§r)(§d物流状态§r)组合, 这个组合决定了这个面的物流情况. §d物流状态§r有三种: §c禁用§r, §9被动§r和§a主动§r. §c禁用§r: 该面无法输入或输出, §9被动§r: 该面可以§9接受§r输入或被抽出. §a主动§r: 该面会§a主动§r抽入或推出.%n%n举例: %n原版箱子六个面均可以§9被动§r输入输出物品, 无法与流体交互. %n原版漏斗的顶面可以§a主动§r抽入物品, 漏斗下面颈部的指向面会§a主动§r输出物品, 其他面可以§9被动§r输入输出物品, 六个面均§c无法§r与流体交互. %ngt的物品/流体管道: 未连接的面为§c禁用§r输入输出, 已连接的面是§a主动§r输出, §9被动§r输入. %n%n约定俗成的习惯: 没有提到的面一般为§c禁用§r, 仅提到"可以输入/输出"的一般是§9被动§r输入/输出.  %n%n§6注意: gt的许多方块主动输出物品时不都会检测对应位置有没有容器. 没有容器时会扔到地上, 可能造成损失.§r
+betterquesting.quest.iDadcjd-SNqPXMHEpBK-8w.desc=一个方块具有6个面, 每个面都可能具有单独的(物品/流体)(输入/输出)(物流状态)组合, 这个组合决定了这个面的物流情况. 物流状态有三种: 禁用, 被动和主动. 禁用: 该面无法输入或输出, §e被动: 该面可以接受输入或被抽出. 主动: 该面会主动抽入或推出.§r%n%n举例: %n原版箱子六个面均可以被动输入输出物品, 无法与流体交互. %n原版漏斗的顶面可以主动抽入物品, 漏斗下面颈部的指向面会主动输出物品, 其他面可以被动输入输出物品, 六个面均无法与流体交互. %ngt的物品/流体管道: §e未连接的面为禁用输入输出, 已连接的面是主动输出, 被动输入.§r %n%n约定俗成的习惯: 没有提到的面一般为禁用, 仅提到"可以输入/输出"的一般是被动输入/输出.  %n%n§c注意: gt的许多方块主动输出物品时不都会检测对应位置有没有容器. 没有容器时会扔到地上, 可能造成损失.§r
 
 
 ## Quest Line: tfru.l2n
@@ -3125,6 +3269,10 @@ betterquesting.quest.5YcpqhVXRoKB80hnT5LkUA.desc=使用RF的加热器
 betterquesting.quest.896HigGUTLa8Op2wBJiHqA.name=科技x魔法
 betterquesting.quest.896HigGUTLa8Op2wBJiHqA.desc=魔法能源吸收器是一个神奇的机器, 它可以根据它上方的魔力方块输出对应的能量, 见下:%n%n龙蛋: §5QU §r%n头颅: §1TU§r(可加速浸洗器等机器至2倍)%n娜迦奖杯: §2KU§r%n巫妖奖杯: §5QU§r%n暮色恶魂奖杯: §eLU§r%n冰雪女王奖杯: §bCU§r%n其他暮色奖杯: §cHU§r
 
+# Quest: tfru.q402n
+betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.name=扩展内燃机
+betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.desc=比普通内燃机稍大一点的选择，通常被用在游轮上，具有4A输出
+
 # Quest: tfru.q328n
 betterquesting.quest.A9h2sGQ5RuiNOcdziPDbFQ.name=变压储能站
 betterquesting.quest.A9h2sGQ5RuiNOcdziPDbFQ.desc=电网建设的全新选择! 使用该系列机器可以存储大量能量的同时, 通过调整底部放置的输出端口, 自由的决定输出电压.%n一共有26个端口位置, 每个位置均可以放置壁板或任意等级的对应输出端口(能源种类必须对应), 从上方壁板处可以输入能量, EU的本机器需要打开主方块放入电池元件, RU的则需要放入飞轮, 均可以放入一整组任意种类元件, 确定元件后用活动扳手右键封闭即可使用. LU版本的则不需要此操作, 直接使用
@@ -3159,7 +3307,7 @@ betterquesting.quest.FulK7Fk_Qei9JiI2k_YUIQ.desc=EU可以使用变压器变压, 
 
 # Quest: tfru.q283n
 betterquesting.quest.H0SdQjDqQWeDMpBR92EXcA.name=导线
-betterquesting.quest.H0SdQjDqQWeDMpBR92EXcA.desc=电力使用导线传输, 使用剪线钳连接或断开导线之间的连接. %n%n导线具有线损, 流经的电会降低§b(线损)EU§r的§a电压§r, §b电流§r保持不变. 因此, 导线本身线损越低, 流经的§b电流§r越小, 消耗越小. %n%ngt6的电流寻路大概是社区中疑点最大的部分, 这边根据代码确定了以下原则以供参考: %n%n首先, gt6导线§6不具有§r整体性, 应将一根导线视为一格格导线方块在进行电力交换. 当一格导线输入电时, 首先会将§a电压§r减去自己的§6线损§r, 然后按§e(下>上>北>南>东>西)§r的顺序查找已连接的"目标"§7(可为另一格导线或其他用电器等)§r, 当该目标可输出电力时会§d立刻§r尝试向该目标输出电力§7(然后才会查找下一个目标)§r, 目标会根据§a电压§r和自己的情况报告实际消耗的§b电流§r. 之后若§b电流§r未用尽则继续查找, 直到查找完毕或§b电流§r用尽.%n%n对于多个电源, 每个电源提供的§b电流§r均会进行一次上面的操作, 万用表可以显示多输入源流经同一格导线时各自的情况%n%n
+betterquesting.quest.H0SdQjDqQWeDMpBR92EXcA.desc=电力使用导线传输, 使用剪线钳连接或断开导线之间的连接. %n%n§e导线具有线损, 流经的电会降低(线损)EU的电压, 电流保持不变.§r 因此, 导线本身线损越低, 流经的电流越小, 消耗越小. %n%ngt6的电流寻路大概是社区中疑点最大的部分, 这边根据代码确定了以下原则以供参考: %n%n首先, gt6导线不具有整体性, 应将一根导线视为一格格导线方块在进行电力交换. 当一格导线输入电时, 首先会将电压减去自己的线损, §e然后按(下>上>北>南>东>西)的顺序查找已连接的"目标"§r(可为另一格导线或其他用电器等), 当该目标可输出电力时会立刻尝试向该目标输出电力(然后才会查找下一个目标), 目标会根据电压和自己的情况报告实际消耗的电流. 之后若电流未用尽则继续查找, 直到查找完毕或电流用尽.%n%n对于多个电源, 每个电源提供的电流均会进行一次上面的操作, 万用表可以显示多输入源流经同一格导线时各自的情况%n%n
 
 # Quest: tfru.q328n
 betterquesting.quest.IDUNtUN-RT67NpxyqCr70g.name=变压储能站
@@ -3401,11 +3549,15 @@ betterquesting.quest.z1xdFZ1ESWKXOYN09R9dEw.desc=用于制作光刻胶和电路�
 
 ## Quest Line: tfr.line4.name
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.name=§e计算学
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.desc=§9更快的计算机可以让一切加速, 而随着计算速度的增长, 更多意想不到的用途会显现出来…
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.desc=还记得以前一块电路板上的元件要挨个焊上去吗? 现在你可以把它们一起刻在一小片晶圆上了. 从第一片硅晶圆到GT3699v4和64G内存, 你得换上好几代光刻机. 做完第三代计算机记得往下看看.
 
 # Quest: tfru.q167n
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.name=单晶硅
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.desc=经过漫长的等待, 拥有规整原子排列的单晶硅非常适合制作高性能半导体电路.接下来将它切割为晶圆.
+
+# Quest: tfru.q496n
+betterquesting.quest.5cS_F1RQW1y0HivujzaTpA.name=EUV · 真空镜舱
+betterquesting.quest.5cS_F1RQW1y0HivujzaTpA.desc=打算拆了DUV腾地方的话, 驱动器, 晶圆平台, 对准测量头和同步掩模台都能接着用. 主方块需要4根CO₂激光管. 钼硅多层镜记得做6组, 机器上装5组, 做锡源舱还要1组.%n%n对照投影搭一台宽7格, 深4格, 高5格的光刻机. 正面底层从左数第5格放主方块, 第二层前排左起第3格放连接两舱的真空光路壳. 高真空泵组装在背面的能源模块上方.%n%n左舱顶部两个光口合计输入4096~16384LU/t, 背面底部另接12288EU/t. 右侧气闸上口进基片和掩模版, 下口出片.%n%n§e不用接水了, 这次吃锡!§r 开机前先往左边的锡滴发生与集光舱放1张锡箔, 每工作12000刻消耗1张. 和DUV里的水一样, 剩下的锡可以下次接着用, 中途用完了补上也能继续.%n%n以前的掩模版都还能用, 24个曝光配方在这里都能做.
 
 # Quest: tfru.q336n
 betterquesting.quest.5xI-OjCrR2Kq2lT3kskNUg.name=高级电子电路
@@ -3415,25 +3567,29 @@ betterquesting.quest.5xI-OjCrR2Kq2lT3kskNUg.desc=第4级的电子电路, 可以�
 betterquesting.quest.67Ag730ISKagg3ftitChkA.name=计算机路线
 betterquesting.quest.67Ag730ISKagg3ftitChkA.desc=你终于制作出了最初的光刻胶。这是一种接收到光照会发生性质改变的胶体，光刻的基本流程是：设计复杂电路，绘制在掩模版上，让光透过它而携带纹路，照射在光刻胶上，即可使光刻胶被蚀刻出对应的纹路，将图案转印到晶圆上。之后通过一系列处理即可腐蚀晶圆形成微型晶体管，或者在晶体管上建出金属导体，最终形成集成度极高的复杂晶体管电路，称之为集成电路。%n%n你需要先完成第一个计算机系统的研究，确定基本输入输出规则，然后再使用自动电路设计器来制作掩模版
 
-# Quest: gt2000
-betterquesting.quest.7KawtNm7SH6N9AynpimAzA.name=
-betterquesting.quest.7KawtNm7SH6N9AynpimAzA.desc=
+# Quest: tfru.q490n
+betterquesting.quest.7KawtNm7SH6N9AynpimAzA.name=从GT2000到GT3699
+betterquesting.quest.7KawtNm7SH6N9AynpimAzA.desc=同一份计算机T4研究数据能帮你做两代掩模版. 研究完电子显微镜再研究计算机T4, 先用EDA做8μm的版. 按「UV+ · 步进曝光」搭好的光刻机只要给512LU/t就能刻这一代的CPU和内存了, 加工好就可以组装GT2000和GT2090.%n%n§e记得留一台GT2090给EDA!§r 把它和刚才那份数据一起放进去做400nm的版, 再把UV+喂到1024LU/t, 就能接着做GT3660, GT3680和GT3699了. GT3699也要留一台, 下一代80nm的掩模版还得靠它来设计.%n%n这里有T4研究数据和五种计算机中的任意一台就行了, 接下来可以去研究计算集群.
+
+# Quest: tfru.q499n
+betterquesting.quest.7Uh6MIuWXaKliKLawXbTOg.name=T8（14 nm）RAM · 64G内存
+betterquesting.quest.7Uh6MIuWXaKliKLawXbTOg.desc=CPU有了, 再配条64G的内存吧.%n%n换上14nm RAM掩模版, 仍然用T2软烘二氧化钼晶圆. 这次只要7092LU/t, 刚才的两路4096LU/t不用动, 看看左舱还有没有锡箔就行了.%n%n显影, 硬烘, 掺杂, 检测再切割, 攒够32颗2G的内存晶片, 配合终极RAM基板和288L焊料在电路组装机里组装. 记得换成3号电路.
 
 # Quest: tfru.q145n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.name=涂胶
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.desc=初级的晶圆只需要涂上光刻胶, 以后的晶圆会有更复杂的工艺.
 
 # Quest: tfr.quest236.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7A.name=光刻机
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7A.desc=一台精妙的机器, 完美地利用光线在晶体上蚀刻出复杂的图形. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7A.name=第一台光刻机 · UV
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7A.desc=终于可以自己刻芯片了! 完成光刻理论的研究后, 将研究数据放入数据库, 就可以在应用研究组装机里制作光刻机的主方块了. 后面三种光刻机用的也是这份数据.%n%n光刻机宽3格, 深2格, 高2格, 左右各4块铝壁板. 中间从正面看, 下面是主方块, 上面是光模块, 它们背后分别是能源模块和物流模块. 看晕了的话拿投影器右键主方块即可.%n%n物流模块上面放一个箱子用来进料, 背后再放一个收晶圆. §e光模块从顶面输入64~256LU/t, 能源模块还要另外输入192EU/t.§r 做第一片CPU晶圆有128LU/t就够了.
 
 # Quest: tfr.quest237.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.name=光学掩模版
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.desc=合理的过滤光线, 使图形在光刻胶上腐蚀成型. %n使用自动电路设计器研究各种事物来制作掩模版, 这个过程往往需要较长时间, 推荐每次准备升级计算机时考虑最先制作掩模版
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.name=可以复用的掩模版
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.desc=你可能会在NEI里看到一个很奇怪的配方, 刻一片晶圆需要0张掩模版…%n%n§e0的意思是不会消耗, 你还是得放1张进去.§r CPU, RAM和电路元件各有各的掩模版, 换产品时把原来的取出来就行了. 旧版留着, 换了更好的光刻机也能用.%n%n建议早点让自动电路设计器(EDA)开始制版, 等它做完的工夫你都可以去给晶圆涂胶了.
 
 # Quest: tfru.q161n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.name=飞向太空
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=新计算机完全可以胜任火箭控制的任务, 终于要走出群峦星了, 现在只需要一个火箭, 便可以踏上其他星球!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.desc=新计算机完全可以胜任火箭控制的任务, 终于要走出群峦星了, 现在只需要一个火箭, 便可以踏上其他星球!%n%n「火箭基础」和「空间概论」都需要先完成「太空基础理论」。前者解锁火箭建造机，后者用于后续的空间站理论研究。
 
 # Quest: tfru.q388n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_Q.name=高纯单晶硅
@@ -3473,15 +3629,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABAg.desc=利用专用的涂胶器对晶�
 
 # Quest: tfru.q394n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.name=第五步: 软烘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.desc=使用中温略微烘干光刻胶, 使光刻胶成型. 接下来就可以继续进行光刻了.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABQw.desc=涂完胶的高级硅晶圆还得进干燥机软烘一下. 配上28μm的CPU或RAM掩模版, 给原来的UV光刻机喂足256LU/t, 正好还能再用一代.%n%n等你做完第三代计算机, 就该去下面看看UV+了.
 
 # Quest: tfru.q144n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWQ.name=晶圆
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWQ.desc=CPU并不是简单的硅片蚀刻而成, 你需要将它们进行一定的处理才能刻上所需的纹路. 接下来涂上光刻胶.
 
 # Quest: tfru.q146n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADWg.name=第一步: 光刻
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADWg.desc=使用光刻机将掩模版上的纹路投射到光刻胶上, 光刻胶接收到光将会分解, 进而形成凹陷.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADWg.name=第一步 · 曝光
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADWg.desc=同样一片涂了胶的硅晶圆, 换一张掩模版就可以用来做CPU, RAM或是电路元件了. 用UV光刻机试试看吧. §e刻完先拿到背包里再去显影, 不然你还得再刻一片…§r%n%n在NEI里找不到下一代光刻机的配方? 四种光刻机共用一页配方, 能不能做主要看功率. UV, UV+, DUV和EUV分别最多能用256, 1024, 4096和16384LU/t, 高级光刻机也能干低级的活.%n%n鼠标移到掩模版上可以看到提示. 浸没式DUV还要蒸馏水, EUV则要锡, 只在工作时消耗.%n%n光刻机不动的话用放大镜右键主方块看看结构和开关, 光和电有没有都接上, 掩模版和基片配不配套, 耗材够不够. 还有, 你的输出槽是不是满了?
 
 # Quest: tfru.q147n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWw.name=第二步: 显影
@@ -3500,16 +3656,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADXg.name=组装CPU
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADXg.desc=将刚刚经过复杂工艺做成的CPU晶片组装为CPU, 它与你曾制作的任何电路板都不同. 光刻技术使得计算机体积大幅缩小, 更快的计算速度也可以做更多的事…
 
 # Quest: tfru.q146n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADYQ.name=第一步: 光刻
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADYQ.desc=使用光刻机将掩模版上的纹路投射到光刻胶上, 光刻胶接收到光将会分解, 进而形成凹陷.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADYQ.name=第一步 · 曝光
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADYQ.desc=同样一片涂了胶的硅晶圆, 换一张掩模版就可以用来做CPU, RAM或是电路元件了. 用UV光刻机试试看吧. §e刻完先拿到背包里再去显影, 不然你还得再刻一片…§r%n%n在NEI里找不到下一代光刻机的配方? 四种光刻机共用一页配方, 能不能做主要看功率. UV, UV+, DUV和EUV分别最多能用256, 1024, 4096和16384LU/t, 高级光刻机也能干低级的活.%n%n鼠标移到掩模版上可以看到提示. 浸没式DUV还要蒸馏水, EUV则要锡, 只在工作时消耗.%n%n光刻机不动的话用放大镜右键主方块看看结构和开关, 光和电有没有都接上, 掩模版和基片配不配套, 耗材够不够. 还有, 你的输出槽是不是满了?
 
 # Quest: tfru.q147n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADYg.name=第二步: 显影
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADYg.desc=使用显影液将光刻胶的纹路蚀刻到晶圆上.
 
 # Quest: tfru.q146n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADYw.name=第一步: 光刻
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADYw.desc=使用光刻机将掩模版上的纹路投射到光刻胶上, 光刻胶接收到光将会分解, 进而形成凹陷.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADYw.name=第一步 · 曝光
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADYw.desc=同样一片涂了胶的硅晶圆, 换一张掩模版就可以用来做CPU, RAM或是电路元件了. 用UV光刻机试试看吧. §e刻完先拿到背包里再去显影, 不然你还得再刻一片…§r%n%n在NEI里找不到下一代光刻机的配方? 四种光刻机共用一页配方, 能不能做主要看功率. UV, UV+, DUV和EUV分别最多能用256, 1024, 4096和16384LU/t, 高级光刻机也能干低级的活.%n%n鼠标移到掩模版上可以看到提示. 浸没式DUV还要蒸馏水, EUV则要锡, 只在工作时消耗.%n%n光刻机不动的话用放大镜右键主方块看看结构和开关, 光和电有没有都接上, 掩模版和基片配不配套, 耗材够不够. 还有, 你的输出槽是不是满了?
 
 # Quest: tfru.q147n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADZA.name=第二步: 显影
@@ -3563,17 +3719,57 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADcQ.desc=在拥有第一个计算机后,
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdQ.name=核电
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdQ.desc=拥有第三代计算机后你便可以制作核反应堆的核心方块. 利用它获得大量的能量和独特的人造元素. %n%n§a你已解锁原子时代主线任务线!
 
+# Quest: tfru.q494n
+betterquesting.quest.BV_5U-hLXwazgBK2czDA8Q.name=浸没改装 · T7（32 nm）
+betterquesting.quest.BV_5U-hLXwazgBK2czDA8Q.desc=这次用GT3699v2和计算机T6的研究数据设计32nm掩模版. 晶圆还是那片T2二氧化钼晶圆, 不过镜头和晶圆之间得灌点水了.%n%n面向DUV, 把§e右侧第二层从前往后数第二格§r的外壳拆掉, 换成浸没供回水模块, 从右侧通入蒸馏水. 开机前至少要有1L, 每工作120刻消耗1L. 断水或拆了浸没头会暂停, 补好就能接着做.%n%nDUV里超过2048LU/t的三个配方都得这么做. 32nm CPU和第一代互连层要4096LU/t, 32nm内存要3070LU/t. CPU和内存晶圆有一种就行, 已经有EUV的话也可以用它刻.%n%n记得组装一台普通的GT3699v3, 互连层和14nm的掩模版都要用它设计.
+
+# Quest: tfru.q493n
+betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.name=干式首片 · T6（80 nm）
+betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.desc=用GT3699和计算机T5的研究数据在EDA里设计80nm掩模版, 配上刚才软烘好的T2二氧化钼晶圆就可以试试你的DUV了. CPU要2048LU/t, 内存要1510LU/t, 刻出任意一种就行.%n%n接下来还是老一套, 显影, 硬烘, 掺杂, 检测, 切割. §e两颗GT3680v2晶片就能封装一颗GT3699v2 CPU.§r 组装好的计算机记得给下一次制版留一台.
+
+# Quest: tfru.q492n
+betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.name=DUV · 双台扫描
+betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.desc=一张台子忙着测量, 另一张台子就可以同时曝光了. 你可以先给2048LU/t, 看看左台测量, 右台曝光时掩模版和晶圆是怎么反着跑的.%n%n主方块要用两根氩激光管, 放在正面底层正中. 整机宽5格, 深3格, 高4格, 用投影器摆好36块光刻机外壳, 右边先用干式盖板. §e第二层中间一排留空3格, 否则两个晶圆台就没地方换位了.§r%n%n顶部后排两个光口共用缓存, 合计输入1024~4096LU/t, 背面底部再供3072EU/t. 正面左下放箱子输入基片和掩模版, 右下放箱子收晶圆.%n%n配方功率不超过2048LU/t都不用水, 以后换了浸没头也一样.
+
 # Quest: tfru.q170n
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.name=晶圆涂胶器
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.desc=这台机器可通过电路控制精确地调整转速, 将光刻胶均匀而平整地涂在晶圆上.
+
+# Quest: tfru.q500n
+betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.name=第二代互连层
+betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.desc=终于轮到GT3699v4自己设计升级用的零件了. 把普通GT3699v4和计算机T7研究数据放入EDA, 用钼硅反射掩模坯做出第二代互连掩模版(子编号20501).%n%n§e分不清两张版的话, 在NEI里查一下用途, 配普通片的是T1, 配高级片的是T2.§r%n%n这次用软烘高级二氧化钼晶圆, 给EUV输入6144LU/t, 左舱照旧放锡箔. 刻好后送回原来做互连层的那条生产线就可以切出InterLayerT2了.
 
 # Quest: tfru.q171n
 betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.name=晶圆检测器
 betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.desc=由于晶圆杂质, 光刻不均匀等原因, 光刻后的晶圆往往品质不一. 这台机器可以检测出晶圆的品质并标记, 以供稍后切割并分类.
 
+# Quest: tfru.q489n
+betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.name=UV+ · 步进曝光
+betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.desc=让晶圆台挪一下照一块, 再挪一下再照一块, 就可以做8μm和400nm的CPU和内存晶圆了.%n%n光刻机外壳用电路组装机做5次就有10块. 主方块先拿到背包里, 其它结构可以参考右边的可选任务和投影器.%n%n整台机器有3×3×3大, 底层中间从前到后是主方块, 物流模块和能源模块. 中层正中放晶圆平台, 四面各接1个驱动器. 这两层剩下的位置填外壳, 最上面铺满9个光模块.%n%n顶面输入256~1024LU/t, 背后再接768EU/t. 软烘高级硅晶圆和掩模版从外壳输入, 物流模块下面放箱子收晶圆. 这台还不用接水.
+
+# Quest: tfru.q495n
+betterquesting.quest.hj5cQkUtUg-j3a7cU7RGqA.name=第一代互连层
+betterquesting.quest.hj5cQkUtUg-j3a7cU7RGqA.desc=§e两张互连掩模版的名字是一样的!§r 做第一代时认准右边那张, 物品子编号20500. 用普通GT3699v3配计算机T6研究数据, 在EDA里拿黑色染色玻璃板制版.%n%n这次要拿出来的是之前留下的§e普通二氧化钼软烘片(T1)§r. 曝光要4096LU/t, 用浸没式DUV记得接蒸馏水. 已经拆了DUV也不用再搭一座, 给EUV放上锡箔也能做.%n%n显影, 硬烘, 掺杂, 检测后用激光切割机切出InterLayerT1. 普通GT3699v4的CPU也要用到它, 至少留一件.
+
+# Quest: tfru.q497n
+betterquesting.quest.kA13lAUIUc-P7vjf2UUfFQ.name=钼硅反射掩模坯
+betterquesting.quest.kA13lAUIUc-P7vjf2UUfFQ.desc=以前的掩模版要让光透过去, 现在得让光反射回来. 用电路组装机把8张钼箔和8张硅箔焊到1块黑色染色玻璃板上, 消耗18L焊料, 得到1块钼硅反射掩模坯.%n%n建议做3块, 14nm的CPU, 内存和第二代互连层各用一块. 用普通GT3699v3和计算机T7研究数据在EDA里做14nm的版, §e做CPU版时还得把T6的数据也放进去.§r 其它工具和流体见NEI.%n%n忘了拿掩模坯就做成掩模版了? 没关系, 两张14nm的成品随便拿一张也行.
+
 # Quest: tfru.q337n
 betterquesting.quest.nNn7idmjT1qzdH1wWKtnig.name=电路升级...?
 betterquesting.quest.nNn7idmjT1qzdH1wWKtnig.desc=新一代高纯晶圆和先进光刻设备可以让你成功做出新一代电子电路的部件, 但你需要足够先进的电容和电阻才能让它们正常运作, 请参考T6主线任务线
+
+# Quest: tfru.q498n
+betterquesting.quest.ndZbYZO0XCKHwCokh0vTgQ.name=T8（14 nm）CPU · GT3699v4
+betterquesting.quest.ndZbYZO0XCKHwCokh0vTgQ.desc=右上气闸放入T2软烘二氧化钼晶圆和14nm CPU掩模版, 顶上两路各接4096LU/t, 加起来刚好8192LU/t. §e左舱多放几张锡箔, 这一片还没刻完第一张锡箔就用光了.§r%n%n一路加工到切割, 拿2颗GT3680v4晶片, 1件InterLayerT1和终极CPU基板放进电路组装机, 选1号电路, 加72L焊料就能封装CPU了.%n%n先照NEI组装一台普通GT3699v4给EDA, 要是直接奔着带e的型号去, 你会发现还缺一张自己做不了的掩模版…
+
+# Quest: tfru.q491n
+betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.name=换用二氧化钼晶圆
+betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.desc=硅晶圆用了这么久, 终于要换种材料了. 80nm, 32nm和14nm的CPU和内存用的都是§e软烘高级二氧化钼晶圆(T2)§r.%n%n用微重力晶体生长机长出高纯单晶二氧化钼, 激光切片后用蒸馏水清洗, 放进高压釜用蒸汽氧化, 涂上100L的PMMA系光刻胶, 最后干燥软烘.%n%n如果你的IV晶圆涂胶器怎么也不动, 仔细看看配方…§e8200EU/t, 比8192EU/t多了那么一点点.§r 再接一路8192EU/t就行了.%n%n普通的T1软烘片也留一些, 做第一代互连层要用.
+
+# Quest: tfru.q510n
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.name=光学显微镜
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.desc=用「光刻理论」研究数据授权，在应用研究组装机制作光学显微镜。按投影搭好并接入EU。%n%n用USB棒潜行右键研究监视器，再松开潜行右键显微镜。选中「保护气应用」，放入4张钢箔，查看光学观察进度。后续标有电子显微镜的样品需交给另一台仪器。
 
 # Quest: tfru.q169n
 betterquesting.quest.yC1qenasQtW2i3EZMZbYpQ.name=激光切割机
@@ -3598,7 +3794,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_A.desc=你需要燃料罐来存储火�
 
 # Quest: tfru.q143n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.name=走向星辰大海
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.desc=人类总是向往着那些遥不可及的星星, 从流传千古的神话, 到锲而不舍的观测, 都展现出人类对星辰的喜爱. 现在, 你终于要迈出走向星空的第一步, 去亲手触摸那些曾经遥不可及的行星.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA_g.desc=人类总是向往着那些遥不可及的星星, 从流传千古的神话, 到锲而不舍的观测, 都展现出人类对星辰的喜爱. 现在, 你终于要迈出走向星空的第一步, 去亲手触摸那些曾经遥不可及的行星.%n%n§e路线提示§r%n想解锁空间站和戴森任务，请先完成本任务。先提交「不上天挑战」会关闭本入口。
 
 # Quest: tfr.quest189.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAvQ.name=建造火箭
@@ -3662,11 +3858,39 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADcw.desc=跃迁所需的独特燃料. �
 
 # Quest: tfru.q142n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.name=不上天挑战
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.desc=有时候你在想, 我对那些星星不感兴趣, 也不想制作这些火箭, 地球的拥挤也让我难受, 我只想安心地留在群峦星… %n%n没问题!即使不上天, 你依然有机会体验到本整合包大部分的内容.但这是一段艰辛的旅程…你将需要挖掘成千上万的沥青铀矿, 冷馏数十万L的空气, 在没有ae自动化的协助下度过整个核子时代……祝你好运! %n%n注: 提交的储罐要装满氦, 提交本任务视为开始不上天挑战, 整条航天时代任务线不会解锁, 同时会解锁下一代计算机的任务线
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.desc=有时候你在想, 我对那些星星不感兴趣, 也不想制作这些火箭, 地球的拥挤也让我难受, 我只想安心地留在群峦星… %n%n没问题!即使不上天, 你依然有机会体验到本整合包大部分的内容.但这是一段艰辛的旅程…你将需要挖掘成千上万的沥青铀矿, 冷馏数十万L的空气, 在没有ae自动化的协助下度过整个核子时代……祝你好运! %n%n§c提交前请注意§r%n储罐要装满氦。若先提交本任务，「走向星辰大海」将无法解锁，空间站和戴森任务也会随之关闭。挑战路线会解锁下一代计算机的任务线。
 
 # Quest: tfru.q343n
 betterquesting.quest.AEecyB62SbOxyy5kphSdlg.name=与火箭交互
 betterquesting.quest.AEecyB62SbOxyy5kphSdlg.desc=构建完成后可以看到你的火箭变成实体了, 右键可以坐上去(如果你装座位了的话)潜行右键可以打开火箭界面, 可以在这里向导航计算机放入芯片, 向卫星仓放入卫星等, 你需要放置好芯片再选择目标. 选择好目标后即可加注燃油, 登上火箭按下空格准备发射了
+
+# Quest: tfru.q472n
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.name=戴森球结构工程
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.desc=想上去看看自己造的戴森球? 那你至少得先造一个能落脚的地方.%n%n准备4个EV电动活塞和8块双层钨钢板, 打印戴森球结构工程研究数据, 做好戴森对接站, 节点结构货箱和预制施工设备. 现在可以从规格0的集光节点开始一块块往上搭了.%n%n用对接站选择从节点的哪一面登陆, 以后也可以靠它在节点之间来回跑. §c外壳由施工设备自动搭建, 可别从外面给它凿个门!§r
+
+# Quest: tfru.q475n
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.name=近恒星材料与热流验证
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.desc=有些材料在家里怎么烤都好好的, 真放到恒星边上能撑多久呢? %n%n这次得亲自到已经开工的研究节点里去试. 带上16张钨钢箔和16块铜板, 还需要2,097,152EU和8,388,608点普通算力.%n%n完成近恒星材料与热流验证后记得带回研究数据. 这份耐热材料和恒星热流的报告暂时做不了什么东西, 以后研究更大功率的节点, 远距离回传和散热时才会用到.
+
+# Quest: tfru.q469n
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.name=探针设备
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.desc=还记得以前为了晒太阳摆的那一地反射镜吗? 这次我们打算把收集阳光的东西放到恒星旁边去.%n%n研究火箭基础和宇宙辐射后, 打印探针设备的研究数据. 在戴森球主控制台上选好恒星, 用轨道载荷封装机装好近恒星探针箱, 给戴森任务发射站备好发射推进剂, 先送一枚探针过去探探路.%n%n在主控制台可以查看航班, 等探针带回遥测再研究怎么集光. 以后运太阳帆, 燃料和接回货物也要用这个发射站.
+
+# Quest: tfru.q474n
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.name=恒星近轨驻留与研究
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.desc=检修设备既不呼吸也不怕真空, 你可不行.%n%n有了实测的热流数据, 再准备16块钛板和4,194,304点普通算力, 打印恒星近轨驻留研究数据后就能建维生节点和研究节点了.%n%n维生节点里地方更宽敞, 给舱室加压, 把原来的供氧和供电设施接上就可以住下了. 研究台则可以搬到研究节点里. 出舱记得穿宇航服!
+
+# Quest: tfru.q473n
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.name=戴森工程运维
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.desc=你很快就会发现, 把这么多光变成电有个麻烦…多出来的热往哪儿放? %n%n用建好的节点做验收, 再实际开一回LU转EU的机器取得热流数据, 两份记录都要用来研究戴森工程运维.%n%n准备32块铜板, 16张钨钢箔和4个EV机械臂. 别漏了研究数据, 戴森节点维修箱, 超高功率LU→EU转换器, 戴森核心LU导出口和戴森核心散热器.%n%n以后就能建工程, 回传和散热节点了. 在上面用电也可以就地取了.
+
+# Quest: tfru.q470n
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.name=近恒星航行与遥测
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.desc=探针飞出去了, 然后呢? 等它沿着近恒星航线飞完一趟, 你才能知道它在那儿到底受了多少热.%n%n研究需要262,144点普通算力, 16块钨钢板和1份已验证的探针遥测. §e回执上记着航班和目标恒星, 得和这个工程的记录对得上.§r%n%n打印出近恒星航行与遥测研究数据, 就可以制作近恒星制导模块了.
+
+# Quest: tfru.q471n
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.name=戴森云集光
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.desc=把一张薄膜送到恒星附近还不够, 你得让它一直朝着恒星, 还得保证它经得起那里的辐射.%n%n准备4个近恒星制导模块, 32张铝箔和16份宇宙辐射能谱数据. 研究戴森云集光后打印数据, 制作太阳帆货箱和定向光能接收站, 先试试在地面接收送回来的LU.%n%n已经发射的太阳帆也不会浪费, 在途或就位的集光节点都能吸收它们, §e吸收后增加的集光能力会一直保留.§r
 
 
 ## Quest Line: tfr.line15.name
@@ -4129,15 +4353,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=能量与龙力相融合, 可�
 
 # Quest: tfru.q251n
 betterquesting.quest.0paHItLkRe2R_btwK5rn6Q.name=大蒸汽涡轮
-betterquesting.quest.0paHItLkRe2R_btwK5rn6Q.desc=§l§6大蒸汽涡轮§r%n%n拥有探伤仪后你可以构建安全稳定的涡轮机, 经过探伤的涡轮§c不会§r再突然损坏爆炸, 但开始工作后由于气流冲击等原因会磨损, 回收时需要重新制作. %n尽管标记了磨损, 它仍会运转相当长的时间, 当涡轮即将损坏时可以抽出涡轮进行更换，如果彻底损坏则会强制关机，需要用软锤重启. 除此之外，只有强制关机状态下可以抽出涡轮，方便进行自动化.%n%n涡轮运转中并§c不会§r明显损坏, 因此回收是没有损耗的%n%n普通模式下涡轮机会输出(基础输出)*涡轮功率系数 RU/A * 1A/t的功率, 但功率§c不会§r超过面板功率的两倍. %n%n可以使用螺丝刀开启超频模式, 此模式下涡轮耐久将会以8倍速损耗, 但会输出(功率系数整数部分)A的RU, 小数部分作为电压提升分散到电流中. %n%n涡轮耐久是使用n RU*h表示的, 代表涡轮在m RU功率下可以工作n/m小时. %n%n你可以灵活使用NEI的正则表达式搜索模式快速找到你需要的高功率或/且高耐久的涡轮.
+betterquesting.quest.0paHItLkRe2R_btwK5rn6Q.desc=小涡轮已经快摆满一面墙了? 研究入门计算机后, 你可以用RU和普通算力研究叶片气动力学, 用这份研究数据制作大型蒸汽涡轮的主方块.%n%n装入经过无损探伤的转子, 通入蒸汽就可以带动发电机了. 平时输出1A, 电压为基础输出乘以转子的功率系数, 最大功率为面板功率的两倍.%n%n用螺丝刀右键可以超频, 此时功率系数的整数部分决定输出的安培数, 小数部分折算到电压上. 代价嘛…§c转子的磨损速度会变成原来的8倍!§r 转子的耐久单位是RU·h, 除以实际输出功率就知道大概还能用几个小时了.%n%n§e更换转子前要强制停机.§r 转子用坏了涡轮也会自己强制停机, 换好后记得敲一下软锤.
 
 # Quest: tfru.q325n
-betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.name=量子通信
-betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.desc=§l§6量子通信§r%n%n经过对硅岩的深入研究, 你发现它在量子领域有着极度特殊的性质: 把它和智金分别放在两台量子通信中继器的两端, 量子通信的成功率就从几乎不可能变成约30%%.%n%n用螺丝刀依次§b右键§r两台同维度的中继器完成配对. 主端消耗4份分析纯智金并提供8,192 EU/t, 另一端消耗4份分析纯Nq_522并提供8,192 LU/t, 一轮校准需要3,600 tick, 完成后主端产出1锭镜银并把65,536 QU输出到顶部, 研究任务要求的1,048,576 QU需要多轮累计.%n%n代价是硅岩和智金都会被消耗, 转而产生那种奇特的新物质——镜银. 这是你第一次能自己生产QU, 也是整条量子主线的入口.
-
-# Quest: tfru.q402n
-betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.name=扩展内燃机
-betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.desc=比普通内燃机稍大一点的选择，通常被用在游轮上，具有4A输出
+betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.name=量子激发器
+betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.desc=有了蓝宝石晶体处理器, 就可以把光能转化为量子能了. 量子激发器输入LU, 输出QU, 用来给量子机器或进阶能源研究台供能.%n%nT2~T5做一台就行, 不过最好先看看你要研究的东西要求每包至少多少QU.
 
 # Quest: tfr.quest216.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2A.name=§b§lOHHHHHHHH
@@ -4157,11 +4377,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAABQ.desc=
 
 # Quest: tfr.quest6.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAABg.name=高级工作台
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAABg.desc=想要批量合成? 高级工作台是一个很有用的设备, 由合成台和抽屉组成. 点击顶面打开合成台, 点击侧边打开抽屉. 批量合成时会自动抽取左边格子和抽屉里可用的材料. 此外, 它可以自动使用紧邻的储罐和储物桶里的流体和物品，GUI上方的桶图标的格子也可以放置任意装有液体的容器用于液体合成.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAABg.desc=想要批量合成? 高级工作台是一个很有用的设备, 由合成台和抽屉组成. §e点击顶面打开合成台, 点击侧边打开抽屉.§r 批量合成时会自动抽取左边格子和抽屉里可用的材料. 此外, 它可以自动使用紧邻的储罐和储物桶里的流体和物品，GUI上方的桶图标的格子也可以放置任意装有液体的容器用于液体合成.
 
 # Quest: tfr.quest10.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAACg.name=熔炼矿石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAACg.desc=陶瓷花瓶(又称陶罐)可以用来冶炼原生铜、黝铜矿或孔雀石得到纯铜. 手持陶瓷花瓶右键可以打开, 将矿石装入罐子 (不同矿石可以放在同一罐子中), 然后将罐子放置于地面制作一个陶窑烧制. %n%n%n烧制后, 从窑中取回罐子并右击它以打开. 现在你会看到界面只有一个槽, 包含了描述它包含的金属数量的文本. 在烧制完成后, 陶罐中的金属只能保持约10分钟的液体状态. 如果里面的金属凝固了, 你必须再把它放到陶窑里熔化. %n%n注: 内部有熔化金属的罐子将有白色的“液体”提示. %n%n拿着花瓶右键, 将镐模具或其他模具放入, 你就可以获得金属镐头了！%n%n=============================%n%n陶瓷花瓶也可以用来制造青铜、黑青铜和铋青铜. %n%n烧制前: 将必要的矿石放入陶瓷罐子中, 以适当的比例制成所需的铜合金. 每种合金, 都有一定比例范围来产生所需的合金, 所以只要在范围之内, 你不必达到精确的百分比. 例如, 如果你想要制造普通的青铜, 那么你就可以把产出占总单位88%%~92%%铜矿石(任何原生铜、孔雀石或黝铜矿)和产出占总单位8%%~12%%的锡精矿放入陶瓷花瓶中. 如果合金配方不属于任何一种合金, 将制作出不能进一步加工的“未知”合金废料, 请小心!
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAACg.desc=陶瓷花瓶(又称陶罐)可以用来冶炼原生铜、黝铜矿或孔雀石得到纯铜. 手持陶瓷花瓶右键可以打开, 将矿石装入罐子 (不同矿石可以放在同一罐子中), 然后将罐子放置于地面制作一个陶窑烧制. %n%n%n烧制后, 从窑中取回罐子并右击它以打开. 现在你会看到界面只有一个槽, 包含了描述它包含的金属数量的文本. §e在烧制完成后, 陶罐中的金属只能保持约10分钟的液体状态.§r 如果里面的金属凝固了, 你必须再把它放到陶窑里熔化. %n%n注: 内部有熔化金属的罐子将有白色的“液体”提示. %n%n拿着花瓶右键, 将镐模具或其他模具放入, 你就可以获得金属镐头了！%n%n=============================%n%n陶瓷花瓶也可以用来制造青铜、黑青铜和铋青铜. %n%n烧制前: 将必要的矿石放入陶瓷罐子中, 以适当的比例制成所需的铜合金. 每种合金, 都有一定比例范围来产生所需的合金, 所以只要在范围之内, 你不必达到精确的百分比. 例如, 如果你想要制造普通的青铜, 那么你就可以把产出占总单位88%%~92%%铜矿石(任何原生铜、孔雀石或黝铜矿)和产出占总单位8%%~12%%的锡精矿放入陶瓷花瓶中. §c如果合金配方不属于任何一种合金, 将制作出不能进一步加工的“未知”合金废料, 请小心!§r
 
 # Quest: tfr.quest12.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAADA.name=§b烧开水！
@@ -4221,11 +4441,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAzw.desc=电力时代的开始
 
 # Quest: tfr.quest279.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.name=冶炼铁矿石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.desc=打开锻铁炉的开口, 在烟囱底部放置8个木炭. %n%n爬到锻铁炉的顶部, 然后将24个铁矿石等投入烟囱. %n%n在木炭块上投掷等量的木炭. 矿石和木炭都只能容纳各24个, 多余的可以捡回来. %n%n用起火器或打火石在锻铁炉主方块上右击, 激活锻铁炉. 锻铁炉和烟囱的顶部都应该开始发光. %n%n当它完成的时候, 发光就会消失, 这个过程大约需要15个游戏小时. 打开锻铁炉, 用镐子挖掉铁方坯. 该物品将自动向最近的锻铁炉方块移动, 便于拾取. %n%n%n铁坯是多孔的铁和矿渣的混合物, 在一个锻铁炉中冶炼铁矿石产生. 100单位对应一个锻铁锭, 小于100单位的方坯必须被重新投入到锻铁炉中, 与其他矿石一同冶炼凑够100单位. 注意坩埚不能融化铁方坯%n%n接下来, 你需要用青铜等级或以上的砧对生铁坯进行精炼, 切分, 敲打. %n你就能获得第一个锻铁锭了. %n%n为了提交任务请在水桶内降温锻铁锭
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABFw.desc=打开锻铁炉的开口, 在烟囱底部放置8个木炭. %n%n爬到锻铁炉的顶部, 然后将24个铁矿石等投入烟囱. %n%n在木炭块上投掷等量的木炭. §e矿石和木炭都只能容纳各24个, 多余的可以捡回来.§r %n%n用起火器或打火石在锻铁炉主方块上右击, 激活锻铁炉. 锻铁炉和烟囱的顶部都应该开始发光. %n%n当它完成的时候, 发光就会消失, 这个过程大约需要15个游戏小时. 打开锻铁炉, 用镐子挖掉铁方坯. 该物品将自动向最近的锻铁炉方块移动, 便于拾取. %n%n%n铁坯是多孔的铁和矿渣的混合物, 在一个锻铁炉中冶炼铁矿石产生. 100单位对应一个锻铁锭, §c小于100单位的方坯必须被重新投入到锻铁炉中, 与其他矿石一同冶炼凑够100单位.§r 注意坩埚不能融化铁方坯%n%n接下来, 你需要用青铜等级或以上的砧对生铁坯进行精炼, 切分, 敲打. %n你就能获得第一个锻铁锭了. %n%n§e为了提交任务请在水桶内降温锻铁锭§r
 
 # Quest: tfr.quest299.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.name=自动化农场
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=这个结构虽然看起来略贵, 但绝对物有所值. 它可以帮你完全自动化种植和收获树木, 作物, 仙人掌等, 可用于获取大量木炭/投喂彼方兰等. %n%n首先, 将这36个方块组成一个3(宽)x4(高)x3(长)的长方体. %n%n在这个长方体周围铺满最远7格的石砖(原版), 农场将在它们之上铺设泥土和管理作物%n%n从农场水闸输入水. %n%n从农场出货箱或者直接打开GUI输入肥料, 泥土, 和树苗或者作物种子(原版). %n%n从农场齿轮箱输入RF能量. %n%n从农场出货箱用漏斗或者其他方式输出产出的物品和沙子. 如果被堵塞会停止工作.  %n%n放入焊接有不同的电子管的电路板可以种植多种作物, 还可以把原版树苗转换为林业树苗用于杂交.%n%n注意保证农场顶部不要被遮挡. %n%n此外, 农场还可以进一步扩建, 高度只能为4, 长和宽可以在3/4/5之间变化, 但必须是完整的长方体, 按长宽中最长的一边计算, 周围延伸出去的石砖长度分别为7/9/11.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKw.desc=这个结构虽然看起来略贵, 但绝对物有所值. 它可以帮你完全自动化种植和收获树木, 作物, 仙人掌等, 可用于获取大量木炭/投喂彼方兰等. %n%n首先, 将这36个方块组成一个3(宽)x4(高)x3(长)的长方体. %n%n§e在这个长方体周围铺满最远7格的石砖(原版), 农场将在它们之上铺设泥土和管理作物§r%n%n从农场水闸输入水. %n%n从农场出货箱或者直接打开GUI输入肥料, 泥土, 和树苗或者作物种子(原版). %n%n从农场齿轮箱输入RF能量. %n%n从农场出货箱用漏斗或者其他方式输出产出的物品和沙子. §c如果被堵塞会停止工作.§r  %n%n放入焊接有不同的电子管的电路板可以种植多种作物, 还可以把原版树苗转换为林业树苗用于杂交.%n%n§e注意保证农场顶部不要被遮挡.§r %n%n此外, 农场还可以进一步扩建, 高度只能为4, 长和宽可以在3/4/5之间变化, 但必须是完整的长方体, 按长宽中最长的一边计算, 周围延伸出去的石砖长度分别为7/9/11.
 
 # Quest: tfru.q395n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABQg.name=第三代计算机
@@ -4233,7 +4453,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABQg.desc=使用高纯度硅和先进算�
 
 # Quest: tfr.quest337.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABUQ.name=抵达Duck Egg B
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABUQ.desc=你第一个应该前往的行星是Duck Egg B%n%n你应该首选挖掘智金和月面土, 前者是发展ae自动化的必要材料, 后者可以离心获得多种稀有气体, 是获得高纯单晶硅, 进一步提高算力的必由之路. %n此外, 赛特斯石英和钨等群峦星罕见的矿物也值得挖掘. %n%n完成此任务后下一代计算机的任务线将会解锁.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABUQ.desc=你第一个应该前往的行星是Duck Egg B%n%n§e你应该首选挖掘智金和月面土§r, 前者是发展ae自动化的必要材料, 后者可以离心获得多种稀有气体, 是获得高纯单晶硅, 进一步提高算力的必由之路. %n此外, 赛特斯石英和钨等群峦星罕见的矿物也值得挖掘. %n%n完成此任务后下一代计算机的任务线将会解锁.
 
 # Quest: tfru.q348n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.name=建造空间站
@@ -4253,7 +4473,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABug.desc=用木材和棍子制作出的�
 
 # Quest: tfr.quest455.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.name=储物桶
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.desc=存储单件5000个物品, 这种储物桶有四种制作方法. %n%n右键点击正面的六个按钮可以取出对应数量的物品, 可以从六个面输入物品, %n%n使用螺丝刀可以切换内容物数量为0时是否清除过滤器, 默认不清除, 会显示物品数量为0并且不会接受其他物品. %n使用活动扳手右键可以开启主动输出模式, 从下面主动输出物品.%n使用剪线钳右键可以开启过量输出模式, 会将超出容量的物品输出到下方的容器.%n使用软锤右键取出所有内容物并清除过滤器.%n使用布胶带可以封装该容器, 会消耗(容器中物品数量)点耐久值. 封装的容器可以使用刀解除封装.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.desc=存储单件5000个物品, 这种储物桶有四种制作方法. %n%n右键点击正面的六个按钮可以取出对应数量的物品, 可以从六个面输入物品, %n%n使用螺丝刀可以切换内容物数量为0时是否清除过滤器, 默认不清除, 会显示物品数量为0并且不会接受其他物品. %n§e使用活动扳手右键可以开启主动输出模式, 从下面主动输出物品.§r%n§e使用剪线钳右键可以开启过量输出模式, 会将超出容量的物品输出到下方的容器.§r%n使用软锤右键取出所有内容物并清除过滤器.%n使用布胶带可以封装该容器, 会消耗(容器中物品数量)点耐久值. 封装的容器可以使用刀解除封装.
 
 # Quest: tfru.q11n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.name=神龙反应堆
@@ -4289,7 +4509,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACPQ.desc=和燃烧室功能一样, 不�
 
 # Quest: tfr.quest593.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACUQ.name=存储电力
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACUQ.desc=电池盒里可以放四个电池, 每个电池可输出1A的电流, 但是不能高于电池盒的电压. 放进电池盒里的电池可以被充电, 也可以被放电. 电力工具和装备可以充电但不能放电, 比如电动扳手, 电钻, 喷气背包等. 充电之前, 注意电压等级哦. %n%n有塑料之前你只能制作铅酸电池, 碱性电池和镍镉电池的容量相同, 取决于你有哪种矿物. 电池单元可以右键装有合适流体的储罐上的龙头来罐装, 并不一定要灌装机.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACUQ.desc=电池盒里可以放四个电池, §e每个电池可输出1A的电流, 但是不能高于电池盒的电压.§r 放进电池盒里的电池可以被充电, 也可以被放电. 电力工具和装备可以充电但不能放电, 比如电动扳手, 电钻, 喷气背包等. 充电之前, 注意电压等级哦. %n%n有塑料之前你只能制作铅酸电池, 碱性电池和镍镉电池的容量相同, 取决于你有哪种矿物. 电池单元可以右键装有合适流体的储罐上的龙头来罐装, 并不一定要灌装机.
 
 # Quest: tfr.quest594.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACUg.name=更大, 存的更多
@@ -4329,7 +4549,7 @@ betterquesting.quest.C6MzlH35TdCL_wL4_v9EXg.desc=彻底解决你的水资源焦�
 
 # Quest: tfru.q252n
 betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.name=大燃气涡轮
-betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.desc=§l§6大燃气涡轮§r%n%n尽管不推荐, 石化燃料可能仍然是你的最爱, 涡轮的具体规则请参考蒸汽涡轮任务, 燃气涡轮需要额外的压气和燃烧部分因而更重一些, §e建议§r制作完整个涡轮再进行探伤. %n%n不推荐的原因? 多方块燃气涡轮功率很高, 你家的产线很可能§c无法§r供给如此巨量的燃气用于发电, 这不是一个可持续的选择. 锅炉爆炸问题请参考上一章的多方块锅炉任务.
+betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.desc=既然能用蒸汽吹动涡轮, 为什么不能烧点燃气来吹呢? %n%n用投影器看看压气段和燃烧段怎么摆, 燃气接到流体输入口. 转子组装完也要做无损探伤, 选转子, 超频和换转子的方法都和大蒸汽涡轮一样.%n%n§e铺管道前建议先去NEI看看它一口要吃多少燃气.§r
 
 # Quest: tfru.q256n
 betterquesting.quest.NdfPD5zOTQef23TNim7dOw.name=燃料电池
@@ -4361,15 +4581,15 @@ betterquesting.quest.ikKXtshCTaqFGjDJNXtoBg.desc=使用它可以将线或羊毛�
 
 # Quest: tfru.q334n
 betterquesting.quest.j7PnI1rISTWVsWXK-LeaUQ.name=火箭, 发射！
-betterquesting.quest.j7PnI1rISTWVsWXK-LeaUQ.desc=§l§6火箭, 发射！§r%n%n你需要火箭发射塔才能发射火箭, 将勘测塔获得的U盘§b右键§r发射塔, 或通过物流方块放入发射塔均可, 等读取完毕后用放大镜§b右键§r可以看到当前目标小行星, 之后放入采矿火箭即可发射. 火箭任务期间需要保持供电, 否则火箭可能找不到目标或者丢失. 等火箭执行任务完毕后, 火箭将以用过的形式返还, 同时输出挖掘到的物品, 你可以使用任意物流手段将这些物品提取出来. %n%n记得找个合适的观众席观看火箭发射!
+betterquesting.quest.j7PnI1rISTWVsWXK-LeaUQ.desc=拿勘测塔写好的U盘右键发射塔, 也可以直接用管道送进去. 等它读完盘, 拿放大镜看看目的地对不对, 放入采矿火箭, 发射! %n%n§c火箭飞出去以后可别急着把电掐了!§r 一直到它回来都要供电, 否则轻则白跑一趟, 重则连火箭都回不来.%n%n记得从输出端把矿物和用过的火箭一起取走.
 
 # Quest: tfru.q294n
 betterquesting.quest.kkJOWk9OT4eAh8SqofZtig.name=测井探矿
-betterquesting.quest.kkJOWk9OT4eAh8SqofZtig.desc=这台机器可以消耗很高的能量探测一定范围内在它下方的每个方块, 需要一组管道(描述中有写具体类型)用于打洞放置设备. %n%n该机器需要消耗少量魔力标记矿物, 戴上窥魔之镜即可看到矿物标记. 机器遇到疑似矿物的信号会发送粉色的魔力标记. 可以提前用已知矿物的小撮/小堆粉右键该机器以扫描矿物数据, 经过扫描的矿物在被探测到后即会标记为矿物的颜色. %n%n可以使用USB潜行右键将已扫描列表写入USB, 右键读取USB数据.%n%n来自流体泉的信号会标记产出流体的颜色.%n%n使用螺丝刀右键开启, 成功开机会有声音和提示, 使用软锤右键清除魔力标记, 使用放大镜右键刷新扫描结果.
+betterquesting.quest.kkJOWk9OT4eAh8SqofZtig.desc=这台机器可以消耗很高的能量探测一定范围内在它下方的每个方块, 需要一组管道(描述中有写具体类型)用于打洞放置设备. %n%n该机器需要消耗少量魔力标记矿物, 戴上窥魔之镜即可看到矿物标记. 机器遇到疑似矿物的信号会发送粉色的魔力标记. §e可以提前用已知矿物的小撮/小堆粉右键该机器以扫描矿物数据§r, 经过扫描的矿物在被探测到后即会标记为矿物的颜色. %n%n可以使用USB潜行右键将已扫描列表写入USB, 右键读取USB数据.%n%n来自流体泉的信号会标记产出流体的颜色.%n%n§e使用螺丝刀右键开启, 成功开机会有声音和提示§r, 使用软锤右键清除魔力标记, 使用放大镜右键刷新扫描结果.
 
 # Quest: tfru.q168n
 betterquesting.quest.pLUtgipnRZ2Xawg9X8ycsg.name=结晶器
-betterquesting.quest.pLUtgipnRZ2Xawg9X8ycsg.desc=通过缓慢的操作将液体结晶, 产出的单晶硅具有规整的原子排列, 这种微观层面的独特性质具有无限潜力…
+betterquesting.quest.pLUtgipnRZ2Xawg9X8ycsg.desc=通过缓慢的操作将液体结晶, 产出的单晶硅具有规整的原子排列, 这种微观层面的独特性质具有无限潜力…%n%n§e研究顺序§r%n在「芯片基础」之后先研究「硅理论」，再推进「结晶器」。本任务所列机器的组装授权来自「单晶硅制造」，打印后记得放入数据库。
 
 # Quest: tfru.q249n
 betterquesting.quest.sKNw6o9JQICGqZB8h4S7jw.name=基岩钻
@@ -4389,55 +4609,3 @@ betterquesting.quest.z_AIsNUvS5ifglAyrJYDXA.desc=旋转动能, 用途很广泛, 
 # Quest: tfru.q107n
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.name=均衡发展
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.desc=这里是蒸汽时代选做的机器, 可用于批量收集资源, 自动化批量制作部件, 更高效率的处理材料等. 制作它们有利于你的游戏进程, 但并不是最高优先级, 请自行权衡.
-betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.name=
-betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.desc=
-betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.name=
-betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.desc=
-betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.name=
-betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.desc=
-betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.name=进阶能源研究台
-betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.desc=§l§6进阶能源研究台§r%n%n进阶能源研究台仍是3×1×3多方块，但使用屏蔽研究机壳和五类专用输入口，能够处理后期研究需要的MU、CU、NU、QU与TU。%n%n五类端口§e必须§r与目标能源完全匹配。NU输入端接收8192能源包，最大支持16,777,216；其他端口也按项目要求校验最小包与总量。%n%n用基础能源研究台作为合成核心制作进阶台，然后按投影器布局替换机壳和端口。后期量子、强力物质与零点研究都依赖它提交能源任务。
-betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=数字建模研究
-betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=§l§6数字建模研究§r%n%n计算集群把算力变成可扩建的生产资料，数字建模则改变科研本身。%n%n先把分子、材料、流体和核反应离散为模型，再通过计算预测结果，最后用实验修正模型。本节点需要524,288 EU、2,097,152 Normal算力、256次填料和256次识别校准。%n%n完成后打印数字建模研究数据。自此以后，算力与能源会逐渐取代物质，成为科研开销的主要部分。
-betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.name=戴森球结构工程
-betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.desc=§l§6戴森球结构工程§r%n%n戴森球不是一次性生成的大方块，而是由可施工、可登陆、可扩建的集光节点组成。%n%n本节点提交戴森球结构工程研究数据、4个EV电动活塞、8块双层钨钢板、戴森对接站、节点结构货箱和预制施工设备。%n%n完成后开放规格0集光节点的施工和登陆。节点外壳只在机器施工时成形，外部§c禁止§r随意破坏；对接站负责选择当前节点的登陆面，并在多个节点之间移动。
-betterquesting.quest.VqCox18TV4OTDfW_wb88og.name=近恒星材料与热流验证
-betterquesting.quest.VqCox18TV4OTDfW_wb88og.desc=§l§6近恒星材料与热流验证§r%n%n在已投运的研究节点内完成最后的现场验证。%n%n提交近恒星材料与热流验证数据、16份钨钢箔、16块铜板、2,097,152 EU和8,388,608 Normal算力，得到耐热材料与恒星热流的正式报告。%n%n该报告不是生产配方，而是后续更高功率节点、远距离能量回传和高阶散热研究的许可与设计依据。
-betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.name=探针设备
-betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.desc=§l§6探针设备§r%n%n戴森工程从一枚能够抵达目标恒星的探针开始。%n%n本节点需要火箭基础与宇宙辐射研究，并提交探针设备研究数据、戴森球主控制台、轨道载荷封装机、戴森任务发射站、近恒星探针箱与发射推进剂。%n%n主控制台用于规划和监视戴森工程；发射站把探针、太阳帆、燃料与返回货物组织成航班。先把探针送到目标恒星并回收遥测，才能确定后续集光研究的对象。
-betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.name=恒星近轨驻留与研究
-betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.desc=§l§6恒星近轨驻留与研究§r%n%n检修节点只是无人维护平台。要长期驻留，需要加压舱室、生命支持、宇航服作业和真实热流数据。%n%n本节点提交恒星近轨驻留研究数据、4,194,304 Normal算力和16块钛板，完成后开放维生节点与研究节点。%n%n维生节点提供更大的建设空间，使用现有供氧和供电设施；研究节点允许在目标恒星附近直接使用研究台进行现场实验。
-betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=人工智能研究
-betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=§l§6人工智能研究§r%n%n在T7极限算力之上训练能够提出假设、设计实验并归纳规律的智能体。%n%n训练需要完成8,192次人工识别校准，并消耗268,435,456 EU与4,294,967,296 Normal算力。完成后打印人工智能研究数据，并§a解锁§rAI流程控制中心、AI装配规划中心与AI模式识别中心。%n%nAI可以把后续的填料、识别与电流控制小游戏交给专用机器自动推进，是后期研究自动化的门槛。
-betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.name=裂变堆中子能转换器
-betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=§l§6裂变堆中子能转换器§r%n%n裂变堆中子能转换器是水平紧贴在裂变堆上的附件。它只吸收未慢化中子，每个中子转换成1 NU。%n%n内部可存储262,144 NU，并从主朝向以8,192 NU的能量包输出，最多同时提供8包。转换器停止或朝向被阻挡时§c不会§r继续输出。%n%n它是强力物质合成炉和进阶能源研究台的重要NU来源。将转换器紧贴裂变堆、把主朝向外接NU网络，再把NU送进研究台或亚量子束流接口。
-betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.name=戴森工程运维
-betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.desc=§l§6戴森工程运维§r%n%n首座集光节点建成后，需要正式验收、热流测试和检修流程，戴森工程才进入可运维阶段。%n%n本节点提交戴森工程运维研究数据、32块铜板、16份钨钢箔、4个EV机械臂、戴森节点维修箱、超高功率LU→EU转换器、戴森核心LU导出口和戴森核心散热器。%n%n完成后开放工程、回传和散热节点，并允许节点就地取电。热流记录§e必须§r来自实际转换后的数据和已完工节点验收，普通材料§c不能§r代替。
-betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.name=基础能源研究台
-betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.desc=§l§6基础能源研究台§r%n%n基础能源研究台是3×1×3多方块，用于把不同种类的能源直接送进当前研究项目。%n%n用青铜研究机壳、EU输入口、RU输入口和LU输入口搭建。用投影器查看布局，再用记录了研究监视器坐标的USB棒绑定研究数据库。输入端口只接受对应能源，§c不能§r通过普通机器仓替代。%n%n研究台会读取当前项目的能源任务并按实际输入推进进度；结构未成型或研究台关闭时§c不会§r提交能源。
-betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=研究系统总览
-betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=§l§6先分清研究系统的四个对象§r%n%n§e研究监视器§r 保存整棵研究树、当前项目和全部进度。%n§e研究模块台§r 用来提交物品、操作小游戏或消耗算力。%n§e能源研究台§r 接收项目指定的 EU、RU、LU、MU、CU、NU、QU 或 TU。%n§e研究数据库与研究装配机§r 把已经完成的研究转化为实际机器配方。%n%n§l§e标准流程§r%n§b1.§r 普通右键研究监视器，打开研究树。%n§b2.§r 点击一个已解锁节点，将它设为当前项目。%n§b3.§r 查看详情里的任务条，按类型准备物品台、能源台或算力台。%n§b4.§r 所有任务完成后，用研究打印台生成研究数据。%n§b5.§r 将研究数据放进研究数据库，再由研究装配机制造新机器。%n%n§c监视器保存整棵树。拆掉监视器会丢失研究进度。§r%n%n§a小提示：§r 任务书阅读完成后点“检测”即可完成本教程任务。
-betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=研究模块与监视器绑定
-betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=§l§6只放置当前项目需要的模块§r%n%n• §e研究物品台§r：消耗普通物品，适合提交样品、研究记录和核素材料。%n• §e研究电流控制台§r：完成线路连接、路径调整等 CurrentControl 操作。%n• §e研究填料台§r：完成空间规划、掩膜布局等 Fill 操作。%n• §e研究计算台§r：从算力集群租用指定类型的算力。%n• §e流体研究台§r：通过相邻管道或漏斗提交流体。%n• §e研究打印台§r：项目完成后输出对应的研究数据。%n• §e研究数据库§r：保存并授权研究数据对应的机器配方。%n%n§l§b绑定监视器§r%n%n§b单片研究台§r 只检查水平四邻，把监视器放在它的东、西、南或北侧即可。%n§b多方块研究台§r 需要绑定坐标：先潜行手持USB右键监视器写入坐标，再手持同一USB右键能源研究台或AI研究台。%n%n§a用放大镜右键研究台§r，可以看到是否已绑定、当前是什么项目、缺少哪类任务。%n%n§cUSB一次只保存一个坐标。§r 同时要绑定研究和算力时，建议准备两支USB，分别写入研究监视器和算力控制器。
-betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.name=能源任务的输入方式
-betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.desc=§l§6能源任务不是把电送进研究监视器§r%n%n先选中项目，再看任务条。每条能源任务都会写明：%n• §e需要的能量类型§r%n• §e总量§r%n• §e每个能量包的最小值§r%n%n§l§b两种研究台§r%n%n§e基础能源研究台§r 接受 EU、RU、LU。%n§e进阶能源研究台§r 接受 MU、CU、NU、QU、TU。%n%n每种能量必须接进对应端口。普通能源仓、荧光屏或监视器本身不能代替这些端口。%n%n§l§a调试顺序§r%n§b1.§r 用投影器完成结构，并确认放大镜显示“结构成形”。%n§b2.§r 用研究监视器坐标绑定研究台。%n§b3.§r 在研究树里选中当前项目，并打开研究台开关。%n§b4.§r 接入匹配能量，观察放大镜中的能源任务进度。%n%n§c结构未成形、未绑定监视器、未选择项目或能量类型不符时，进度不会增加。§r%n%n§aNU 来源提示：§r 后文会教你搭建裂变堆中子能转换器，把未慢化中子转换成 NU。
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=算力任务的输入方式
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=§l§6算力不会由电能自动换算§r%n%n算力任务只接受同类型的集群算力：Normal、Biology、Quantum、Spacetime 不能互相替代。%n%n§l§b单片研究计算台§r%n§b1.§r 把研究计算台贴近研究监视器。它的结构只会自动检查水平四邻。%n§b2.§r 潜行手持已写入算力集群控制器坐标的USB，右键研究计算台。%n§b3.§r 在监视器中选中带“提供算力”任务的项目。%n§b4.§r 打开研究计算台，用放大镜检查状态。%n%n§a运行条件§r%n• §b当前项目仍有未完成的算力任务§r%n• §b研究计算台已绑定控制器§r%n• §b控制器所属集群在线§r%n• §b集群中有足够且类型正确的空闲算力§r%n%n研究计算台会按“剩余任务量”和“当前空闲算力”中较小的值申请算力，不会一次吞掉整座集群。任务完成、机器关闭、集群离线或结构断开时会释放算力。%n%n§c若放大镜显示“未绑定”，先检查USB写入的是控制器而不是普通机器；若显示类型不足，检查项目要求的是 Normal 还是 Quantum/Spacetime。§r
-betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.name=完成研究并解锁机器
-betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=§l§6研究完成不等于机器已经解锁§r%n%n当当前项目的所有任务都完成后：%n%n§b1.§r 在研究监视器旁放置研究打印台，并让它自动识别到监视器。%n§b2.§r 保持打印台开启且输出槽为空。%n§b3.§r 打印台会用约5秒生成一份对应项目的研究数据。%n%n§l§b研究数据有两种授权方式§r%n%n• §e研究数据库（离线）§r：把打印出的研究数据放进它的九个槽位。数据会留在数据库里持续生效。%n• §e在线研究数据库§r：把它贴到研究监视器旁边，它直接读取所有已经完成的项目，不需要逐个插卡。%n%n§e应用研究组装机§r 必须在控制器后方两格放置研究数据库，并放入目标机器所需的研究数据。结构中的工作台和外壳也要完整。%n%n§c研究数据不是普通耗材。§r 离线数据库需要保留卡片才能维持授权；在线数据库则要求监视器仍在且对应项目已经完成。
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=四种算力与来源
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=§l§6先看任务要求哪一种算力§r%n%n• §eNormal 算力§r：由普通计算机、计算集群节点和无线计算节点提供。%n• §eBiology 算力§r：由生物计算阵列提供，用于有机与生物方向的研究。%n• §eQuantum 算力§r：由量子计算阵列、本地量子计算部件与量子算力中心提供。%n• §eSpacetime 算力§r：由时空计算阵列提供，主要服务亚原子、强力物质与零点工程。%n%n§c四种算力完全隔离。§r Normal 再多也不能推进 Quantum 或 Spacetime 任务。%n%n§l§a查看需求量§r%n在研究树中选中项目，任务条会显示类型与总量。集群控制器面板会分别列出四种算力的总量、已用和剩余量。%n%n§a建议§r：先为当前时代建立一种主力算力，再逐步合并到同一集群。不要在任务要求 Quantum 时继续堆普通计算机。
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=搭建无线计算集群
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=§l§6控制器负责聚合，节点负责产出§r%n%n§e无线计算集群控制器§r 使用不锈钢壁板和结构玻璃搭建。%n%n• §b标准控制器§r：3×3×3，顶部中央提供1个计算节点槽。%n• §b大型控制器§r：5×3×5，顶部提供4个计算节点槽。%n• §b巨型控制器§r：7×6×7，内部两层提供18个计算节点槽。%n%n计算槽中放置 §e计算集群§r 或 §e简易计算集群§r。控制器本身不会凭空产生算力，所有输出都是节点容量之和。%n%n§l§a搭建步骤§r%n§b1.§r 按任务给出的控制器尺寸准备外壳。%n§b2.§r 放置控制器，再用投影器查看缺块位置。%n§b3.§r 在顶部计算槽安装计算集群节点。%n§b4.§r 用放大镜右键控制器，确认结构成形、节点已启动、算力数值不为零。%n%n§c结构缺块、节点未启动或节点类型与控制器类型不符时，控制器不会向集群提供算力。§r
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=创建与合并集群
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=§l§6第一台控制器创建集群，后续控制器加入集群§r%n%n§l§b创建§r%n用GT6柱塞右键一台结构完整、尚未加入集群的控制器。成功后聊天栏会显示 §a已创建新集群§r。%n%n§l§b写入USB§r%n潜行手持USB右键任意控制器，把该控制器的坐标写入USB。%n%n§l§b让另一台控制器加入§r%n手持已写入坐标的USB，普通右键第二台控制器。加入成功后，两台控制器会出现在同一个集群。%n%n重复以上步骤，可以把更多控制器并入同一集群。%n%n§e无线集群的访问距离是512格。§r §e目标控制器、用户机器和接收端区块必须已加载且可连通。§r%n%n§c一根USB只保存一个控制器坐标。§r 覆盖前请确认不需要再加入其他集群。%n%n§a验证：§r 打开控制器界面，在“控制器列表”中应同时看到两台控制器；在“集群总览”中四种算力会分别汇总。
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=绑定算力用户与无线节点
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=§l§6机器必须先认领一座集群§r%n%n算力用户包括研究计算台、AI研究控制器和其他带“提供算力”任务的机器。%n%n§l§b绑定研究计算台§r%n§b1.§r 潜行手持USB右键控制器，写入控制器坐标。%n§b2.§r 潜行手持同一USB右键研究计算台。%n§b3.§r 聊天栏出现 §a已成功加入集群§r 后，用放大镜检查状态。%n%n§l§b无线计算节点§r%n无线计算节点不产生新算力，而是从已绑定的集群租用算力再供给宿主。%n%n• §eT1§r：宿主获得2,000 Normal，集群扣除3,000，损耗50%%。%n• §eT2§r：宿主获得20,000 Normal，集群扣除26,000，损耗30%%。%n• §eT3§r：宿主获得200,000 Normal，集群扣除240,000，损耗20%%。%n• §eT4§r：宿主获得2,000,000 Normal，集群扣除2,200,000，损耗10%%。%n%n§c禁止把无线节点接回它自己所在的控制器。§r 这会形成自环，节点会被停止并记录事件。%n%n§a绑定成功不等于能够运行。§r §e用户必须位于任一在线控制器512格内，且集群有空闲的对应算力。§r
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=集群状态与排错
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=§l§6打开控制器界面§r%n手持空手或未写入坐标的普通右键，打开计算集群控制器界面。%n%n§b集群总览§r：查看 Normal、Biology、Quantum、Spacetime 的总量、已用量和剩余量。%n§b控制器列表§r：查看每台控制器是否在线、提供多少算力、是否出现错误。%n§b用户列表§r：查看机器正在申请哪种算力，以及是否因类型或容量不足而失败。%n§b事件记录§r：查看控制器加入、离开、结构断开、自环和可达性变化。%n%n§l§a快速排错§r%n• §e集群没有形成§r：确认第一台控制器结构完整，再用柱塞右键创建。%n• §e控制器离线§r：检查外壳、结构玻璃、计算节点和控制器开关。%n• §e用户未绑定§r：潜行手持控制器USB右键用户机器。%n• §e过远或未加载§r：把用户放到控制器512格内，或加载目标区块。%n• §e算力不足§r：查看是哪种类型不足，不要用其他三种算力代替。%n• §e类型不匹配§r：检查研究项目要求与安装的算力节点或本地算力部件。%n%n也可用 §b/kTFRUWireless compute status§r 查看当前绑定控制器的集群状态，或用 §b/kTFRUWireless compute add controller <x> <y> <z> [维度]§r 和 §b/kTFRUWireless compute add user <x> <y> <z> [维度]§r 诊断控制器加入与用户绑定。
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=无线计算节点
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=§l§6无线计算节点§r%n%n无线算力节点自身不提供算力, 它向已绑定的集群"租用"算力再转交给宿主, 租用有损耗, 等级越高损耗越低.%n%nT1~T4分别提供2,000 / 20,000 / 200,000 / 2,000,000 Normal算力, 对应向集群租用3,000 / 26,000 / 240,000 / 2,200,000, 也就是50%% / 30%% / 20%% / 10%%的损耗. 型号写在部件自身的NBT里, 造出来是哪种就一直是哪种, 想换档只能重做.
-betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.name=近恒星航行与遥测
-betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.desc=§l§6近恒星航行与遥测§r%n%n探针发射后§c不能§r只看它有没有离开发射台，还要证明它能够沿近恒星航线完成热负荷运行、回传可验证遥测并安全结算。%n%n本节点需要262,144 Normal算力、16份钨钢板和1份已验证的探针遥测，完成后打印近恒星航行与遥测研究数据并§a解锁§r近恒星制导模块。%n%n遥测会记录真实航班和目标恒星。只有与项目账本匹配的探针回执才会推进研究，普通同名研究物§c不能§r替代。
-betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.name=戴森云集光
-betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.desc=§l§6戴森云集光§r%n%n独立太阳帆需要薄膜、姿控和辐射耐受三部分共同验证。%n%n本节点提交戴森云集光研究数据、4个近恒星制导模块、32份铝箔和16份宇宙辐射能谱数据，完成后§a解锁§r太阳帆货箱与定向光能接收站。%n%n太阳帆可以被在途或已就位节点吸收，并把集光能力永久并入节点。地面接收器负责把节点送回的LU转成可用设施能源，因此先要有可重复实测的集光数据，才能建设正式节点。

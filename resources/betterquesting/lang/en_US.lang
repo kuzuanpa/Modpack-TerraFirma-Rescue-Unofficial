@@ -712,6 +712,14 @@ betterquesting.quest.BUw-V13KRDml_NDs2fWYbA.desc=
 betterquesting.quest.Bs7UGsj5QAaEACRfu0d02A.name=
 betterquesting.quest.Bs7UGsj5QAaEACRfu0d02A.desc=
 
+# Quest: tfru.q480n
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=
+betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=
+
+# Quest: tfru.q506n
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.name=
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.desc=
+
 # Quest: tfru.q314n
 betterquesting.quest.HaeZPnjrQ6e4eSGDQAzFdQ.name=
 betterquesting.quest.HaeZPnjrQ6e4eSGDQAzFdQ.desc=
@@ -724,13 +732,21 @@ betterquesting.quest.KhweLwFxQtiJKqHDy4POtg.desc=
 betterquesting.quest.L0zLWS2gTj6-4_XLA8gcsw.name=
 betterquesting.quest.L0zLWS2gTj6-4_XLA8gcsw.desc=
 
-# Quest: New Quest
-betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.name=
-betterquesting.quest.MOhtQ-Z8SfaB8iDa6C3xCw.desc=
+# Quest: tfru.q503n
+betterquesting.quest.LOwAeESaW_Kppu-qmxzyUw.name=
+betterquesting.quest.LOwAeESaW_Kppu-qmxzyUw.desc=
 
-# Quest: New Quest
-betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.name=
-betterquesting.quest.QstSfUFKQyyZ_SCCrpJ_2w.desc=
+# Quest: tfru.q508n
+betterquesting.quest.OAvARkr8UsSYE2f83ij64Q.name=
+betterquesting.quest.OAvARkr8UsSYE2f83ij64Q.desc=
+
+# Quest: tfru.q481n
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.name=
+betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.desc=
+
+# Quest: tfru.q501n
+betterquesting.quest.TPUIl315XO2gCr2ECzSNVg.name=
+betterquesting.quest.TPUIl315XO2gCr2ECzSNVg.desc=
 
 # Quest: tfru.q312n
 betterquesting.quest.UrGjsOcLTAycXwnLjA-OUg.name=
@@ -740,21 +756,53 @@ betterquesting.quest.UrGjsOcLTAycXwnLjA-OUg.desc=
 betterquesting.quest.UwtRvLUHTRuELDGjMg8xog.name=
 betterquesting.quest.UwtRvLUHTRuELDGjMg8xog.desc=
 
+# Quest: tfru.q483n
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.name=
+betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=
+
 # Quest: tfru.q203n
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.name=
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.desc=
 
 # Quest: New Quest
-betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.name=
-betterquesting.quest.ZXBY7pyeQoOXqhM1VWSNGg.desc=
+betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.name=
+betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.desc=
+
+# Quest: tfru.q522n
+betterquesting.quest.ZMIhMS7KVFOAFGtn7gdHFQ.name=
+betterquesting.quest.ZMIhMS7KVFOAFGtn7gdHFQ.desc=
+
+# Quest: tfru.q502n
+betterquesting.quest._gUNnEa_VcKxYK4pVvSFEQ.name=
+betterquesting.quest._gUNnEa_VcKxYK4pVvSFEQ.desc=
 
 # Quest: tfru.q286n
 betterquesting.quest._uhgx_QUTbCDSw32pU5tAA.name=
 betterquesting.quest._uhgx_QUTbCDSw32pU5tAA.desc=
 
+# Quest: tfru.q504n
+betterquesting.quest.dH0IcwqRV12UiyGIwoDg6Q.name=
+betterquesting.quest.dH0IcwqRV12UiyGIwoDg6Q.desc=
+
 # Quest: tfru.q237n
 betterquesting.quest.dUhtgFPPTtum9Bx-e1kk4g.name=
 betterquesting.quest.dUhtgFPPTtum9Bx-e1kk4g.desc=
+
+# Quest: tfru.q523n
+betterquesting.quest.f4HJkCf2Xnq4tlT1-YM4RQ.name=
+betterquesting.quest.f4HJkCf2Xnq4tlT1-YM4RQ.desc=
+
+# Quest: tfru.q507n
+betterquesting.quest.kQpKLyHMWOuZeSxDe5zjMQ.name=
+betterquesting.quest.kQpKLyHMWOuZeSxDe5zjMQ.desc=
+
+# Quest: tfru.q479n
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=
+betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=
+
+# Quest: New Quest
+betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.name=
+betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.desc=
 
 # Quest: tfru.q370n
 betterquesting.quest.rvVJI6xtQk62odF1ZkjGeg.name=
@@ -764,9 +812,13 @@ betterquesting.quest.rvVJI6xtQk62odF1ZkjGeg.desc=
 betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.name=
 betterquesting.quest.vpPDbWkCRXSFYiR0HeIb3Q.desc=
 
+# Quest: tfru.q466n
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.name=
+betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.desc=
+
 # Quest: tfru.q443n
-betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.name=Research Monitor
-betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=The Research Monitor stores the tree, active project and progress. Right-click to choose an unlocked project. Sneak-right-click with a USB to record its coordinate. Breaking the monitor loses this tree's progress.
+betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.name=
+betterquesting.quest.zKWXuntdRzKovxrdj0ep1Q.desc=
 
 
 ## Quest Line: tfr.line5.name
@@ -830,6 +882,10 @@ betterquesting.quest.lFZSqCy8SxihQZFVwtHQqQ.desc=
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAw.name=Tier 4.1 - Electric Age
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAw.desc=Electric age! ~ ~ ~
 
+# Quest: tfru.q512n
+betterquesting.quest.1RDlfXgrVEyRwYS9MO6dMA.name=
+betterquesting.quest.1RDlfXgrVEyRwYS9MO6dMA.desc=
+
 # Quest: tfru.q240n
 betterquesting.quest.1YS3AQyfTsq2xODMXTVhhA.name=
 betterquesting.quest.1YS3AQyfTsq2xODMXTVhhA.desc=
@@ -841,6 +897,10 @@ betterquesting.quest.3tBtgGcKSHWxbAOCaG5ifw.desc=
 # Quest: tfru.q239n
 betterquesting.quest.4EjbsU9lTbaZbAwfH_T8Ug.name=
 betterquesting.quest.4EjbsU9lTbaZbAwfH_T8Ug.desc=
+
+# Quest: tfru.q467n
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.name=
+betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.desc=
 
 # Quest: tfru.q230n
 betterquesting.quest.90w0BotNQFSAHI8QhMcUwg.name=
@@ -1070,6 +1130,10 @@ betterquesting.quest.OYIaLDRCTG2x7y6hbaDMfA.desc=
 betterquesting.quest.SY6acegSQmKM7QRDrUFx8w.name=
 betterquesting.quest.SY6acegSQmKM7QRDrUFx8w.desc=
 
+# Quest: tfru.q511n
+betterquesting.quest.W7-DdmbeVgi6bcIgofgh4Q.name=
+betterquesting.quest.W7-DdmbeVgi6bcIgofgh4Q.desc=
+
 # Quest: tfr.quest40.name
 betterquesting.quest.WhUkruM8Sn-3k9Rgk70ZaA.name=I don't want to wash ores!
 betterquesting.quest.WhUkruM8Sn-3k9Rgk70ZaA.desc=You need to make the chromite powder into sodium chromate, then into sodium dichromate, then into chromium oxide for the next step.%n It is a good choice to make a production line with aluminum.
@@ -1109,6 +1173,10 @@ betterquesting.quest.q-ciLTrGScO7ESytMQub2g.desc=
 # Quest: tfru.q246n
 betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.name=
 betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.desc=
+
+# Quest: tfru.q509n
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.name=
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.desc=
 
 
 ## Quest Line: tfru.l0n
@@ -1179,21 +1247,21 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADhw.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADkA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADkA.desc=
 
+# Quest: tfru.q521n
+betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.name=
+betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.desc=
+
 # Quest: tfru.q200n
 betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.name=
 betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.desc=
-
-# Quest: tfru.q200n
-betterquesting.quest.ZQ7nu2i9S7-Qzw8jGlvk9Q.name=
-betterquesting.quest.ZQ7nu2i9S7-Qzw8jGlvk9Q.desc=
 
 # Quest: tfru.q398n
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.name=
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.desc=
 
-# Quest: tfru.q200n
-betterquesting.quest.hJzaNKdXToizIObp7zP1-g.name=
-betterquesting.quest.hJzaNKdXToizIObp7zP1-g.desc=
+# Quest: tfru.q468n
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.name=
+betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=
 
 
 ## Quest Line: tfru.l4n
@@ -1201,8 +1269,12 @@ betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.name=
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=
 
 # Quest: tfru.q441n
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=Compute Cluster
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=The three wireless controllers aggregate compute from their installed node parts. Standard is 3x3x3 with one slot, Large is 5x3x5 with four, and Huge is 7x6x7 with eighteen. Controllers within 512 blocks may join the same cluster.
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=
+
+# Quest: tfru.q482n
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=
 
 # Quest: tfru.q333n
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=
@@ -1211,6 +1283,10 @@ betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=
 # Quest: tfru.q448n
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.name=
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=
+
+# Quest: tfru.q484n
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=
 
 # Quest: tfru.q332n
 betterquesting.quest.7h4r4rVFS_m8cth130qScQ.name=
@@ -1232,13 +1308,25 @@ betterquesting.quest.9DW7zcPnSFisK5XSmEQE_w.desc=
 betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.name=
 betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=
 
+# Quest: tfru.q465n
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=
+betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=
+
 # Quest: tfru.q
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.name=
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.desc=
 
+# Quest: tfru.q518n
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.name=
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.desc=
+
 # Quest: tfru.q
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.name=
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.desc=
+
+# Quest: tfru.q487n
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=
 
 # Quest: tfru.q410n
 betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.name=
@@ -1248,6 +1336,10 @@ betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.desc=
 betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.name=
 betterquesting.quest.IR2VXtCMRjWtee4ZfhYMIg.desc=
 
+# Quest: tfru.q515n
+betterquesting.quest.L2RFoYS9VneHgM3ztEdQ6Q.name=
+betterquesting.quest.L2RFoYS9VneHgM3ztEdQ6Q.desc=
+
 # Quest: tfru.q452n
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.name=
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=
@@ -1255,6 +1347,10 @@ betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=
 # Quest: tfru.q
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.name=
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.desc=
+
+# Quest: tfru.q486n
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=
 
 # Quest: tfru.q411n
 betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.name=
@@ -1300,6 +1396,10 @@ betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.name=
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.desc=
 
+# Quest: tfru.q513n
+betterquesting.quest.aCFjMz8AVquw8naIQzdcGA.name=
+betterquesting.quest.aCFjMz8AVquw8naIQzdcGA.desc=
+
 # Quest: tfru.q449n
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.name=
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=
@@ -1311,6 +1411,10 @@ betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.desc=
 # Quest: tfru.q
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.name=
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.desc=
+
+# Quest: tfru.q517n
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.name=
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.desc=
 
 # Quest: tfru.q340n
 betterquesting.quest.ewBwp_KjSle20Lt94olfVw.name=
@@ -1360,9 +1464,25 @@ betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.name=
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.desc=
 
+# Quest: tfru.q524n
+betterquesting.quest.uWhtihJzXCyUB4Jb8v0loQ.name=
+betterquesting.quest.uWhtihJzXCyUB4Jb8v0loQ.desc=
+
 # Quest: tfru.q420n
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.name=
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=
+
+# Quest: tfru.q485n
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=
+
+# Quest: tfru.q488n
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=
+
+# Quest: tfru.q442n
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=
 
 
 ## Quest Line: tfru.l5n
@@ -1403,7 +1523,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=The nearby star Drachna, which 
 
 # Quest: tfr.quest667.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.name=Batch scanning
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.desc=No Description
 
 # Quest: tfr.quest668.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.name=Bulk copy
@@ -1465,6 +1585,18 @@ betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=
 betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=
 betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=
 
+# Quest: tfru.q516n
+betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.name=
+betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.desc=
+
+# Quest: tfru.q453n
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=
+betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=
+
+# Quest: tfru.q514n
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.name=
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.desc=
+
 # Quest: tfru.q427n
 betterquesting.quest.YXeMplYQRB2y2975mf9nKA.name=
 betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=
@@ -1505,99 +1637,6 @@ betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=
 ## Quest Line: tfru.l6n
 betterquesting.questline.oTEBb00JTfKdEBOR3vBtEg.name=
 betterquesting.questline.oTEBb00JTfKdEBOR3vBtEg.desc=
-
-# Quest: tfru.q467n
-betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.name=
-betterquesting.quest.4cwtjzexX6C2P5OQeOoR2w.desc=
-
-# Quest: tfru.q465n
-betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=
-betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=
-
-# Quest: tfru.q472n
-betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.name=
-betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.desc=
-
-# Quest: tfru.q475n
-betterquesting.quest.VqCox18TV4OTDfW_wb88og.name=
-betterquesting.quest.VqCox18TV4OTDfW_wb88og.desc=
-
-# Quest: tfru.q469n
-betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.name=
-betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.desc=
-
-# Quest: tfru.q474n
-betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.name=
-betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.desc=
-
-# Quest: tfru.q453n
-betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=
-betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=
-
-# Quest: tfru.q468n
-betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.name=
-betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=
-
-# Quest: tfru.q473n
-betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.name=
-betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.desc=
-
-# Quest: tfru.q466n
-betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.name=
-betterquesting.quest.xZus2jvWVxyfSd4GyghQvw.desc=
-
-# Quest: tfru.q479n
-betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=Research System Overview
-betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=§l§6Four objects make up the research system§r%n%n§eResearch Monitor§r stores the tree, active project and progress. §eResearch module desks§r complete item and minigame tasks. §eEnergy research stations§r accept the required energy type. §eResearch databases and assemblers§r turn completed projects into machine recipes.%n%n§b1.§r Right-click the monitor and choose an unlocked project.%n§b2.§r Read the task types, then prepare the matching desks.%n§b3.§r Complete every task and print the research data.%n§b4.§r Load the data into a database and assemble the unlocked machine.%n%n§cThe monitor owns the tree. Breaking it loses research progress.§r
-
-# Quest: tfru.q480n
-betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=Research Modules and Monitor Binding
-betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=§l§6Place only the modules required by the active project§r%n%n§eResearch item desk§r consumes ordinary samples and records. §eCurrent-control desk§r completes routing games. §eFill desk§r completes layout games. §eCompute desk§r consumes cluster compute. §eFluid desk§r accepts fluid from adjacent pipes or hoppers. §ePrinter§r creates completed research data. §eDatabase§r authorizes the resulting recipes.%n%n§bSingle-block desks§r look for a monitor in their horizontal four neighbours. §bMultiblock desks§r bind through USB: sneaking-right-click the monitor to record it, then right-click the research multiblock with the same USB.%n%n§aUse the magnifying glass§r to check monitor, project and task status. §cA USB stores only one coordinate.§r
-
-# Quest: tfru.q481n
-betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.name=Energy Research Tasks
-betterquesting.quest.Okz5khnyWk-8xXGTc_Ht1A.desc=§l§6Energy never goes directly into the monitor§r%n%nEach task states the required type, total amount and minimum packet size.%n%n§eBasic Energy Research Station§r accepts EU, RU and LU. §eAdvanced Energy Research Station§r accepts MU, CU, NU, QU and TU. Every port rejects other energy types.%n%n§b1.§r Form the station with a projector. §b2.§r Bind it to the monitor. §b3.§r Select the project and switch the station on. §b4.§r Feed the matching energy and inspect progress with the magnifying glass.%n%n§cA wrong port, missing monitor, stopped structure or wrong energy type stops progress.§r
-
-# Quest: tfru.q482n
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=Compute Research Tasks
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=§l§6Normal, Biology, Quantum and Spacetime compute are not interchangeable§r%n%n§bSingle-block Research Compute Desk§r must touch the Research Monitor in one of its horizontal four directions. Sneak-right-click it with a USB containing a compute controller coordinate to bind the cluster.%n%nThe desk requests only the smaller of its remaining task work and the cluster's free matching compute. It releases compute when the task ends, the desk stops, the structure breaks or the cluster goes offline.%n%n§c“Unbound” means no controller. “Insufficient” means the required compute type or amount is unavailable.§r
-
-# Quest: tfru.q483n
-betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.name=Print Research and Unlock Machines
-betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=§l§6Completing the tree is only the first half§r%n%nPut a §eResearch Printer§r next to the monitor, switch it on and keep its output empty. It prints the active project's §eResearch Data§r after about five seconds.%n%n§eOffline Database§r holds up to nine printed research cards and keeps their recipes authorized. §eOnline Database§r binds to a monitor and authorizes every completed project without inserting cards.%n%nThe §eApplied Research Assembler§r needs a database two blocks behind its controller and the matching research authorization in that database.%n%n§cResearch cards are authorization media, not ordinary consumed ingredients.§r
-
-# Quest: tfru.q484n
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=Compute Types and Sources
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=§l§6Read the requested compute type first§r%n%n§eNormal§r comes from ordinary computers, cluster nodes and wireless compute nodes. §eBiology§r comes from Biology Compute Arrays. §eQuantum§r comes from Quantum Compute Arrays, local Quantum parts and compute centers. §eSpacetime§r comes from Spacetime Compute Arrays.%n%n§cExtra Normal compute can never advance a Quantum or Spacetime task.§r%n%nThe project details show the required type and total. The controller GUI shows total, used and available compute separately for all four types.
-
-# Quest: tfru.q485n
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=Building a Wireless Compute Cluster
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=§l§6Controllers aggregate; compute nodes generate§r%n%n§eStandard Controller§r: 3×3×3 with one compute slot. §eLarge Controller§r: 5×3×5 with four slots. §eHuge Controller§r: 7×6×7 with eighteen slots across two layers.%n%nUse stainless-steel walls with structural glass where the projector asks. Insert §eCompute Cluster§r or §eSimple Compute Cluster§r node parts into the top compute slots. A controller produces nothing by itself; its output is the sum of its active matching nodes.%n%n§aVerify with the magnifying glass:§r structure formed, nodes active, provided compute above zero. §cMissing walls, inactive nodes or the wrong node type prevent output.§r
-
-# Quest: tfru.q486n
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=Creating and Joining a Cluster
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=§l§6The first controller creates the cluster§r%n%nRight-click a formed, unclaimed controller with a GT6 Plunger. The chat reports §aNew cluster created§r.%n%nSneak-right-click any controller with a USB to store its controller coordinate. Hold that USB and right-click another formed controller to join it to the same cluster.%n%n§eWireless controller reach is 512 blocks.§r Controllers, users and receiving chunks must be loaded and reachable.%n%n§cOne USB stores one controller coordinate.§r%n%nOpen the controller GUI and check the Controller List and Cluster Overview to verify the merge.
-
-# Quest: tfru.q487n
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=Binding Users and Wireless Nodes
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=§l§6A machine must claim a controller first§r%n%nWrite a controller coordinate to a USB, then sneak-right-click the user machine with that USB. Research Compute Desks, AI controllers and other compute-using machines follow this rule.%n%n§eWireless Compute Nodes§r rent compute from their bound cluster and present it to a host:%n• §bT1§r provides 2,000 and rents 3,000, 50%% loss.%n• §bT2§r provides 20,000 and rents 26,000, 30%% loss.%n• §bT3§r provides 200,000 and rents 240,000, 20%% loss.%n• §bT4§r provides 2,000,000 and rents 2,200,000, 10%% loss.%n%n§cNever feed a wireless node back into its own cluster.§r Self-loops are stopped and logged.%n%n§aBinding succeeds only when the user is within reach of an online controller with free matching compute.§r
-
-# Quest: tfru.q488n
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=Cluster Diagnostics
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=§l§6Use the controller GUI as the cluster dashboard§r%n%n§bCluster Overview§r shows total, used and available compute by type. §bController List§r shows online state and each controller's contribution. §bUser List§r shows requests, allocation and failures. §bEvent Log§r records joins, departures, structure loss, self-loops and reachability changes.%n%n§l§aQuick checks§r%n• §eNo cluster§r: form the first controller and create the cluster with a Plunger.%n• §eController offline§r: check walls, glass, compute nodes and the machine switch.%n• §eUser unbound§r: use the controller USB on the user machine while sneaking.%n• §eOut of range§r: move within 512 blocks or load the target chunk.%n• §eInsufficient§r: add the requested compute type, not another type.%n%nCommands: §b/kTFRUWireless compute status§r, §bcompute add controller <x> <y> <z> [dim]§r and §bcompute add user <x> <y> <z> [dim]§r.
-
-
-# Quest: tfru.q442n
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=
-
-# Quest: tfru.q470n
-betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.name=
-betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.desc=
-
-# Quest: tfru.q471n
-betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.name=
-betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.desc=
 
 
 ## Quest Line: tfr.line20.name
@@ -3185,6 +3224,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=The drawer manager is equivalen
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.desc=
 
+# Quest: tfru.q519n
+betterquesting.quest.XUEuwq8ZV0-c0PkJMsQbgQ.name=
+betterquesting.quest.XUEuwq8ZV0-c0PkJMsQbgQ.desc=
+
 # Quest: tfru.q306n
 betterquesting.quest.iDadcjd-SNqPXMHEpBK-8w.name=
 betterquesting.quest.iDadcjd-SNqPXMHEpBK-8w.desc=
@@ -3225,6 +3268,10 @@ betterquesting.quest.5YcpqhVXRoKB80hnT5LkUA.desc=
 # Quest: tfru.q263n
 betterquesting.quest.896HigGUTLa8Op2wBJiHqA.name=
 betterquesting.quest.896HigGUTLa8Op2wBJiHqA.desc=
+
+# Quest: tfru.q402n
+betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.name=
+betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.desc=
 
 # Quest: tfru.q328n
 betterquesting.quest.A9h2sGQ5RuiNOcdziPDbFQ.name=
@@ -3508,6 +3555,10 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.desc=§9 of the circuit board in
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.name=
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.desc=
 
+# Quest: tfru.q496n
+betterquesting.quest.5cS_F1RQW1y0HivujzaTpA.name=
+betterquesting.quest.5cS_F1RQW1y0HivujzaTpA.desc=
+
 # Quest: tfru.q336n
 betterquesting.quest.5xI-OjCrR2Kq2lT3kskNUg.name=
 betterquesting.quest.5xI-OjCrR2Kq2lT3kskNUg.desc=
@@ -3516,9 +3567,13 @@ betterquesting.quest.5xI-OjCrR2Kq2lT3kskNUg.desc=
 betterquesting.quest.67Ag730ISKagg3ftitChkA.name=
 betterquesting.quest.67Ag730ISKagg3ftitChkA.desc=
 
-# Quest: gt2000
+# Quest: tfru.q490n
 betterquesting.quest.7KawtNm7SH6N9AynpimAzA.name=
 betterquesting.quest.7KawtNm7SH6N9AynpimAzA.desc=
+
+# Quest: tfru.q499n
+betterquesting.quest.7Uh6MIuWXaKliKLawXbTOg.name=
+betterquesting.quest.7Uh6MIuWXaKliKLawXbTOg.desc=
 
 # Quest: tfru.q145n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA-Q.name=
@@ -3664,17 +3719,57 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADcQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADdQ.desc=
 
+# Quest: tfru.q494n
+betterquesting.quest.BV_5U-hLXwazgBK2czDA8Q.name=
+betterquesting.quest.BV_5U-hLXwazgBK2czDA8Q.desc=
+
+# Quest: tfru.q493n
+betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.name=
+betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.desc=
+
+# Quest: tfru.q492n
+betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.name=
+betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.desc=
+
 # Quest: tfru.q170n
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.name=
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.desc=
+
+# Quest: tfru.q500n
+betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.name=
+betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.desc=
 
 # Quest: tfru.q171n
 betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.name=
 betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.desc=
 
+# Quest: tfru.q489n
+betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.name=
+betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.desc=
+
+# Quest: tfru.q495n
+betterquesting.quest.hj5cQkUtUg-j3a7cU7RGqA.name=
+betterquesting.quest.hj5cQkUtUg-j3a7cU7RGqA.desc=
+
+# Quest: tfru.q497n
+betterquesting.quest.kA13lAUIUc-P7vjf2UUfFQ.name=
+betterquesting.quest.kA13lAUIUc-P7vjf2UUfFQ.desc=
+
 # Quest: tfru.q337n
 betterquesting.quest.nNn7idmjT1qzdH1wWKtnig.name=
 betterquesting.quest.nNn7idmjT1qzdH1wWKtnig.desc=
+
+# Quest: tfru.q498n
+betterquesting.quest.ndZbYZO0XCKHwCokh0vTgQ.name=
+betterquesting.quest.ndZbYZO0XCKHwCokh0vTgQ.desc=
+
+# Quest: tfru.q491n
+betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.name=
+betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.desc=
+
+# Quest: tfru.q510n
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.name=
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.desc=
 
 # Quest: tfru.q169n
 betterquesting.quest.yC1qenasQtW2i3EZMZbYpQ.name=
@@ -3768,6 +3863,34 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADew.desc=
 # Quest: tfru.q343n
 betterquesting.quest.AEecyB62SbOxyy5kphSdlg.name=
 betterquesting.quest.AEecyB62SbOxyy5kphSdlg.desc=
+
+# Quest: tfru.q472n
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.name=
+betterquesting.quest.P-4f3F7RW1un3ikAEFqM4w.desc=
+
+# Quest: tfru.q475n
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.name=
+betterquesting.quest.VqCox18TV4OTDfW_wb88og.desc=
+
+# Quest: tfru.q469n
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.name=
+betterquesting.quest.WUfVtlJxXpqh3_K6p18CcQ.desc=
+
+# Quest: tfru.q474n
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.name=
+betterquesting.quest.XBIRXlHVVr-jxWpwZhaKXg.desc=
+
+# Quest: tfru.q473n
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.name=
+betterquesting.quest.r1neIkUBURqoCyMp3XL4pA.desc=
+
+# Quest: tfru.q470n
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.name=
+betterquesting.quest.zOIu8EfZXwWqGJ4eSNIDMw.desc=
+
+# Quest: tfru.q471n
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.name=
+betterquesting.quest.zQ-qSQ6EXeqZuolb2_80OQ.desc=
 
 
 ## Quest Line: tfr.line15.name
@@ -4235,10 +4358,6 @@ betterquesting.quest.0paHItLkRe2R_btwK5rn6Q.desc=
 # Quest: tfru.q325n
 betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.name=
 betterquesting.quest.4i_ExpDVRAGUQW7oupUe3g.desc=
-
-# Quest: tfru.q402n
-betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.name=
-betterquesting.quest.A9OaSqyDSX-iEhGs3k1FRg.desc=
 
 # Quest: tfr.quest216.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA2A.name=§b§lOHHHHHHHHHHHHH
