@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 4931881382345262112,
-      "questIDLow:4": -7199843405172598462
+      "questIDHigh:4": 1834456432168950015,
+      "questIDLow:4": -5236783605122729984
     }
   },
   "properties:10": {
@@ -21,9 +21,9 @@
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 65,
+        "Damage:2": 30096,
         "OreDict:8": "",
-        "id:8": "ktfruaddon:ktfru.item.research.0"
+        "id:8": "ktfruaddon:ktfru.multitileentity"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
@@ -87,7 +87,13 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 30070,
+          "Damage:2": 30096,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:ktfru.multitileentity"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 31137,
           "OreDict:8": "",
           "id:8": "ktfruaddon:ktfru.multitileentity"
         }
