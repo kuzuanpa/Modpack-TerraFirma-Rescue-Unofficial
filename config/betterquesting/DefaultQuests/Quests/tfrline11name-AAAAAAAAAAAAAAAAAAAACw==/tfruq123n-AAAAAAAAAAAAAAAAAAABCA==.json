@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 3411512783207025008,
-      "questIDLow:4": -5121946735462105272
+      "questIDHigh:4": 0,
+      "questIDLow:4": 839
     },
     "1:10": {
       "questIDHigh:4": 5130311117242844220,
@@ -80,17 +80,6 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "OpenBlocks:tank",
-          "tag:10": {
-            "tank:10": {
-              "FluidName:8": "molten.sbr"
-            }
-          }
-        },
-        "1:10": {
-          "Count:3": 1,
           "Damage:2": 32064,
           "OreDict:8": "",
           "id:8": "gregtech:gt.multitileentity",
@@ -100,7 +89,7 @@
             }
           }
         },
-        "2:10": {
+        "1:10": {
           "Count:3": 4,
           "Damage:2": 22057,
           "OreDict:8": "",

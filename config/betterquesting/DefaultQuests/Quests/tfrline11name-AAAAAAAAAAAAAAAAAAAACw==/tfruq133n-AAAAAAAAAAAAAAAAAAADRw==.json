@@ -2,23 +2,38 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 238
+      "questIDLow:4": 241,
+      "type:1": 1
     },
     "1:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 239
+      "questIDLow:4": 242,
+      "type:1": 1
     },
     "2:10": {
-      "questIDHigh:4": -6898165478910702981,
-      "questIDLow:4": -7531591745879929889
+      "questIDHigh:4": 7247506335206623786,
+      "questIDLow:4": -7437169303587374543,
+      "type:1": 1
     },
     "3:10": {
-      "questIDHigh:4": 7247506335206623786,
-      "questIDLow:4": -7437169303587374543
+      "questIDHigh:4": -6898165478910702981,
+      "questIDLow:4": -7531591745879929889,
+      "type:1": 1
     },
     "4:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 238,
+      "type:1": 1
+    },
+    "5:10": {
       "questIDHigh:4": 5130311117242844220,
-      "questIDLow:4": -8892839709914609259
+      "questIDLow:4": -8892839709914609259,
+      "type:1": 1
+    },
+    "6:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 239,
+      "type:1": 1
     }
   },
   "properties:10": {
