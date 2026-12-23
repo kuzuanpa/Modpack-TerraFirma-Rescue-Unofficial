@@ -1,0 +1,1 @@
+this lang files will be overwrite by generating script! please change them in ~/docs/tfru/OldFormatQuestsLang

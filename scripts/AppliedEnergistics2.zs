@@ -278,20 +278,23 @@ MTUtilsGT.addCustomRecipe("ktfru.recipe.assembler", false, 96, 100, 0, [10000],
 [n],
 [LogC]);
 
-// Final processors are research-gated. The Inscriber itself is removed above,
-// so these recipes replace the non-GT processing path.
-MTUtilsGT.removeAllRecipes("ktfru.recipe.research.reactor",logic);
-MTUtilsGT.addCustomRecipe("ktfru.recipe.research.reactor", false, 1024, 100, 0, [10000],
+// GT6 also makes finished processors in the Press, independently of the AE2 Inscriber.
+MTUtilsGT.removeAllRecipes("gt.recipe.press",logic);
+MTUtilsGT.removeAllRecipes("gt.recipe.press",calc);
+MTUtilsGT.removeAllRecipes("gt.recipe.press",engin);
+
+MTUtilsGT.removeAllRecipes("ktfru.recipe.research.assembler",logic);
+MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 1024, 100, 0, [10000],
 [LogC,SiC,<minecraft:redstone>],
 [n],[n],[logic]);
 
-MTUtilsGT.removeAllRecipes("ktfru.recipe.research.reactor",calc);
-MTUtilsGT.addCustomRecipe("ktfru.recipe.research.reactor", false, 1024, 100, 0, [10000],
+MTUtilsGT.removeAllRecipes("ktfru.recipe.research.assembler",calc);
+MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 1024, 100, 0, [10000],
 [CalC,SiC,<minecraft:redstone>],
 [n],[n],[calc]);
 
-MTUtilsGT.removeAllRecipes("ktfru.recipe.research.reactor",engin);
-MTUtilsGT.addCustomRecipe("ktfru.recipe.research.reactor", false, 1024, 100, 0, [10000],
+MTUtilsGT.removeAllRecipes("ktfru.recipe.research.assembler",engin);
+MTUtilsGT.addCustomRecipe("ktfru.recipe.research.assembler", false, 1024, 100, 0, [10000],
 [EngC,SiC,<minecraft:redstone>],
 [n],[n],[engin]);
 

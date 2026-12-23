@@ -439,7 +439,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.desc=Go to the Nether to look for An
 betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.name=
 betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.desc=
 
-# Quest: New Quest
+# Quest: tfru.q460n
 betterquesting.quest.CB5C6iOOS-yaFv0Dmprntw.name=
 betterquesting.quest.CB5C6iOOS-yaFv0Dmprntw.desc=
 
@@ -538,7 +538,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIw.desc=This machine processes the grin
 
 # Quest: tfr.quest36.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJA.name=Gotta smelt it EVEN faster
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJA.desc=No Description
 
 # Quest: tfr.quest39.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJw.name=§ C §lbetter turbine
@@ -652,7 +652,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABiA.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABiQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABiQ.desc=
 
-# Quest: New Quest
+# Quest: tfru.q557n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABig.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABig.desc=
 
@@ -716,10 +716,6 @@ betterquesting.quest.Bs7UGsj5QAaEACRfu0d02A.desc=
 betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=
 betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=
 
-# Quest: tfru.q506n
-betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.name=
-betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.desc=
-
 # Quest: tfru.q314n
 betterquesting.quest.HaeZPnjrQ6e4eSGDQAzFdQ.name=
 betterquesting.quest.HaeZPnjrQ6e4eSGDQAzFdQ.desc=
@@ -764,7 +760,7 @@ betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.name=
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.desc=
 
-# Quest: New Quest
+# Quest: tfru.q527n
 betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.name=
 betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.desc=
 
@@ -800,7 +796,7 @@ betterquesting.quest.kQpKLyHMWOuZeSxDe5zjMQ.desc=
 betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=
 betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=
 
-# Quest: New Quest
+# Quest: tfru.q526n
 betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.name=
 betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.desc=
 
@@ -936,7 +932,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKw.desc=Weld metals that you can't make
 
 # Quest: tfr.quest55.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAANw.name=Cables
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAANw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAANw.desc=No Description
 
 # Quest: tfr.quest57.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOQ.name=Dangerous chemical experiments
@@ -1000,19 +996,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABCw.desc=Low level electronic circuit
 
 # Quest: tfr.quest568.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACOA.name=Micro motor (LV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACOA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACOA.desc=No Description
 
 # Quest: tfr.quest569.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACOQ.name=Grab items
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACOQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACOQ.desc=No Description
 
 # Quest: tfr.quest570.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACOg.name=Jump!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACOg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACOg.desc=No Description
 
 # Quest: tfr.quest574.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACPg.name=Electric piston (LV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACPg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACPg.desc=No Description
 
 # Quest: tfr.quest576.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQA.name=Frozen refrigerator
@@ -1020,7 +1016,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACQA.desc=The best way to freeze somethin
 
 # Quest: tfr.quest577.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQQ.name=Transport goods
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACQQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACQQ.desc=No Description
 
 # Quest: tfr.quest578.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQg.name=Electric Mixer (LV)
@@ -1044,7 +1040,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.desc=A mixture of solid and liquid m
 
 # Quest: tfr.quest584.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.name=A more compressed filter
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.desc=No Description
 
 # Quest: tfr.quest585.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSQ.name=Automatic synthesis
@@ -1090,7 +1086,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADNg.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADNw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADNw.desc=
 
-# Quest: New Quest
+# Quest: tfru.q558n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADOA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADOA.desc=
 
@@ -1118,7 +1114,7 @@ betterquesting.quest.FxJEWODJSHaLqSyXYhj-qw.desc=
 betterquesting.quest.H5JZmUBiTHShvne-FAc2zw.name=
 betterquesting.quest.H5JZmUBiTHShvne-FAc2zw.desc=
 
-# Quest: New Quest
+# Quest: tfru.q559n
 betterquesting.quest.KPUC9K--RJ6m4XXAY_8oTw.name=
 betterquesting.quest.KPUC9K--RJ6m4XXAY_8oTw.desc=
 
@@ -1173,10 +1169,6 @@ betterquesting.quest.q-ciLTrGScO7ESytMQub2g.desc=
 # Quest: tfru.q246n
 betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.name=
 betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.desc=
-
-# Quest: tfru.q509n
-betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.name=
-betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.desc=
 
 
 ## Quest Line: tfru.l0n
@@ -1251,10 +1243,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADkA.desc=
 betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.name=
 betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.desc=
 
-# Quest: tfru.q200n
-betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.name=
-betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.desc=
-
 # Quest: tfru.q398n
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.name=
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.desc=
@@ -1268,14 +1256,6 @@ betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.name=
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=
 
-# Quest: tfru.q441n
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=
-
-# Quest: tfru.q482n
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=
-
 # Quest: tfru.q333n
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=
@@ -1283,10 +1263,6 @@ betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=
 # Quest: tfru.q448n
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.name=
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=
-
-# Quest: tfru.q484n
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=
 
 # Quest: tfru.q332n
 betterquesting.quest.7h4r4rVFS_m8cth130qScQ.name=
@@ -1296,7 +1272,7 @@ betterquesting.quest.7h4r4rVFS_m8cth130qScQ.desc=
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.name=
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q590n
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.name=
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.desc=
 
@@ -1312,21 +1288,13 @@ betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=
 betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=
 betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q585n
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.name=
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.desc=
 
-# Quest: tfru.q518n
-betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.name=
-betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.desc=
-
-# Quest: tfru.q
+# Quest: tfru.q593n
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.name=
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.desc=
-
-# Quest: tfru.q487n
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=
 
 # Quest: tfru.q410n
 betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.name=
@@ -1344,13 +1312,9 @@ betterquesting.quest.L2RFoYS9VneHgM3ztEdQ6Q.desc=
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.name=
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q592n
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.name=
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.desc=
-
-# Quest: tfru.q486n
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=
 
 # Quest: tfru.q411n
 betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.name=
@@ -1368,15 +1332,15 @@ betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=
 betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.name=
 betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q587n
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.name=
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q589n
 betterquesting.quest.VnRXXgkKSk-ianG__nL6sg.name=
 betterquesting.quest.VnRXXgkKSk-ianG__nL6sg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q583n
 betterquesting.quest.Y0MiWgyUQMCrRkAC098dng.name=
 betterquesting.quest.Y0MiWgyUQMCrRkAC098dng.desc=
 
@@ -1392,7 +1356,7 @@ betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.name=
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q591n
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.name=
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.desc=
 
@@ -1404,17 +1368,17 @@ betterquesting.quest.aCFjMz8AVquw8naIQzdcGA.desc=
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.name=
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=
 
+# Quest: tfru.q550n
+betterquesting.quest.c05EEltHTM2kPCD6csxRhg.name=
+betterquesting.quest.c05EEltHTM2kPCD6csxRhg.desc=
+
 # Quest: tfru.q414n
 betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.name=
 betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q588n
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.name=
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.desc=
-
-# Quest: tfru.q517n
-betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.name=
-betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.desc=
 
 # Quest: tfru.q340n
 betterquesting.quest.ewBwp_KjSle20Lt94olfVw.name=
@@ -1436,15 +1400,19 @@ betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.desc=
 betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.name=
 betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q525n
+betterquesting.quest.k1NpQR_CTHW4segVh0Uh8Q.name=
+betterquesting.quest.k1NpQR_CTHW4segVh0Uh8Q.desc=
+
+# Quest: tfru.q584n
 betterquesting.quest.kLatqVh5TxiY15gtEdg8Eg.name=
 betterquesting.quest.kLatqVh5TxiY15gtEdg8Eg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q580n
 betterquesting.quest.m0-PRVUsSzmSAcWgnFX6Vw.name=
 betterquesting.quest.m0-PRVUsSzmSAcWgnFX6Vw.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q586n
 betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.name=
 betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.desc=
 
@@ -1452,15 +1420,19 @@ betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.desc=
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.name=
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q582n
 betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.name=
 betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.desc=
+
+# Quest: tfru.q542n
+betterquesting.quest.sN2U4rIoRBWlGzIa1CtF9A.name=
+betterquesting.quest.sN2U4rIoRBWlGzIa1CtF9A.desc=
 
 # Quest: tfru.q378n
 betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.name=
 betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q581n
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.name=
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.desc=
 
@@ -1471,18 +1443,6 @@ betterquesting.quest.uWhtihJzXCyUB4Jb8v0loQ.desc=
 # Quest: tfru.q420n
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.name=
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=
-
-# Quest: tfru.q485n
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=
-
-# Quest: tfru.q488n
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=
-
-# Quest: tfru.q442n
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=
 
 
 ## Quest Line: tfru.l5n
@@ -1495,7 +1455,7 @@ betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=
 
 # Quest: tfru.q435n
 betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=Zero-Point Matter Generation
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=Also submit one Draconic Self-Consistency Record. Read the resurrection imprint, confinement response and awakened ingot as described in Replaying Awakening. Keep a template for the Structure Writer.%n%nSubmit the Stable Extraction Record. If you used the copper setting, supply the remaining TU to the Advanced Energy Research Station with a gold plate. Supply QU, Quantum and Spacetime, finish filling and print Data 65.%n%nRegister the data and assemble a Zero-Point Matter Generator and confinement chambers. Project the 15×15×27 structure. Supply 1,048,576 QU/t and the same amount of Quantum compute.%n%n§eStart the generator first.§r You need its output to assemble the next machine.
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=Submit the Stable Extraction Record. If you used the copper setting, supply the remaining TU to the Advanced Energy Research Station with a gold plate. Supply QU, Quantum and Spacetime, finish filling and print Data 65.%n%nRegister the data and assemble a Zero-Point Matter Generator and confinement chambers. Project the 15×15×27 structure. Supply 1,048,576 QU/t and the same amount of Quantum compute.%n%n§eStart the generator first.§r You need its output to assemble the next machine.
 
 # Quest: tfru.q419n
 betterquesting.quest.8z802vhfQte26KVHvwm_pg.name=
@@ -1503,23 +1463,23 @@ betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=
 
 # Quest: tfru.q437n
 betterquesting.quest.9636fE62Tumxo946gsOSTg.name=Infinity
-betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=Remember your first stone axe? You started with two stones. Now try making matter that keeps its structure even after the confinement field is gone.%n%nSubmit one Exchange Module and one Packing Module. Supply QU and meet the monitor's compute requirements. Deliver 1,258,291,200 TU to the Advanced Energy Research Station: two extractor batches with a Strong Matter plate or eight with a gold plate. Filling, identification and current control each need 8,192 points. Put all three AI stations to work.%n%nPrint and register Data 67. Project the 27×27×29 Infinite Matter Core and install two self-sustaining stabilizers. One last thing remains: your first Infinity Ingot.%n%nEach self-sustaining stabilizer also needs two awakened ingots and a reusable Self-Consistency Record.
+betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=Remember your first stone axe? You started with two stones. Now try making matter that keeps its structure even after the confinement field is gone.%n%nSubmit one Exchange Module and one Packing Module. Supply QU and meet the monitor's compute requirements. Deliver 1,258,291,200 TU to the Advanced Energy Research Station: two extractor batches with a Strong Matter plate or eight with a gold plate. Filling, identification and current control each need 8,192 points. Put all three AI stations to work.%n%nPrint and register Data 67. Project the 27×27×29 Infinite Matter Core and install two self-sustaining stabilizers. One last thing remains: your first Infinity Ingot.
 
 # Quest: tfru.q426organicn
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=
 
 # Quest: tfr.quest215.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=Bring back ordinary Draconium, not Awakened Draconium. Mine the ore for dust. Melt one dust in a GT crucible and cast one ingot. Continue in Dragon evolution.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium Plus
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=Awakend Draconium, somehow the electrons are excited???
 
 # Quest: tfr.quest153.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.name=Neutron-Proton separation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.desc=With the massfab you can separate the essential components of matter apart - nucleons.
 
 # Quest: tfr.quest630.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.name=Dracona
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=After Warp Theory, head to Dracona (-12) for Draconium. Mark your landing site. The End (1) provides hearts and supplementary ore.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.name=Drachna star
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=The nearby star Drachna, which contains the precious dragon element, appears to be on its way. %n
 
 # Quest: tfr.quest667.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.name=Batch scanning
@@ -1527,15 +1487,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.desc=No Description
 
 # Quest: tfr.quest668.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.name=Bulk copy
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.desc=No Description
 
 # Quest: tfr.quest670.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.name=Bulk material manufacturing
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=No Description
 
 # Quest: tfru.q428n
 betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.name=
 betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=
+
+# Quest: tfru.q602n
+betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.name=The First Batch
+betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.desc=Connect NU to the Subquantum Beam Port, QU on the opposite side of the base and items at the front.%n%nUse 2 Etched Gold ingots, 4 Naquadria dust, 8 Absolutely Pure Ij dust and 8 Absolutely Pure Nq_522 dust. Charge with 8,388,608 NU, then supply 1,048,576 QU/t for 7,200 ticks. If charging stalls, check the neutron converter on the fission reactor for packets of 8,192 NU.%n%nPick up both ingots for detection before rolling one into a plate for the next research project.
+
+# Quest: tfru.q603n
+betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.name=Trapping Fluctuations
+betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.desc=Measure Zero-Point Field Parameters from Etched Gold foil and a nuclear-scale confinement record in the Vacuum Interferometer. Process one set of parameters and two Quantum Gold foils into four Vacuum Samples.%n%n§eCapture consumes the parameters.§r Reserve one set and two samples for Zero-Point Energy Generation, then prepare another set for the extractor. It can read the same set repeatedly.
 
 # Quest: tfru.q432n
 betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=Strong Matter Theory
@@ -1544,6 +1512,10 @@ betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=Why don't positively charged pr
 # Quest: tfru.q433n
 betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=Zero-Point Field Theory
 betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=Remove the sample. What can you still measure?%n%nSubmit one Strong Matter plate at the item research station. Supply QU, Quantum and Spacetime and finish identification. Print Data 63 and load it into a database to assemble the Vacuum Interferometer, Virtual Particle Catchers and polarization shells.%n%nThe 19×15×23 structure has two beam paths with a catcher at each end. Use the projector. §eFacing the console of this and subsequent machines, connect QU two blocks to the left and items two blocks to the right.§r Bind every compute port.
+
+# Quest: tfru.q605n
+betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.name=No Load, No Record
+betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.desc=§eFirst select Zero-Point Matter Generation on the monitor.§r Aim the output at the Advanced Energy Research Station's TU port. Insert a Vacuum Sample, Zero-Point Field Parameters and a gold plate. The parameters and plate are reusable.%n%nSupply 65,536 QU/t, 262,144 Quantum/t and 512 Spacetime/t. Delivering 65,536 TU/t for 2,400 ticks earns a Stable Extraction Record and supplies exactly 157,286,400 TU. A supply interruption costs another 200 ticks of stabilization.%n%nAlready supplied some TU? Use copper to power a running Strong Matter furnace at 1,048,576 QU/t for a full batch before topping up TU. With 262,144 QU/t upkeep, Etched Gold and Strong Matter plates select 4,194,304 QU/t and 262,144 TU/t respectively.
 
 # Quest: tfru.q383n
 betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=
@@ -1557,6 +1529,10 @@ betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=
 betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.name=
 betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=
 
+# Quest: tfru.q607n
+betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.name=Compiling Two Rules
+betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.desc=§eConnect TU first.§r Face the extractor towards the Rule Compiler or Infinite Matter Core so its outlet touches the machine's TU inlet. Both ports sit directly above their respective controllers. Connect the obstructed QU and item ports from below.%n%nA batch uses two Zero-Point Lattices, two Zero-Point Matter and one Vacuum Sample to compile four modules. The templates are reusable.%n%n§eGold ingot → Exchange Module§r%nUse in the generator with a dust template for platinum, iridium or osmium.%n%n§eDiamond → Packing Module§r%nReplace field parameters in the writer to produce eight lattices from the same ingredients.%n%nKeep one module of each type for Infinity research. You will need more to assemble equipment and synthesize Infinity Ingots.
+
 # Quest: tfru.q379n
 betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.name=
 betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.desc=
@@ -1567,23 +1543,19 @@ betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=
 
 # Quest: tfru.q434n
 betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=Zero-Point Energy Generation
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=Submit one set of Zero-Point Field Parameters and two Vacuum Samples. Supply QU, Quantum and Spacetime and finish current control. Print and register Data 64.%n%nProject the 21×21×23 Zero-Point Energy Extractor. Use compression chambers and four field stabilizers. The port directly above the console emits energy forwards. Check the next quest before loading a sample.%n%nData 64 also unlocks the T2 spacetime array. T1 is enough for low-power extraction, so expansion can wait until you need to write a lattice.%n%nEach field stabilizer needs two awakened ingots and one Awakened Core. Reserve 21 awakened ingots for the extractor and generator. Allow 200 ticks to close the field. Loss of supply restarts warm-up. Check the load if output stalls.
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=Submit one set of Zero-Point Field Parameters and two Vacuum Samples. Supply QU, Quantum and Spacetime and finish current control. Print and register Data 64.%n%nProject the 21×21×23 Zero-Point Energy Extractor. Use compression chambers and four field stabilizers. The port directly above the console emits energy forwards. Check the next quest before loading a sample.%n%nData 64 also unlocks the T2 spacetime array. T1 is enough for low-power extraction, so expansion can wait until you need to write a lattice.
 
 # Quest: tfru.q454n
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=
 
-# Quest: tfru.q478n
-betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=
-betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
-
 # Quest: tfru.q431n
 betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=Strong Matter Production
-betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=§eMeasure a heart in the Subquantum Interferometer and submit one Draconic Confinement Response.§r Each ring takes two Draconium ingots; the nuclear stabilizer needs a Wyvern Core.%n%nHow big a furnace does it take to make two ingots? 17×13×17, not counting the machinery to power it.%n%nPrint Research Data 61 and load it into a research database. In the Research Assembler, build the furnace, Nuclear-Scale Stabilizer, confinement rings and Subquantum Beam Port. The quest checks each part type once. The structure takes four rings.%n%nFollow the projector. Fit one Quantum and one Spacetime port diagonally above the controller and bind each with a USB stick. The furnace needs 262,144 Quantum/t and 1,024 Spacetime/t. Reserve 327,680 and 1,280 respectively on the cluster for wireless operation.
+betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=§eMeasure a heart in the Subquantum Interferometer and submit one Draconic Confinement Response.§r Each ring takes two Draconium ingots; the nuclear stabilizer needs a Wyvern Core.%n%nHow big a furnace does it take to make two ingots? 17×13×17, not counting the machinery to power it.%n%nPrint Research Data 61 and load it into a research database. In the Tungstensteel Research Assembler, build the furnace, Nuclear-Scale Stabilizer, confinement rings and Subquantum Beam Port. The quest checks each part type once. The structure takes four rings.%n%nFollow the projector. Fit one Quantum and one Spacetime port diagonally above the controller and bind each with a USB stick. The furnace needs 262,144 Quantum/t and 1,024 Spacetime/t. Reserve 327,680 and 1,280 respectively on the cluster for wireless operation.
 
-# Quest: tfru.q464n
-betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=
-betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=
+# Quest: tfru.q608n
+betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.name=Your First Infinity Ingot
+betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.desc=The Infinite Matter Core needs 4,194,304 QU/t, 262,144 TU/t and all four kinds of compute. With a Strong Matter plate extractor supplying TU, the two machines need 30,720 Spacetime/t including wireless overhead. Install at least one broadband Quantum port in your T2 array.%n%nFollow NEI to combine Strong Matter ingots, Zero-Point Matter, Vacuum Samples and an Exchange Module.%n%nPick up your first Infinity Ingot. Congratulations! You've reached the end.
 
 # Quest: tfru.q516n
 betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.name=
@@ -1593,21 +1565,17 @@ betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.desc=
 betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=
 betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=
 
-# Quest: tfru.q514n
-betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.name=
-betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.desc=
+# Quest: tfru.q601n
+betterquesting.quest.YKPJ0GyXXouwnL6ImC3Uww.name=Tunable Quantum Energizer
+betterquesting.quest.YKPJ0GyXXouwnL6ImC3Uww.desc=A research station can accumulate tiny packets of QU. A Quark Coupler also needs the right packet size. Research Quantum Gold Applications to assemble a Tunable Quantum Energizer.%n%nFace the QU output towards your machine. Other sides accept LU or EU. Every 2 LU or 4 EU yield 1 QU. Use a screwdriver to choose a packet size within the receiver's limit.%n%nFor a steady 1,048,576 QU/t at the Strong Matter Synthesis Furnace, supply 2,097,152 LU/t or 4,194,304 EU/t. If output is intermittent, check the supply first.
 
 # Quest: tfru.q427n
 betterquesting.quest.YXeMplYQRB2y2975mf9nKA.name=
 betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=
 
 # Quest: tfru.q429n
-betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=
-betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=
-
-# Quest: tfru.q425n
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=
+betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=Properties of Etched Gold
+betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=After Quantum Computing T2, make Etched Gold in the Quark Coupler. Its single compute slot needs 1,048,576 Quantum/t. Bind a Wireless Quantum Compute Port to a cluster with a USB stick. With wireless overhead it reserves 1,310,720 Quantum/t, the full output of five T2 quantum arrays. No miniaturization research is needed.%n%nUse the Subquantum Interferometer to inscribe, read, rewrite and test isolation. Submit the retention, addressing and isolation records at the item station and the verified sample at the electron microscope. Supply QU, Quantum and current control. Print the data and continue to Spacetime Computing.
 
 # Quest: tfru.q455n
 betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.name=
@@ -1616,10 +1584,6 @@ betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=
 # Quest: tfru.q424n
 betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.name=
 betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=
-
-# Quest: tfru.q430n
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
 
 # Quest: tfru.q422n
 betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=
@@ -1631,7 +1595,15 @@ betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=
 
 # Quest: tfru.q436n
 betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=Unifying Science and Magic
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=Also submit one Chaos Rule Perturbation Record. Use a shard and a Self-Consistency Record as templates in the Vacuum Interferometer, spending one lattice and one Vacuum Sample. Keep a record template and two Chaotic Cores for the two Reality Field Generators.%n%nWhat changes when you write a different rule into the same lattice?%n%nSubmit two Zero-Point Lattices. Supply QU, Quantum and Spacetime. The Advanced Energy Research Station also needs 314,572,800 TU, exactly two extractor batches with a gold plate. Finish identification and current control. Print Data 66 and load it into a database.%n%nThe Causality Controller, Reality Field Generator, Concept Stabilizer and Physical Rule Interface all belong to one 23×19×25 Rule Compiler. Connect TU above the console, QU two blocks to its left and all four kinds of compute.
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=What changes when you write a different rule into the same lattice?%n%nSubmit two Zero-Point Lattices. Supply QU, Quantum and Spacetime. The Advanced Energy Research Station also needs 314,572,800 TU, exactly two extractor batches with a gold plate. Finish identification and current control. Print Data 66 and load it into a database.%n%nThe Causality Controller, Reality Field Generator, Concept Stabilizer and Physical Rule Interface all belong to one 23×19×25 Rule Compiler. Connect TU above the console, QU two blocks to its left and all four kinds of compute.
+
+# Quest: tfru.q606n
+betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.name=Seating the Atoms
+betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.desc=Insert one Strong Matter ingot, one Vacuum Sample and Zero-Point Field Parameters into the generator to get 16 Zero-Point Matter. Reserve two to assemble the Structure Writer. Use dust templates to turn some of the rest into carbon and silicon dust.%n%nProject the 17×15×23 writer. Supply Quantum, Spacetime and Biology. A single T1 spacetime array will not suffice. Check the Biology Compute Array quest if you need a source of Biology.%n%nUse two Zero-Point Matter, four carbon dust and four silicon dust with reusable field parameters to write four Zero-Point Lattices. Keep two for the next research project.
+
+# Quest: tfru.q604n
+betterquesting.quest.xEOrcruPWVyu29thZQxS2A.name=Spacetime Compute Array T2
+betterquesting.quest.xEOrcruPWVyu29thZQxS2A.desc=Data 64 unlocks the T2 spacetime array and broadband ports. Start with twelve standard Wireless Quantum Compute Ports. Bind each with a USB stick. The lowest setting supplies 25,000 Spacetime/t and uses the full capacity of ten T3 quantum arrays including overhead. Leave extra capacity for production.%n%nReplace one, three or eight ports with Broadband Wireless Quantum Compute Ports to obtain 50,000, 100,000 or 200,000 Spacetime/t. Quantum demand doubles at each step. §eInstalled bandwidth sets the operating point. A shortage will stall the array, not downshift it.§r%n%nUse a Broadband Wireless Spacetime Compute Port on the Structure Writer. The standard port delivers at most 2,000 per tick.
 
 
 ## Quest Line: tfru.l6n
@@ -1680,7 +1652,7 @@ betterquesting.quest.1lZHM4C6QXaWd-bdgdKz1g.desc=
 betterquesting.quest.46I4Sa2nQhm0S9IpWTf0AQ.name=
 betterquesting.quest.46I4Sa2nQhm0S9IpWTf0AQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q579n
 betterquesting.quest.8wm5kRf3SAi4H_9YqCPt0Q.name=
 betterquesting.quest.8wm5kRf3SAi4H_9YqCPt0Q.desc=
 
@@ -2050,11 +2022,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABkQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q595n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkw.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q596n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlA.desc=
 
@@ -2062,7 +2034,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABlA.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlQ.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q597n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlw.desc=
 
@@ -2086,11 +2058,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACZQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADCQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADCQ.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q598n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADFw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADFw.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q599n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.desc=
 
@@ -2110,7 +2082,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADKw.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLA.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q600n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLQ.desc=
 
@@ -2221,35 +2193,35 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4g.desc=Kill some polar bears
 
 # Quest: tfr.quest483.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4w.name=Kill dead T2
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4w.desc=No Description
 
 # Quest: tfr.quest484.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5A.name=Stronger than a bear
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5A.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5A.desc=No Description
 
 # Quest: tfr.quest485.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5Q.name=Monster hunter
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5Q.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5Q.desc=No Description
 
 # Quest: tfr.quest486.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5g.name=get
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5g.desc=No Description
 
 # Quest: tfr.quest487.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.name=Qualified revenant
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.desc=No Description
 
 # Quest: tfr.quest488.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.name=Kill withering T3
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.desc=No Description
 
 # Quest: tfr.quest489.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6Q.name=Kill withering T4
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6Q.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6Q.desc=No Description
 
 # Quest: tfr.quest490.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.name=Kill Withering T5
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.desc=No Description
 
 # Quest: tfr.quest491.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6w.name=Zombie Hunter T3
@@ -2329,35 +2301,31 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABzw.desc=A mallet deals additional damag
 
 # Quest: tfr.quest512.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAA.name=Bear Grylls
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAA.desc=No Description
 
 # Quest: tfr.quest513.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.name=Bear Grylls was afraid
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.desc=No Description
 
 # Quest: tfr.quest514.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAg.name=Top of the food chain
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAg.desc=No Description
 
 # Quest: tfr.quest515.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAw.name=To the enemy
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAw.desc=No Description
 
 # Quest: tfr.quest516.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBA.name=A ride when thousands
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBA.desc=No Description
 
 # Quest: tfr.quest517.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBQ.name=Horses stand mute.
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBQ.desc=No Description
 
 # Quest: tfr.quest518.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBg.name=Achievement: Meat grinder
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBg.desc=No Description
-
-# Quest: tfr.quest519.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=Challenge the Chaos Guardian
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=Chaos Islands are spaced 10,000 blocks apart in the End. Break the protection of the healing crystals and defeat the Chaos Guardian. It does not drop five shards. Its death unlocks the Chaos Crystal at the center.%n%n§cMining the crystal triggers a vortex. Grab the five Chaos Shards and get out!§r Measure back at base. If no islands are accessible, ask the server owner to check generation and borders.
 
 
 ## Quest Line: tfr.line10.name
@@ -2420,8 +2388,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABEg.desc=Chickens, cows, horses, pigs an
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.name=Animal husbandry: Reproduction
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=All reproducible animals except chickens are bred by bringing together animals of different genders and feeding them until heart-shaped particles begin to appear. The animals consumed 5 ounces of grain each time they were fed, and if both animals had the heart, they would approach within seconds of the particles disappearing. A successful breeding can be confirmed by right-clicking on the female animal, which will produce a chat message, "pregnant". %n % chicken %n%n chickens are bred by using nesting boxes. The hen will lay an egg in the nest box every day. If there is a rooster in the box, the egg will be fertilized. A fertilized egg has a hint of fertilization on it. After three quarters of a month in the nest, the fertilized eggs hatch into chicks. Note: This calculation is based on months, not days. So a world with a long month will have a longer incubation period because there are more days in a month. %n%n pregnancy and baby %n%n all reproducible animals except chickens, the female will become pregnant directly after breeding. Once a female becomes pregnant, she must pass through pregnancy before giving birth. Note: This calculation is based on months, not days. Therefore, longer months will lead to longer pregnancies. %n%n When the time of conception is complete, the female gives birth. The length of pregnancy, the length of adulthood, and the number of offspring born depend on the type of animal.%n
 
-# Quest: ph.empty
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.name=
+# Quest: tfr.quest298.name
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.name=No Description
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.desc=Wild crops: In the wild, crops are randomly generated and each type of crop is contained in block 8x8. This means that players need to explore considerable distances to collect each crop. Wild crops are produced only between spring and late summer, and there is a chance to regenerate each year.   %n%n seeds: Harvesting a crop will drop at least one seed, while increasing the player's seedtime skill. The better your farming skills, the more likely you are to gain  machine seed that will help you expand your farm. %n%n Crop types: Plant crops that mimic real life, and how long they grow before they can be harvested. Note, however, that these values have been scaled to the TFC year length, which is 96 days by default. %n%n use: Most of the harvested products can be eaten directly by the player, making them a renewable food source. The following grain products can be used to feed animals: barley, rice, rye, wheat, and oats
 
 # Quest: tfr.quest305.name
@@ -2547,7 +2515,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACZA.desc=Trade with elves of another lat
 
 # Quest: tfr.quest614.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACZg.name=Tara congeals - Magic fusion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACZg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACZg.desc=No Description
 
 # Quest: tfr.quest615.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACZw.name=Tyra steel - top metal
@@ -2767,26 +2735,22 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABgA.name=gliding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABgA.desc=If you take off from a high altitude with your right hand glider, you can glide for a long time using Bernoulli's principle. It's a good way to travel a long way.
 
 # Quest: tfr.quest388.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.name=Wyvern Armor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.desc=Build and detect all four pieces before upgrading them. Keep them charged.
-
-# Quest: tfr.quest390.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=Draconic Armor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=Upgrade the four Wyvern pieces using four awakened ingots, an Awakened Core and a Draconic Energy Core per piece. Budget 40 awakened ingots for the full set. Charge it before challenging the Guardian.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.name=Bipedal dragon armor
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.desc=A set of advanced armor, consuming RF to withstand high intensity attacks.
 
 # Quest: tfru.q81n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjw.desc=
 
 # Quest: tfru.q9n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.name=Wyvern Tools
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=Optional collection. Choose a bow or a sword to upgrade for your first Guardian fight.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=
 
 # Quest: tfru.q10n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.name=Draconic Tools
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=You can collect the full set later. The Guardian quest only checks for a Draconic Bow or a Draconic Sword.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=
 
-# Quest: New Quest
+# Quest: tfru.q556n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7A.desc=
 
@@ -2919,7 +2883,7 @@ betterquesting.quest.pyGw6GmRS3OcksnaQkzwJA.desc=
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAA.name=Beekeeper
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAA.desc=On bee breeding and hybridization - based on GregTech Technology, Forestry, Gendustry.
 
-# Quest: 测序
+# Quest: tfru.q567n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=
 
@@ -2987,15 +2951,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAuw.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.desc=
 
-# Quest: 创造变异条件
+# Quest: tfru.q561n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-A.desc=
 
-# Quest: 加速变异
+# Quest: tfru.q562n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-Q.desc=
 
-# Quest: New Quest
+# Quest: tfru.q572n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-g.desc=
 
@@ -3007,7 +2971,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-w.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8A.desc=
 
-# Quest: 基因时代
+# Quest: tfru.q560n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9A.desc=
 
@@ -3015,11 +2979,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9A.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9Q.desc=
 
-# Quest: 定向
+# Quest: tfru.q563n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9g.desc=
 
-# Quest: 训练
+# Quest: tfru.q564n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.desc=
 
@@ -3035,7 +2999,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACTg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACTg.desc=
 
-# Quest: 培养
+# Quest: tfru.q565n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_A.desc=
 
@@ -3043,23 +3007,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_A.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_Q.desc=
 
-# Quest: 人为干预
+# Quest: tfru.q570n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_g.desc=
 
-# Quest: 分析基因
+# Quest: tfru.q566n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_w.desc=
 
-# Quest: PCR技术
+# Quest: tfru.q568n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAA.desc=
 
-# Quest: 加速测序
+# Quest: tfru.q569n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAQ.desc=
 
-# Quest: 迫不及待
+# Quest: tfru.q571n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAg.desc=
 
@@ -3194,7 +3158,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABwA.desc=More storage space
 
 # Quest: tfr.quest450.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.name=Vanity case
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.desc=No Description
 
 # Quest: tfr.quest451.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABww.name=Metal chest
@@ -3220,9 +3184,13 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAByg.desc=It can interact with the logist
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.name=Memory input unit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=The drawer manager is equivalent to the drawer module, but cannot interact with the logistics pipeline, AE network. %n%n items can only be placed by hand into contiguous mass storage and storage bins. %n%n suitable shape: a wall, namely XoY plane or ZoY plane. %n%n Maximum range (wall size) : 50 on both sides of the horizontal direction, namely 121 grids, the input is put in the middle. Vertical direction 7 bars, including the input. The maximum shape is 121 x 7 x 1 (length x height x width). %n%n7 lattice calculation method and origin: from the floor up to seven lattice, people (Steve) hands vertical direction maximum interactive distance (human! For the seven. %n%n floor: If there is a square in front of the input, the square nearest to the input will be regarded as the floor (human!). , and need to extend the floor to the left and right of each 50 grids (if with the largest area to cover the whole wall). %n%n All storage and storage buckets should be facing the same way and not covered, that is, there is no block in front of them (human! . %n%n, when right-clicking empty-handed, places all items in the package (3 x 9, not including the shortcut bar) with a maximum stack number of one into the wall. %n%n storage inputs cannot be pipelined for automation
 
-# Quest: New Quest
+# Quest: tfru.q555n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.desc=
+
+# Quest: tfru.q544n
+betterquesting.quest.HpaTd5KuS8y1QDRZ4Zh2TA.name=
+betterquesting.quest.HpaTd5KuS8y1QDRZ4Zh2TA.desc=
 
 # Quest: tfru.q519n
 betterquesting.quest.XUEuwq8ZV0-c0PkJMsQbgQ.name=
@@ -3292,6 +3260,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADiQ.desc=
 # Quest: tfru.q253n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADig.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADig.desc=
+
+# Quest: tfru.q543n
+betterquesting.quest.BaTYlUh7SwC6d8W5MPPzMw.name=
+betterquesting.quest.BaTYlUh7SwC6d8W5MPPzMw.desc=
 
 # Quest: tfru.q279n
 betterquesting.quest.CqGz7lUlSG2o3LcaOJxJQA.name=
@@ -3401,6 +3373,10 @@ betterquesting.quest.mqeLOqJrQxy7jn_wySs-yQ.desc=
 betterquesting.quest.nBpmxOG8TpegKakeI-Q9jg.name=
 betterquesting.quest.nBpmxOG8TpegKakeI-Q9jg.desc=
 
+# Quest: tfru.q541n
+betterquesting.quest.qYIz7TifQUiSjhiFowUQiA.name=
+betterquesting.quest.qYIz7TifQUiSjhiFowUQiA.desc=
+
 # Quest: tfru.q276n
 betterquesting.quest.qbxxuaAUQBy10Duu1cK3Kg.name=
 betterquesting.quest.qbxxuaAUQBy10Duu1cK3Kg.desc=
@@ -3413,7 +3389,7 @@ betterquesting.quest.tj2RHEyLSWOVXSk7eYHuYg.desc=
 betterquesting.quest.v3vN1Lh8TMquvwf3QzpfBg.name=
 betterquesting.quest.v3vN1Lh8TMquvwf3QzpfBg.desc=
 
-# Quest: New Quest
+# Quest: tfru.q540n
 betterquesting.quest.w7X0kWxPSxW3hoY5t0wDgw.name=
 betterquesting.quest.w7X0kWxPSxW3hoY5t0wDgw.desc=
 
@@ -3526,6 +3502,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADVw.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWA.desc=
 
+# Quest: tfru.q531n
+betterquesting.quest.L1ggzSXCSXC46zCU0k8_SA.name=
+betterquesting.quest.L1ggzSXCSXC46zCU0k8_SA.desc=
+
 # Quest: tfru.q225n
 betterquesting.quest.LmgC58v6TkOE3CJpxuUxiA.name=
 betterquesting.quest.LmgC58v6TkOE3CJpxuUxiA.desc=
@@ -3533,6 +3513,10 @@ betterquesting.quest.LmgC58v6TkOE3CJpxuUxiA.desc=
 # Quest: tfru.q243n
 betterquesting.quest.ZJRQnOliSiqYyd3sFTw6MQ.name=
 betterquesting.quest.ZJRQnOliSiqYyd3sFTw6MQ.desc=
+
+# Quest: tfru.q530n
+betterquesting.quest.m7bD9-x2SECXQVBA_HHTXg.name=
+betterquesting.quest.m7bD9-x2SECXQVBA_HHTXg.desc=
 
 # Quest: tfru.q242n
 betterquesting.quest.oETLC4OqSnuXemk2EZAL3w.name=
@@ -3551,6 +3535,14 @@ betterquesting.quest.z1xdFZ1ESWKXOYN09R9dEw.desc=
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.name=Tier 5.1 - Semiconductor Industry
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.desc=§9 of the circuit board industry.
 
+# Quest: tfru.q441n
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=
+
+# Quest: tfru.q482n
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=
+
 # Quest: tfru.q167n
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.name=
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.desc=
@@ -3566,6 +3558,10 @@ betterquesting.quest.5xI-OjCrR2Kq2lT3kskNUg.desc=
 # Quest: tfru.q445n
 betterquesting.quest.67Ag730ISKagg3ftitChkA.name=
 betterquesting.quest.67Ag730ISKagg3ftitChkA.desc=
+
+# Quest: tfru.q484n
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=
 
 # Quest: tfru.q490n
 betterquesting.quest.7KawtNm7SH6N9AynpimAzA.name=
@@ -3727,17 +3723,41 @@ betterquesting.quest.BV_5U-hLXwazgBK2czDA8Q.desc=
 betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.name=
 betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.desc=
 
+# Quest: tfru.q518n
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.name=
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.desc=
+
 # Quest: tfru.q492n
 betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.name=
 betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.desc=
+
+# Quest: tfru.q487n
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=
 
 # Quest: tfru.q170n
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.name=
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.desc=
 
+# Quest: tfru.q486n
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=
+
+# Quest: tfru.q478n
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
+
 # Quest: tfru.q500n
 betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.name=
 betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.desc=
+
+# Quest: tfru.q464n
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=Spacetime Computing
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=After Properties of Etched Gold, supply QU and Quantum and finish current control. Print and register Data 68 to assemble the T1 spacetime array and its structural parts.%n%n§eKeep your quantum arrays running!§r Install four Wireless Quantum Compute Ports. Sneak-right-click a cluster controller with a USB stick, bind each port and then right-click the spacetime controller without sneaking to join that cluster.%n%nDelivering 2,097,152 Quantum/t costs 2,621,440 Quantum/t wirelessly. Three T3 quantum arrays cover that with room to spare. Look for 2,000 Spacetime in the cluster overview. Continue to Strong Matter Theory and use a Wireless Spacetime Compute Port to supply machines.
+
+# Quest: tfru.q514n
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.name=
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.desc=
 
 # Quest: tfru.q171n
 betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.name=
@@ -3746,6 +3766,18 @@ betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.desc=
 # Quest: tfru.q489n
 betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.name=
 betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.desc=
+
+# Quest: tfru.q425n
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=
+
+# Quest: tfru.q517n
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.name=
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.desc=
+
+# Quest: tfru.q430n
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
 
 # Quest: tfru.q495n
 betterquesting.quest.hj5cQkUtUg-j3a7cU7RGqA.name=
@@ -3767,9 +3799,17 @@ betterquesting.quest.ndZbYZO0XCKHwCokh0vTgQ.desc=
 betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.name=
 betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.desc=
 
-# Quest: tfru.q510n
-betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.name=
-betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.desc=
+# Quest: tfru.q485n
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=
+
+# Quest: New Quest
+betterquesting.quest.wT3IVP7qSuyAvzu78XDpig.name=
+betterquesting.quest.wT3IVP7qSuyAvzu78XDpig.desc=
+
+# Quest: tfru.q488n
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=
 
 # Quest: tfru.q169n
 betterquesting.quest.yC1qenasQtW2i3EZMZbYpQ.name=
@@ -3778,6 +3818,14 @@ betterquesting.quest.yC1qenasQtW2i3EZMZbYpQ.desc=
 # Quest: tfru.q166n
 betterquesting.quest.yMESgoqoRpyYpoeZIJlbSA.name=
 betterquesting.quest.yMESgoqoRpyYpoeZIJlbSA.desc=
+
+# Quest: tfru.q442n
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=
+
+# Quest: tfru.q509n
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.name=
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.desc=
 
 
 ## Quest Line: tfr.line6.name
@@ -3810,17 +3858,17 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABTg.desc=
 
 # Quest: tfr.quest335.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.name=Get the oxygen ready!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.desc=No Description
 
 # Quest: tfru.q342n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.desc=
 
-# Quest: New Quest
+# Quest: tfru.q573n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABoA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABoA.desc=
 
-# Quest: New Quest
+# Quest: tfru.q574n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVQ.desc=
 
@@ -3832,7 +3880,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACcg.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACcw.name=Reach Duck Egg C
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACcw.desc=You should also head to Duck Egg Where you can get a wide variety of minerals, even some heavy elements - like thorium, platinum, and some rare gems.
 
-# Quest: New Quest
+# Quest: tfru.q575n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.desc=
 
@@ -3840,15 +3888,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAClQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAClQ.desc=
 
-# Quest: New Quest
+# Quest: tfru.q576n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=
 
-# Quest: New Quest
+# Quest: tfru.q577n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=
 
-# Quest: New Quest
+# Quest: tfru.q578n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADcg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADcg.desc=
 
@@ -4185,20 +4233,20 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEA.name=Dragon evolution
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEA.desc=Deep within Dracona lies a powerful purple mineral awaiting awakening. Provides a large number of redstone fluxes, tools, and weapons. - based on the Draconic Evolution
 
 # Quest: tfru.q8n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.name=Draconium Dust
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=After Warp Theory, mine on Dracona (-12). The End (1) offers hearts and extra ore. In new Dracona terrain look for a rich lens in end stone at Y 13–33 per 8×8 chunks. Calibrate an ore scanner with a small or tiny pile of Draconium dust and inspect it with a magnifying glass for chunks and heights. Old terrain is unchanged.%n%nCast one ingot per dust in a GT crucible. Budget about 730 ingots and 16 Nether Stars up to the first Zero-Point Matter Generator. Save an ingot as a template. §eMeasure your first heart before using it!§r
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=
 
 # Quest: tfru.q42n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.name=Wyvern Fusion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.desc=Put your spare Basic Injector in the center. Use one Wyvern Core, two Draconic Cores, a plain Draconium block and four diamonds outside. Swap the upgraded injector into the ring and upgrade the one it replaced. Repeat up to eight Wyvern Injectors. Higher tiers run lower-tier recipes.%n%nYou can now make a Resurrection Stone even without a Dragon Heart.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.desc=
 
 # Quest: tfru.q43n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.name=Draconic Fusion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.desc=Upgrade a Wyvern Injector using two Wyvern Cores, an awakened block and four diamonds. Seven outer slots suffice, so rotate the upgrades. Eight Draconic Injectors cost 72 awakened ingots and unlock Draconic Energy Cores. No chaos required.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.desc=
 
 # Quest: tfru.q6n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.name=Awakened Draconium
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=Wyvern fusion: put four charged blocks in the center, a measured heart and four Draconic Cores outside. Pay 400 MRF for charging and 32 MRF for fusion. Unpack four awakened blocks into 36 ingots.%n%n§eKeep one for the imprint measurement. Reserve 21 for the extractor and generator together.§r Do not spend everything on injectors. The Vacuum Interferometer can replay awakening later.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=
 
 # Quest: tfru.q26n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0w.name=
@@ -4213,8 +4261,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1Q.desc=
 
 # Quest: tfru.q15n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.name=Wyvern Energy Core
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.desc=Use Wyvern fusion with one Wyvern Core, four redstone blocks and four Draconium ingots to make the first energy buffer for your gear.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.desc=
 
 # Quest: tfru.q20n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.name=
@@ -4237,12 +4285,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2w.desc=
 
 # Quest: tfru.q40n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.name=Charged Draconium Block
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.desc=Reserve four Charged Draconium Blocks for awakening and four more for resurrection. The infuser costs 100 MRF per block. Basic fusion takes two plain blocks in the center and four redstone dust outside for 700 MRF total, or 350 MRF per block.
-
-# Quest: tfru.q23n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3Q.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3Q.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.desc=
 
 # Quest: tfru.q16n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3g.name=
@@ -4261,12 +4305,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4Q.desc=
 
 # Quest: tfru.q37n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.name=Energy Infuser
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.desc=Charge your gear or infuse a Draconium block with 100 MRF, up to 10 MRF/t. No Draconic Reactor needed.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.desc=
 
 # Quest: tfru.q33n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.name=Particle Generator
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.desc=Combine a Draconic Core, four redstone blocks and four blaze rods in Basic fusion. Save one generator for the Energy Infuser.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.desc=
 
 # Quest: tfru.q21n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=
@@ -4281,24 +4325,24 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.desc=
 
 # Quest: tfru.q7n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.name=Where Are All the Nether Stars?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=Fight the Wither for your first stars. For production, process a Wither Skeleton skull and 500 mB of soul sand oil in the GT Lightning Processor at 4,096 EU/t for 8,000 ticks. See NEI for the Netherite route too.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=
 
 # Quest: tfru.q22n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.desc=
 
 # Quest: tfru.q4n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.name=Chaotic Core
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.desc=Use Draconic fusion with an intact Chaos Shard in the center, four Awakened Cores and four awakened ingots outside. No Chaotic Injectors are required. Save a full core for each of the two Reality Field Generators. Do not split those two.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.desc=
 
 # Quest: tfru.q44n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.name=Chaotic Fusion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.desc=Expand to ten Draconic Injectors first. Make each egg at Draconic tier with a charged block, one Awakened Core, two Wyvern Cores, one Draconic Core and four GT Ender Pearl components (30198). Press five batches for ten eggs.%n%nUpgrade each injector with one splitter, one egg and four diamonds. Only six outer positions are needed. Rotor assemblies need six Chaotic Injectors; stabilizers need ten.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.desc=
 
 # Quest: tfru.q13n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.name=Draconic Energy Core
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=Use Draconic fusion with one Awakened Core, four Wyvern Energy Cores and four awakened ingots for a Draconic Energy Core. This buffers equipment, not the storage sphere. Charge your armor and weapon before hunting the Guardian.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=
 
 # Quest: tfru.q14n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.name=
@@ -4313,16 +4357,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACxg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACxg.desc=
 
 # Quest: tfru.q1n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.name=Draconic Core
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.desc=Place a GT3660v3 at the center, Draconium ingots along the sides and a diamond crystal circuit, tiny Ru, Rh and Pd plates clockwise from the top left. Make two Draconic Cores per craft or eight per assembler batch at the same ratio.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.desc=
 
 # Quest: tfru.q2n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.name=Wyvern Core
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.desc=Start with a Nether Star, four Draconic Cores and four Draconium ingots in Basic fusion for one Wyvern Core. With Wyvern injectors, replace the four ingots with four ordinary blocks for four cores per star. Each core still costs 2.048 MRF.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.desc=
 
 # Quest: tfru.q3n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.name=Awakened Core
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=Wyvern fusion requires an awakened ingot in the center, with four Wyvern Cores and four ordinary ingots outside. The Awakened Core controls fields and equipment. It is not an energy storage core.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=
 
 # Quest: tfru.q30n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.name=
@@ -4345,8 +4389,48 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.desc=
 
 # Quest: tfru.q41n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.name=Basic Fusion
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=Set up independent RF power and conduits first. Make one Fusion Crafting Core and nine Basic Injectors. Detect them before placing eight facing the core. Save the ninth to upgrade in the center.%n%nPlace one ingredient in each occupied injector. No extras! Supply RF and start at the core. The center is consumed and every occupied injector must meet the tier requirement.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=
+
+# Quest: tfru.q609n
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.name=
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.desc=
+
+# Quest: tfru.q612n
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.name=
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.desc=
+
+# Quest: tfru.q610n
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.name=
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=
+
+# Quest: tfru.q611n
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.name=
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.desc=
+
+# Quest: tfru.q614n
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.name=
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.desc=
+
+# Quest: tfru.q616n
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.name=
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.desc=
+
+# Quest: tfru.q615n
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.name=
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.desc=
+
+# Quest: tfru.q618n
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.name=
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.desc=
+
+# Quest: tfru.q613n
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.name=
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.desc=
+
+# Quest: tfru.q617n
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.name=
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=
 
 
 ### Quests in multiple quest lines ###
@@ -4373,7 +4457,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAA.desc=Oh, I have a terrible headache.
 
 # Quest: tfr.quest5.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAABQ.name=§ § §lThe lost art
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAABQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAABQ.desc=With the stone anvil, you can begin to forge metal. %n%n The metal anvil can be automatically carried on the back of the player.%n%n Lower grade anvils can work very little metal, so weld the copper ingots with the stone anvil and make the copper anvil. %n%n There are many different anvil, divided into different grades. Each grade is capable of more complex metalworking than previous grades. The anvil can weld high grade ingots together to form double ingots. All other forging must be done on an anvil of equal or higher quality. For example, stone anvil can only weld copper ingots. Copper anvil can weld copper ingot and copper alloy ingot. %n%n You can recycle the metal anvil in the crucible.%n%n In the next task you only need to make any bronze anvil to unlock the next task
 
 # Quest: tfr.quest6.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAABg.name=Advanced Crafting Table
@@ -4459,6 +4543,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABUQ.desc=The first planet you should go 
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.desc=
 
+# Quest: tfr.quest390.name
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=The dragon armor
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=A set of super armor, with ultra high level 3d maneuverability, can reach 6 times the speed of normal flight, consuming RF to withstand almost extreme intensity of attack.
+
 # Quest: tfru.q74n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjA.desc=
@@ -4476,8 +4564,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.name=Storage barrel (of bronze)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.desc=Store 5000 items per piece
 
 # Quest: tfru.q11n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.name=Draconic Reactor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.desc=Optional. Surround a Draconic Energy Core with two intact Chaos Shards, four awakened ingots and two Awakened Cores. Place four stabilizers in two opposing pairs around the reactor core. Add at least one Reactor Energy Injector, not a fusion injector.%n%nTest far from base. Provide startup RF, sustained field power and shutdown protection. Verify shutdown before connecting loads. Burn awakened nuggets, ingots or blocks. After shutdown recover fragments, not whole shards.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.name=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.desc=
+
+# Quest: tfr.quest519.name
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=The Lord of chaos
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=(Not in the world generation and production at present)
 
 # Quest: tfr.quest522.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACCg.name=The core terminal
@@ -4547,6 +4639,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADiw.desc=
 betterquesting.quest.C6MzlH35TdCL_wL4_v9EXg.name=
 betterquesting.quest.C6MzlH35TdCL_wL4_v9EXg.desc=
 
+# Quest: tfru.q506n
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.name=
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.desc=
+
 # Quest: tfru.q252n
 betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.name=
 betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.desc=
@@ -4595,6 +4691,10 @@ betterquesting.quest.pLUtgipnRZ2Xawg9X8ycsg.desc=
 betterquesting.quest.sKNw6o9JQICGqZB8h4S7jw.name=
 betterquesting.quest.sKNw6o9JQICGqZB8h4S7jw.desc=
 
+# Quest: tfru.q510n
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.name=
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.desc=
+
 # Quest: tfru.q268n
 betterquesting.quest.w8O4sBY8T86oax1NKi4gyQ.name=
 betterquesting.quest.w8O4sBY8T86oax1NKi4gyQ.desc=
@@ -4609,37 +4709,3 @@ betterquesting.quest.z_AIsNUvS5ifglAyrJYDXA.desc=
 # Quest: tfru.q107n
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.name=
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.desc=
-betterquesting.quest.E_25bJdeU9i35z6bj81sRw.name=Resurrection Without a Heart
-betterquesting.quest.E_25bJdeU9i35z6bj81sRw.desc=No dragon left? Use Wyvern fusion with a plain Draconium block, two Wyvern Cores, two Draconic Cores and four Ender Pearls (32.768 MRF). No heart, egg or awakened metal needed. §eCarry a blank plate if you want an imprint.§r%n%nIn the End (1), choose level ground with both world X and Z between -100 and 100. Treat the stone as the origin. Surround it with obsidian on the sides and glowstone at the corners.%nFour blocks out on each axis, stack vertical quartz pillars at Y 0 and 1, then a charged block at Y 2. At all four diagonals (X and Z each ±3), place a vertical quartz pillar at Y 0 and a diamond block at Y 1.%n%nRight-click once and wait. The blast consumes the stone, four charged blocks and four diamond blocks. Keep it away from buildings. Repair the base and pillars before repeating.
-betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.name=Blank Resurrection Plate
-betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=Assemble one Etched Gold foil, two Mirror Silver foils and one Quantum Control Element into a blank plate. The summoner carries it in their inventory. No instrument needs to sit in the blast. Without a plate the ritual still works; record the next one.
-betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.name=Resurrection Imprint
-betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.desc=When the resurrected dragon spawns, one blank plate in the summoner’s inventory becomes an imprint in place. It records the reconstruction, not the kill. Share it and read it repeatedly. Lost it? Repeat the ritual with a new plate.%n%nIf you need a heart, defeat the dragon and wait for the heart to drop.
-betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.name=Measure the Heart First
-betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.desc=§eMeasure before awakening.§r Either dragon provides a heart. Do not toss Draconic Cores at a hovering heart: each four can awaken a nearby charged block, up to four blocks. Wait until the heart can be picked up. Already used it? Repeat the resurrection ritual.%n%nIn the Subquantum Interferometer (30086), use the heart and a plain ingot as reusable templates. Spend one Etched Gold foil and one Quantum Control Element to get four Confinement Responses. Submit one for Research 61 and save one for the next measurement.
-betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.name=Replaying Awakening
-betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.desc=Read the imprint, Confinement Response and awakened ingot in the Subquantum Interferometer. Only one Etched Gold foil is consumed. Submit one of the four Self-Consistency Records for Research 65. Save a master copy.%n%nUse it in the Vacuum Interferometer (30092): two charged blocks, two Draconic Cores and a Vacuum Sample yield two awakened blocks without a heart.%n%nIn the Zero-Point Matter Generator (30096), use the master and a plain ingot as templates to turn two Zero-Point Matter into 32 Draconium dust. Keep templates out of automated extraction.
-betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.name=A Weapon and a Way Home
-betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.desc=Bring either a Draconic Bow or a Draconic Sword. It is checked, not consumed. Budget 120 awakened ingots for eight Draconic Injectors, full Draconic armor and one weapon. Pack a charger, spare RF and a way home. No Guardian loot is needed for this gear.
-betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.name=Five Shards, Three Uses
-betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.desc=§eMeasure an intact shard before crafting.§r This task does not consume it.%n%nTurn shards 1 and 2 into one Chaotic Core each for the Rule Compiler and Infinite Matter Core. Split a third core for injectors and stabilizers. Keep shards 4 and 5 intact for the reactor core.%n%nShort on shards? Measure first and prioritize the two main-line cores. The reactor can wait for another island.
-betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.name=Measure the Perturbation
-betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.desc=Use an intact Chaos Shard and a Self-Consistency Record as templates in the Vacuum Interferometer. Spend one Zero-Point Lattice and one Vacuum Sample for four Chaos Rule Perturbation Records. Recover the intact shard.%n%nSubmit one record and two lattices for Research 66. Save a template for both Reality Field Generators. Ordinary parameters suffice to write the first lattices.
-betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.name=One Core, Sixteen Outputs
-betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=Optional reactor route: split the third Chaotic Core with four awakened ingots and four diamonds in Draconic fusion. Allocate ten of the sixteen splitters to injectors and four to stabilizers. Keep two spares. Splitters are not fragments and cannot be recombined into shards or cores.
-betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.name=Shut Down Before Unloading
-betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.desc=§eShut down safely. Once offline, remove recoverable fuel first and then collect fragments manually.§r Count actual conversion, not the initial charge. Do not aim to run dry.%n%nAwakened nuggets, ingots and blocks represent 16, 144 and 1,296 units, matching the three fragment sizes. Combine nine at each step. One shard takes nine fully converted blocks. Fuel and products share a capacity of 10,368 units, just eight blocks. Accumulate across runs; remainders under 16 stay inside.
-betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.name=The First Batch
-betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.desc=Connect NU to the Subquantum Beam Port, QU on the opposite side of the base and items at the front.%n%nUse 2 Etched Gold ingots, 4 Naquadria dust, 8 Absolutely Pure Ij dust and 8 Absolutely Pure Nq_522 dust. Charge with 8,388,608 NU, then supply 1,048,576 QU/t for 7,200 ticks. If charging stalls, check the neutron converter on the fission reactor for packets of 8,192 NU.%n%nPick up both ingots for detection before rolling one into a plate for the next research project.
-betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.name=Trapping Fluctuations
-betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.desc=Measure Zero-Point Field Parameters from Etched Gold foil and a nuclear-scale confinement record in the Vacuum Interferometer. Process one set of parameters and two Quantum Gold foils into four Vacuum Samples.%n%n§eCapture consumes the parameters.§r Reserve one set and two samples for Zero-Point Energy Generation, then prepare another set for the extractor. It can read the same set repeatedly.
-betterquesting.quest.xEOrcruPWVyu29thZQxS2A.name=Spacetime Compute Array T2
-betterquesting.quest.xEOrcruPWVyu29thZQxS2A.desc=Data 64 unlocks the T2 spacetime array and broadband ports. Start with twelve standard Wireless Quantum Compute Ports. Bind each with a USB stick. The lowest setting supplies 25,000 Spacetime/t and uses the full capacity of ten T3 quantum arrays including overhead. Leave extra capacity for production.%n%nReplace one, three or eight ports with Broadband Wireless Quantum Compute Ports to obtain 50,000, 100,000 or 200,000 Spacetime/t. Quantum demand doubles at each step. §eInstalled bandwidth sets the operating point. A shortage will stall the array, not downshift it.§r%n%nUse a Broadband Wireless Spacetime Compute Port on the Structure Writer. The standard port delivers at most 2,000 per tick.
-betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.name=No Load, No Record
-betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.desc=§eFirst select Zero-Point Matter Generation on the monitor.§r Aim the output at the Advanced Energy Research Station's TU port. Insert a Vacuum Sample, Zero-Point Field Parameters and a gold plate. The parameters and plate are reusable.%n%nSupply 65,536 QU/t, 262,144 Quantum/t and 512 Spacetime/t. Delivering 65,536 TU/t for 2,400 ticks earns a Stable Extraction Record and supplies exactly 157,286,400 TU. A supply interruption costs another 200 ticks of stabilization.%n%nAlready supplied some TU? Use copper to power a running Strong Matter furnace at 1,048,576 QU/t for a full batch before topping up TU. With 262,144 QU/t upkeep, Etched Gold and Strong Matter plates select 4,194,304 QU/t and 262,144 TU/t respectively.
-betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.name=Seating the Atoms
-betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.desc=Insert one Strong Matter ingot, one Vacuum Sample and Zero-Point Field Parameters into the generator to get 16 Zero-Point Matter. Reserve two to assemble the Structure Writer. Use dust templates to turn some of the rest into carbon and silicon dust.%n%nProject the 17×15×23 writer. Supply Quantum, Spacetime and Biology. A single T1 spacetime array will not suffice. Check the Biology Compute Array quest if you need a source of Biology.%n%nUse two Zero-Point Matter, four carbon dust and four silicon dust with reusable field parameters to write four Zero-Point Lattices. Keep two for the next research project.%n%nSave another lattice for the chaos experiment. A plain Draconium ingot and a Self-Consistency Record are templates for turning two Zero-Point Matter into 32 Draconium dust in the generator.
-betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.name=Compiling Two Rules
-betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.desc=§eConnect TU first.§r Face the extractor towards the Rule Compiler or Infinite Matter Core so its outlet touches the machine's TU inlet. Both ports sit directly above their respective controllers. Connect the obstructed QU and item ports from below.%n%nA batch uses two Zero-Point Lattices, two Zero-Point Matter and one Vacuum Sample to compile four modules. The templates are reusable.%n%n§eGold ingot → Exchange Module§r%nUse in the generator with a dust template for platinum, iridium or osmium.%n%n§eDiamond → Packing Module§r%nReplace field parameters in the writer to produce eight lattices from the same ingredients.%n%nKeep one module of each type for Infinity research. You will need more to assemble equipment and synthesize Infinity Ingots.
-betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.name=Your First Infinity Ingot
-betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.desc=The Infinite Matter Core needs 4,194,304 QU/t, 262,144 TU/t and all four kinds of compute. With a Strong Matter plate extractor supplying TU, the two machines need 30,720 Spacetime/t including wireless overhead. Install at least one broadband Quantum port in your T2 array.%n%nFollow NEI to combine Strong Matter ingots, Zero-Point Matter, Vacuum Samples and an Exchange Module.%n%nA 7,200-tick run uses three Strong Matter plate batches of TU and yields eight Infinity ingots. Only one is checked, not consumed.%n%nPick up your first Infinity Ingot. Congratulations! You've reached the end.
