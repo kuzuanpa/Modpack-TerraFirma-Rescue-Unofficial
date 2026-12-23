@@ -27,30 +27,41 @@ mods.draconicplus.FusionCrafting.add();
 
 /* Variables */
 val D = <DraconicEvolution:draconiumIngot>;
-val DB = <DraconicEvolution:draconium>;
+val DB = <DraconicEvolution:draconium:0>;
 val DBP = <DraconicEvolution:draconium:2>;
 val DA = <DraconicEvolution:draconicIngot>;
 val DAB = <DraconicEvolution:draconicBlock>;
 val CS = <DraconicEvolution:chaosShard>;
 val NS = <minecraft:nether_star>;
-val DEC = <DraconicEvolution:draconiumEnergyCore>;
+val DEC = <DraconicEvolution:draconiumEnergyCore:0>;
 val DAEC = <DraconicEvolution:draconiumEnergyCore:1>;
 /* C = Core, ABCD = Level 1-4 */
 val CA = <DraconicEvolution:draconicCore>;
 val CB = <DraconicEvolution:wyvernCore>;
 val CC = <DraconicEvolution:awakenedCore>;
 val CD = <DraconicEvolution:chaoticCore>;
+val phase = <ktfruaddon:ktfru.item.it:10404>;
 val n = null;
 
 mods.draconicplus.FusionCrafting.add(DBP*2, DB*2, 0, 175000000, [<ore:dustRedstone>, <ore:dustRedstone>, <ore:dustRedstone>, <ore:dustRedstone>]);
 
 mods.draconicplus.FusionCrafting.add(DAB*4, DBP*4, 1, 6400000, [<DraconicEvolution:dragonHeart>, CA, CA, CA, CA]);
 
+// Pre-awakening ritual: ordinary block in the centre; no heart, egg or awakened metal.
+mods.draconicplus.FusionCrafting.add(<DraconicEvolution:draconium:1>, DB, 1, 4096000,
+    [CB, CB, CA, CA, <minecraft:ender_pearl>, <minecraft:ender_pearl>, <minecraft:ender_pearl>, <minecraft:ender_pearl>]);
+
+// One full chaotic core drives ten injectors and four stabilizers. These are not fuel fragments.
+mods.draconicplus.FusionCrafting.add(phase*16, CD, 2, 64000000, [DA, DA, DA, DA, <ore:gemDiamond>, <ore:gemDiamond>, <ore:gemDiamond>, <ore:gemDiamond>]);
+mods.draconicplus.FusionCrafting.remove(<draconicplus:craftingInjector:3>);
+mods.draconicplus.FusionCrafting.add(<draconicplus:craftingInjector:3>, <draconicplus:craftingInjector:2>, 2, 4800000,
+    [phase, <minecraft:dragon_egg>, <ore:gemDiamond>, <ore:gemDiamond>, <ore:gemDiamond>, <ore:gemDiamond>]);
+
 recipes.remove(<DraconicEvolution:reactorStabilizer>);
-mods.draconicplus.FusionCrafting.add(<DraconicEvolution:reactorStabilizer>, <DraconicEvolution:reactorCraftingPart>, 3, 102400000, [<gregtech:gt.multitileentity:18200>, <gregtech:gt.multitileentity:18201>,<gregtech:gt.multitileentity:18202>, <DraconicEvolution:draconiumEnergyCore:1>, CC, CD, <DraconicEvolution:reactorCraftingPart:3>, <DraconicEvolution:reactorCraftingPart:4>, DAB, DAB]);
+mods.draconicplus.FusionCrafting.add(<DraconicEvolution:reactorStabilizer>, <DraconicEvolution:reactorCraftingPart:0>, 3, 102400000, [<gregtech:gt.multitileentity:18200>, <gregtech:gt.multitileentity:18201>,<gregtech:gt.multitileentity:18202>, DAEC, CC, phase, <DraconicEvolution:reactorCraftingPart:3>, <DraconicEvolution:reactorCraftingPart:4>, DAB, DAB]);
 
 recipes.remove(<DraconicEvolution:reactorCore>);
-mods.draconicplus.FusionCrafting.add(<DraconicEvolution:reactorCore>, <ktfruaddon:ktfru.item.particle:1009>, 3, 5120000, [CS, DA, CS, DA, CS, DA, CS, DA]);
+mods.draconicplus.FusionCrafting.add(<DraconicEvolution:reactorCore>, DAEC, 3, 5120000, [CS, DA, CC, DA, CS, DA, CC, DA]);
 
 //Liquid flow gate
 recipes.remove(<DraconicEvolution:flowGate:6>);

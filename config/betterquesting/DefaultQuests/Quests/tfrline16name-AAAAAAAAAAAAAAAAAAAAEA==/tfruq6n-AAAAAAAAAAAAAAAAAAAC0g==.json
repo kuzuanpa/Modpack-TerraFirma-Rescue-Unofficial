@@ -2,7 +2,15 @@
   "preRequisites:9": {
     "0:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 712
+      "questIDLow:4": 720
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 732
+    },
+    "2:10": {
+      "questIDHigh:4": 1932226543783074554,
+      "questIDLow:4": -8516497081401602266
     }
   },
   "properties:10": {
@@ -57,21 +65,7 @@
   },
   "questIDHigh:4": 0,
   "questIDLow:4": 722,
-  "rewards:9": {
-    "0:10": {
-      "ignoreDisabled:1": 0,
-      "index:3": 0,
-      "rewardID:8": "bq_standard:item",
-      "rewards:9": {
-        "0:10": {
-          "Count:3": 8,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "DraconicEvolution:draconicIngot"
-        }
-      }
-    }
-  },
+  "rewards:9": {},
   "tasks:9": {
     "0:10": {
       "autoConsume:1": 0,
@@ -83,10 +77,10 @@
       "requireOnlyOneItem:1": 0,
       "requiredItems:9": {
         "0:10": {
-          "Count:3": 4,
+          "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "DraconicEvolution:draconicBlock"
+          "id:8": "DraconicEvolution:draconicIngot"
         }
       },
       "taskID:8": "bq_standard:retrieval"

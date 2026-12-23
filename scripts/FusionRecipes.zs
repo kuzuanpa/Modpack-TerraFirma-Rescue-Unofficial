@@ -78,21 +78,10 @@ MTUtilsGT.addCustomRecipe("gt.recipe.fusionreactor", false, 2048, 120, 300000000
 [<liquid:molten.adamantium>*32],
 [<gregtech:gt.meta.dustTiny:8761>]);
 
-// Draconium Awakened
+// Awakening requires a heart or a measured resurrection. Chaos comes from islands or spent reactor fuel.
+// Keep the removals only: 8791 is the ordinary dust byproduct of the legacy awakening recipe.
 MTUtilsGT.removeAllRecipes("gt.recipe.fusionreactor", <gregtech:gt.meta.dustTiny:8791>);
-MTUtilsGT.addCustomRecipe("gt.recipe.fusionreactor", false, 4096, 60, 200000000, [10000],
-[<gregtech:gt.meta.dustTiny:1520>],
-[<liquid:molten.draconium>*16],
-[<liquid:molten.draconiumawakened>*16],
-[<gregtech:gt.meta.dustTiny:8791>]);
-
-// Chaos Fragment
-MTUtilsGT.removeAllRecipes("gt.recipe.fusionreactor", <DraconicEvolution:chaosFragment>);
-MTUtilsGT.addCustomRecipe("gt.recipe.fusionreactor", false, 4096, 60, 300000000, [10000],
-[<gregtech:gt.meta.dustTiny:1520>],
-[<liquid:molten.draconiumawakened>*16],
-[<liquid:oxygen>*100],
-[<DraconicEvolution:chaosFragment>]);
+MTUtilsGT.removeAllRecipes("gt.recipe.fusionreactor", <DraconicEvolution:chaosFragment:0>);
 
 // Cosmic Neutronium
 //MTUtilsGT.removeAllRecipes("gt.recipe.fusionreactor",<Avaritia:Resource:2>);

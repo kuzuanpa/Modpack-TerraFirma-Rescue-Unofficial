@@ -1494,32 +1494,32 @@ betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.name=
 betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=
 
 # Quest: tfru.q435n
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=Zero-Point Matter Generation
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=Also submit one Draconic Self-Consistency Record. Read the resurrection imprint, confinement response and awakened ingot as described in Replaying Awakening. Keep a template for the Structure Writer.%n%nSubmit the Stable Extraction Record. If you used the copper setting, supply the remaining TU to the Advanced Energy Research Station with a gold plate. Supply QU, Quantum and Spacetime, finish filling and print Data 65.%n%nRegister the data and assemble a Zero-Point Matter Generator and confinement chambers. Project the 15×15×27 structure. Supply 1,048,576 QU/t and the same amount of Quantum compute.%n%n§eStart the generator first.§r You need its output to assemble the next machine.
 
 # Quest: tfru.q419n
 betterquesting.quest.8z802vhfQte26KVHvwm_pg.name=
 betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=
 
 # Quest: tfru.q437n
-betterquesting.quest.9636fE62Tumxo946gsOSTg.name=
-betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=
+betterquesting.quest.9636fE62Tumxo946gsOSTg.name=Infinity
+betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=Remember your first stone axe? You started with two stones. Now try making matter that keeps its structure even after the confinement field is gone.%n%nSubmit one Exchange Module and one Packing Module. Supply QU and meet the monitor's compute requirements. Deliver 1,258,291,200 TU to the Advanced Energy Research Station: two extractor batches with a Strong Matter plate or eight with a gold plate. Filling, identification and current control each need 8,192 points. Put all three AI stations to work.%n%nPrint and register Data 67. Project the 27×27×29 Infinite Matter Core and install two self-sustaining stabilizers. One last thing remains: your first Infinity Ingot.%n%nEach self-sustaining stabilizer also needs two awakened ingots and a reusable Self-Consistency Record.
 
 # Quest: tfru.q426organicn
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=
 
 # Quest: tfr.quest215.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium Plus
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=Awakend Draconium, somehow the electrons are excited???
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=Bring back ordinary Draconium, not Awakened Draconium. Mine the ore for dust. Melt one dust in a GT crucible and cast one ingot. Continue in Dragon evolution.
 
 # Quest: tfr.quest153.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.name=Neutron-Proton separation
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.desc=With the massfab you can separate the essential components of matter apart - nucleons.
 
 # Quest: tfr.quest630.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.name=Drachna star
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=The nearby star Drachna, which contains the precious dragon element, appears to be on its way. %n
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.name=Dracona
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACdg.desc=After Warp Theory, head to Dracona (-12) for Draconium. Mark your landing site. The End (1) provides hearts and supplementary ore.
 
 # Quest: tfr.quest667.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.name=Batch scanning
@@ -1538,12 +1538,12 @@ betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.name=
 betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=
 
 # Quest: tfru.q432n
-betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=
-betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=
+betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=Strong Matter Theory
+betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=Why don't positively charged protons fly apart? After Spacetime Computing, run two experiments in the Subquantum Interferometer. Irradiate analytical-grade uranium-238 with neutrons using Etched Gold foil as a reference. Then process subquantum interference data against an Etched Gold plate.%n%nSubmit eight nuclear binding records and eight nuclear-scale confinement records at the item research station. Supply QU, NU, Quantum and Spacetime. Complete identification and print Data 62. Save some extra confinement records for the vacuum experiments.
 
 # Quest: tfru.q433n
-betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=
-betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=
+betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=Zero-Point Field Theory
+betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=Remove the sample. What can you still measure?%n%nSubmit one Strong Matter plate at the item research station. Supply QU, Quantum and Spacetime and finish identification. Print Data 63 and load it into a database to assemble the Vacuum Interferometer, Virtual Particle Catchers and polarization shells.%n%nThe 19×15×23 structure has two beam paths with a catcher at each end. Use the projector. §eFacing the console of this and subsequent machines, connect QU two blocks to the left and items two blocks to the right.§r Bind every compute port.
 
 # Quest: tfru.q383n
 betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=
@@ -1566,8 +1566,8 @@ betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.name=
 betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=
 
 # Quest: tfru.q434n
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=Zero-Point Energy Generation
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=Submit one set of Zero-Point Field Parameters and two Vacuum Samples. Supply QU, Quantum and Spacetime and finish current control. Print and register Data 64.%n%nProject the 21×21×23 Zero-Point Energy Extractor. Use compression chambers and four field stabilizers. The port directly above the console emits energy forwards. Check the next quest before loading a sample.%n%nData 64 also unlocks the T2 spacetime array. T1 is enough for low-power extraction, so expansion can wait until you need to write a lattice.%n%nEach field stabilizer needs two awakened ingots and one Awakened Core. Reserve 21 awakened ingots for the extractor and generator. Allow 200 ticks to close the field. Loss of supply restarts warm-up. Check the load if output stalls.
 
 # Quest: tfru.q454n
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=
@@ -1578,8 +1578,8 @@ betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=
 betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
 
 # Quest: tfru.q431n
-betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=
-betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=
+betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=Strong Matter Production
+betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=§eMeasure a heart in the Subquantum Interferometer and submit one Draconic Confinement Response.§r Each ring takes two Draconium ingots; the nuclear stabilizer needs a Wyvern Core.%n%nHow big a furnace does it take to make two ingots? 17×13×17, not counting the machinery to power it.%n%nPrint Research Data 61 and load it into a research database. In the Research Assembler, build the furnace, Nuclear-Scale Stabilizer, confinement rings and Subquantum Beam Port. The quest checks each part type once. The structure takes four rings.%n%nFollow the projector. Fit one Quantum and one Spacetime port diagonally above the controller and bind each with a USB stick. The furnace needs 262,144 Quantum/t and 1,024 Spacetime/t. Reserve 327,680 and 1,280 respectively on the cluster for wireless operation.
 
 # Quest: tfru.q464n
 betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=
@@ -1630,8 +1630,8 @@ betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.name=
 betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=
 
 # Quest: tfru.q436n
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=Unifying Science and Magic
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=Also submit one Chaos Rule Perturbation Record. Use a shard and a Self-Consistency Record as templates in the Vacuum Interferometer, spending one lattice and one Vacuum Sample. Keep a record template and two Chaotic Cores for the two Reality Field Generators.%n%nWhat changes when you write a different rule into the same lattice?%n%nSubmit two Zero-Point Lattices. Supply QU, Quantum and Spacetime. The Advanced Energy Research Station also needs 314,572,800 TU, exactly two extractor batches with a gold plate. Finish identification and current control. Print Data 66 and load it into a database.%n%nThe Causality Controller, Reality Field Generator, Concept Stabilizer and Physical Rule Interface all belong to one 23×19×25 Rule Compiler. Connect TU above the console, QU two blocks to its left and all four kinds of compute.
 
 
 ## Quest Line: tfru.l6n
@@ -2356,8 +2356,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACBg.name=Achievement: Meat grinder
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBg.desc=No Description
 
 # Quest: tfr.quest519.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=The Lord of chaos
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=(Not in the world generation and production at present)
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=Challenge the Chaos Guardian
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=Chaos Islands are spaced 10,000 blocks apart in the End. Break the protection of the healing crystals and defeat the Chaos Guardian. It does not drop five shards. Its death unlocks the Chaos Crystal at the center.%n%n§cMining the crystal triggers a vortex. Grab the five Chaos Shards and get out!§r Measure back at base. If no islands are accessible, ask the server owner to check generation and borders.
 
 
 ## Quest Line: tfr.line10.name
@@ -2767,24 +2767,24 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABgA.name=gliding
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABgA.desc=If you take off from a high altitude with your right hand glider, you can glide for a long time using Bernoulli's principle. It's a good way to travel a long way.
 
 # Quest: tfr.quest388.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.name=Bipedal dragon armor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.desc=A set of advanced armor, consuming RF to withstand high intensity attacks.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.name=Wyvern Armor
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.desc=Build and detect all four pieces before upgrading them. Keep them charged.
 
 # Quest: tfr.quest390.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=The dragon armor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=A set of super armor, with ultra high level 3d maneuverability, can reach 6 times the speed of normal flight, consuming RF to withstand almost extreme intensity of attack.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=Draconic Armor
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=Upgrade the four Wyvern pieces using four awakened ingots, an Awakened Core and a Draconic Energy Core per piece. Budget 40 awakened ingots for the full set. Charge it before challenging the Guardian.
 
 # Quest: tfru.q81n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjw.desc=
 
 # Quest: tfru.q9n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.name=Wyvern Tools
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=Optional collection. Choose a bow or a sword to upgrade for your first Guardian fight.
 
 # Quest: tfru.q10n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.name=Draconic Tools
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=You can collect the full set later. The Guardian quest only checks for a Draconic Bow or a Draconic Sword.
 
 # Quest: New Quest
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7A.name=
@@ -4185,20 +4185,20 @@ betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEA.name=Dragon evolution
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEA.desc=Deep within Dracona lies a powerful purple mineral awaiting awakening. Provides a large number of redstone fluxes, tools, and weapons. - based on the Draconic Evolution
 
 # Quest: tfru.q8n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.name=Draconium Dust
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=After Warp Theory, mine on Dracona (-12). The End (1) offers hearts and extra ore. In new Dracona terrain look for a rich lens in end stone at Y 13–33 per 8×8 chunks. Calibrate an ore scanner with a small or tiny pile of Draconium dust and inspect it with a magnifying glass for chunks and heights. Old terrain is unchanged.%n%nCast one ingot per dust in a GT crucible. Budget about 730 ingots and 16 Nether Stars up to the first Zero-Point Matter Generator. Save an ingot as a template. §eMeasure your first heart before using it!§r
 
 # Quest: tfru.q42n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.name=Wyvern Fusion
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.desc=Put your spare Basic Injector in the center. Use one Wyvern Core, two Draconic Cores, a plain Draconium block and four diamonds outside. Swap the upgraded injector into the ring and upgrade the one it replaced. Repeat up to eight Wyvern Injectors. Higher tiers run lower-tier recipes.%n%nYou can now make a Resurrection Stone even without a Dragon Heart.
 
 # Quest: tfru.q43n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.name=Draconic Fusion
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.desc=Upgrade a Wyvern Injector using two Wyvern Cores, an awakened block and four diamonds. Seven outer slots suffice, so rotate the upgrades. Eight Draconic Injectors cost 72 awakened ingots and unlock Draconic Energy Cores. No chaos required.
 
 # Quest: tfru.q6n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.name=Awakened Draconium
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=Wyvern fusion: put four charged blocks in the center, a measured heart and four Draconic Cores outside. Pay 400 MRF for charging and 32 MRF for fusion. Unpack four awakened blocks into 36 ingots.%n%n§eKeep one for the imprint measurement. Reserve 21 for the extractor and generator together.§r Do not spend everything on injectors. The Vacuum Interferometer can replay awakening later.
 
 # Quest: tfru.q26n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0w.name=
@@ -4213,8 +4213,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1Q.desc=
 
 # Quest: tfru.q15n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.name=Wyvern Energy Core
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.desc=Use Wyvern fusion with one Wyvern Core, four redstone blocks and four Draconium ingots to make the first energy buffer for your gear.
 
 # Quest: tfru.q20n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.name=
@@ -4237,8 +4237,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2w.desc=
 
 # Quest: tfru.q40n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.name=Charged Draconium Block
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.desc=Reserve four Charged Draconium Blocks for awakening and four more for resurrection. The infuser costs 100 MRF per block. Basic fusion takes two plain blocks in the center and four redstone dust outside for 700 MRF total, or 350 MRF per block.
 
 # Quest: tfru.q23n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3Q.name=
@@ -4261,12 +4261,12 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4Q.desc=
 
 # Quest: tfru.q37n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.name=Energy Infuser
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.desc=Charge your gear or infuse a Draconium block with 100 MRF, up to 10 MRF/t. No Draconic Reactor needed.
 
 # Quest: tfru.q33n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.name=Particle Generator
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.desc=Combine a Draconic Core, four redstone blocks and four blaze rods in Basic fusion. Save one generator for the Energy Infuser.
 
 # Quest: tfru.q21n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=
@@ -4281,24 +4281,24 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5g.desc=
 
 # Quest: tfru.q7n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.name=Where Are All the Nether Stars?
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5w.desc=Fight the Wither for your first stars. For production, process a Wither Skeleton skull and 500 mB of soul sand oil in the GT Lightning Processor at 4,096 EU/t for 8,000 ticks. See NEI for the Netherite route too.
 
 # Quest: tfru.q22n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.desc=
 
 # Quest: tfru.q4n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.name=Chaotic Core
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.desc=Use Draconic fusion with an intact Chaos Shard in the center, four Awakened Cores and four awakened ingots outside. No Chaotic Injectors are required. Save a full core for each of the two Reality Field Generators. Do not split those two.
 
 # Quest: tfru.q44n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.name=Chaotic Fusion
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.desc=Expand to ten Draconic Injectors first. Make each egg at Draconic tier with a charged block, one Awakened Core, two Wyvern Cores, one Draconic Core and four GT Ender Pearl components (30198). Press five batches for ten eggs.%n%nUpgrade each injector with one splitter, one egg and four diamonds. Only six outer positions are needed. Rotor assemblies need six Chaotic Injectors; stabilizers need ten.
 
 # Quest: tfru.q13n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.name=Draconic Energy Core
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=Use Draconic fusion with one Awakened Core, four Wyvern Energy Cores and four awakened ingots for a Draconic Energy Core. This buffers equipment, not the storage sphere. Charge your armor and weapon before hunting the Guardian.
 
 # Quest: tfru.q14n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.name=
@@ -4313,16 +4313,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACxg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACxg.desc=
 
 # Quest: tfru.q1n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.name=Draconic Core
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.desc=Place a GT3660v3 at the center, Draconium ingots along the sides and a diamond crystal circuit, tiny Ru, Rh and Pd plates clockwise from the top left. Make two Draconic Cores per craft or eight per assembler batch at the same ratio.
 
 # Quest: tfru.q2n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.name=Wyvern Core
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.desc=Start with a Nether Star, four Draconic Cores and four Draconium ingots in Basic fusion for one Wyvern Core. With Wyvern injectors, replace the four ingots with four ordinary blocks for four cores per star. Each core still costs 2.048 MRF.
 
 # Quest: tfru.q3n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.name=Awakened Core
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=Wyvern fusion requires an awakened ingot in the center, with four Wyvern Cores and four ordinary ingots outside. The Awakened Core controls fields and equipment. It is not an energy storage core.
 
 # Quest: tfru.q30n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.name=
@@ -4345,8 +4345,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.desc=
 
 # Quest: tfru.q41n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.name=Basic Fusion
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=Set up independent RF power and conduits first. Make one Fusion Crafting Core and nine Basic Injectors. Detect them before placing eight facing the core. Save the ninth to upgrade in the center.%n%nPlace one ingredient in each occupied injector. No extras! Supply RF and start at the core. The center is consumed and every occupied injector must meet the tier requirement.
 
 
 ### Quests in multiple quest lines ###
@@ -4476,8 +4476,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.name=Storage barrel (of bronze)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.desc=Store 5000 items per piece
 
 # Quest: tfru.q11n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.name=Draconic Reactor
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.desc=Optional. Surround a Draconic Energy Core with two intact Chaos Shards, four awakened ingots and two Awakened Cores. Place four stabilizers in two opposing pairs around the reactor core. Add at least one Reactor Energy Injector, not a fusion injector.%n%nTest far from base. Provide startup RF, sustained field power and shutdown protection. Verify shutdown before connecting loads. Burn awakened nuggets, ingots or blocks. After shutdown recover fragments, not whole shards.
 
 # Quest: tfr.quest522.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACCg.name=The core terminal
@@ -4609,3 +4609,37 @@ betterquesting.quest.z_AIsNUvS5ifglAyrJYDXA.desc=
 # Quest: tfru.q107n
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.name=
 betterquesting.quest.tl3N5Ci2RIK2dZBjSeKP3A.desc=
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.name=Resurrection Without a Heart
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.desc=No dragon left? Use Wyvern fusion with a plain Draconium block, two Wyvern Cores, two Draconic Cores and four Ender Pearls (32.768 MRF). No heart, egg or awakened metal needed. §eCarry a blank plate if you want an imprint.§r%n%nIn the End (1), choose level ground with both world X and Z between -100 and 100. Treat the stone as the origin. Surround it with obsidian on the sides and glowstone at the corners.%nFour blocks out on each axis, stack vertical quartz pillars at Y 0 and 1, then a charged block at Y 2. At all four diagonals (X and Z each ±3), place a vertical quartz pillar at Y 0 and a diamond block at Y 1.%n%nRight-click once and wait. The blast consumes the stone, four charged blocks and four diamond blocks. Keep it away from buildings. Repair the base and pillars before repeating.
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.name=Blank Resurrection Plate
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=Assemble one Etched Gold foil, two Mirror Silver foils and one Quantum Control Element into a blank plate. The summoner carries it in their inventory. No instrument needs to sit in the blast. Without a plate the ritual still works; record the next one.
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.name=Resurrection Imprint
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.desc=When the resurrected dragon spawns, one blank plate in the summoner’s inventory becomes an imprint in place. It records the reconstruction, not the kill. Share it and read it repeatedly. Lost it? Repeat the ritual with a new plate.%n%nIf you need a heart, defeat the dragon and wait for the heart to drop.
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.name=Measure the Heart First
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.desc=§eMeasure before awakening.§r Either dragon provides a heart. Do not toss Draconic Cores at a hovering heart: each four can awaken a nearby charged block, up to four blocks. Wait until the heart can be picked up. Already used it? Repeat the resurrection ritual.%n%nIn the Subquantum Interferometer (30086), use the heart and a plain ingot as reusable templates. Spend one Etched Gold foil and one Quantum Control Element to get four Confinement Responses. Submit one for Research 61 and save one for the next measurement.
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.name=Replaying Awakening
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.desc=Read the imprint, Confinement Response and awakened ingot in the Subquantum Interferometer. Only one Etched Gold foil is consumed. Submit one of the four Self-Consistency Records for Research 65. Save a master copy.%n%nUse it in the Vacuum Interferometer (30092): two charged blocks, two Draconic Cores and a Vacuum Sample yield two awakened blocks without a heart.%n%nIn the Zero-Point Matter Generator (30096), use the master and a plain ingot as templates to turn two Zero-Point Matter into 32 Draconium dust. Keep templates out of automated extraction.
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.name=A Weapon and a Way Home
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.desc=Bring either a Draconic Bow or a Draconic Sword. It is checked, not consumed. Budget 120 awakened ingots for eight Draconic Injectors, full Draconic armor and one weapon. Pack a charger, spare RF and a way home. No Guardian loot is needed for this gear.
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.name=Five Shards, Three Uses
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.desc=§eMeasure an intact shard before crafting.§r This task does not consume it.%n%nTurn shards 1 and 2 into one Chaotic Core each for the Rule Compiler and Infinite Matter Core. Split a third core for injectors and stabilizers. Keep shards 4 and 5 intact for the reactor core.%n%nShort on shards? Measure first and prioritize the two main-line cores. The reactor can wait for another island.
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.name=Measure the Perturbation
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.desc=Use an intact Chaos Shard and a Self-Consistency Record as templates in the Vacuum Interferometer. Spend one Zero-Point Lattice and one Vacuum Sample for four Chaos Rule Perturbation Records. Recover the intact shard.%n%nSubmit one record and two lattices for Research 66. Save a template for both Reality Field Generators. Ordinary parameters suffice to write the first lattices.
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.name=One Core, Sixteen Outputs
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=Optional reactor route: split the third Chaotic Core with four awakened ingots and four diamonds in Draconic fusion. Allocate ten of the sixteen splitters to injectors and four to stabilizers. Keep two spares. Splitters are not fragments and cannot be recombined into shards or cores.
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.name=Shut Down Before Unloading
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.desc=§eShut down safely. Once offline, remove recoverable fuel first and then collect fragments manually.§r Count actual conversion, not the initial charge. Do not aim to run dry.%n%nAwakened nuggets, ingots and blocks represent 16, 144 and 1,296 units, matching the three fragment sizes. Combine nine at each step. One shard takes nine fully converted blocks. Fuel and products share a capacity of 10,368 units, just eight blocks. Accumulate across runs; remainders under 16 stay inside.
+betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.name=The First Batch
+betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.desc=Connect NU to the Subquantum Beam Port, QU on the opposite side of the base and items at the front.%n%nUse 2 Etched Gold ingots, 4 Naquadria dust, 8 Absolutely Pure Ij dust and 8 Absolutely Pure Nq_522 dust. Charge with 8,388,608 NU, then supply 1,048,576 QU/t for 7,200 ticks. If charging stalls, check the neutron converter on the fission reactor for packets of 8,192 NU.%n%nPick up both ingots for detection before rolling one into a plate for the next research project.
+betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.name=Trapping Fluctuations
+betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.desc=Measure Zero-Point Field Parameters from Etched Gold foil and a nuclear-scale confinement record in the Vacuum Interferometer. Process one set of parameters and two Quantum Gold foils into four Vacuum Samples.%n%n§eCapture consumes the parameters.§r Reserve one set and two samples for Zero-Point Energy Generation, then prepare another set for the extractor. It can read the same set repeatedly.
+betterquesting.quest.xEOrcruPWVyu29thZQxS2A.name=Spacetime Compute Array T2
+betterquesting.quest.xEOrcruPWVyu29thZQxS2A.desc=Data 64 unlocks the T2 spacetime array and broadband ports. Start with twelve standard Wireless Quantum Compute Ports. Bind each with a USB stick. The lowest setting supplies 25,000 Spacetime/t and uses the full capacity of ten T3 quantum arrays including overhead. Leave extra capacity for production.%n%nReplace one, three or eight ports with Broadband Wireless Quantum Compute Ports to obtain 50,000, 100,000 or 200,000 Spacetime/t. Quantum demand doubles at each step. §eInstalled bandwidth sets the operating point. A shortage will stall the array, not downshift it.§r%n%nUse a Broadband Wireless Spacetime Compute Port on the Structure Writer. The standard port delivers at most 2,000 per tick.
+betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.name=No Load, No Record
+betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.desc=§eFirst select Zero-Point Matter Generation on the monitor.§r Aim the output at the Advanced Energy Research Station's TU port. Insert a Vacuum Sample, Zero-Point Field Parameters and a gold plate. The parameters and plate are reusable.%n%nSupply 65,536 QU/t, 262,144 Quantum/t and 512 Spacetime/t. Delivering 65,536 TU/t for 2,400 ticks earns a Stable Extraction Record and supplies exactly 157,286,400 TU. A supply interruption costs another 200 ticks of stabilization.%n%nAlready supplied some TU? Use copper to power a running Strong Matter furnace at 1,048,576 QU/t for a full batch before topping up TU. With 262,144 QU/t upkeep, Etched Gold and Strong Matter plates select 4,194,304 QU/t and 262,144 TU/t respectively.
+betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.name=Seating the Atoms
+betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.desc=Insert one Strong Matter ingot, one Vacuum Sample and Zero-Point Field Parameters into the generator to get 16 Zero-Point Matter. Reserve two to assemble the Structure Writer. Use dust templates to turn some of the rest into carbon and silicon dust.%n%nProject the 17×15×23 writer. Supply Quantum, Spacetime and Biology. A single T1 spacetime array will not suffice. Check the Biology Compute Array quest if you need a source of Biology.%n%nUse two Zero-Point Matter, four carbon dust and four silicon dust with reusable field parameters to write four Zero-Point Lattices. Keep two for the next research project.%n%nSave another lattice for the chaos experiment. A plain Draconium ingot and a Self-Consistency Record are templates for turning two Zero-Point Matter into 32 Draconium dust in the generator.
+betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.name=Compiling Two Rules
+betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.desc=§eConnect TU first.§r Face the extractor towards the Rule Compiler or Infinite Matter Core so its outlet touches the machine's TU inlet. Both ports sit directly above their respective controllers. Connect the obstructed QU and item ports from below.%n%nA batch uses two Zero-Point Lattices, two Zero-Point Matter and one Vacuum Sample to compile four modules. The templates are reusable.%n%n§eGold ingot → Exchange Module§r%nUse in the generator with a dust template for platinum, iridium or osmium.%n%n§eDiamond → Packing Module§r%nReplace field parameters in the writer to produce eight lattices from the same ingredients.%n%nKeep one module of each type for Infinity research. You will need more to assemble equipment and synthesize Infinity Ingots.
+betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.name=Your First Infinity Ingot
+betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.desc=The Infinite Matter Core needs 4,194,304 QU/t, 262,144 TU/t and all four kinds of compute. With a Strong Matter plate extractor supplying TU, the two machines need 30,720 Spacetime/t including wireless overhead. Install at least one broadband Quantum port in your T2 array.%n%nFollow NEI to combine Strong Matter ingots, Zero-Point Matter, Vacuum Samples and an Exchange Module.%n%nA 7,200-tick run uses three Strong Matter plate batches of TU and yields eight Infinity ingots. Only one is checked, not consumed.%n%nPick up your first Infinity Ingot. Congratulations! You've reached the end.

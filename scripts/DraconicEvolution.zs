@@ -59,9 +59,9 @@ recipes.addShaped(<DraconicEvolution:teleporterStand>,[[n,<minecraft:stone_press
 MTUtilsGT.removeAllRecipes("gt.recipe.massfab", <minecraft:dragon_egg>);
 // Draconic Core
 recipes.remove(<DraconicEvolution:draconicCore>);
-recipes.addShaped(<DraconicEvolution:draconicCore>,[
+recipes.addShaped(<DraconicEvolution:draconicCore>*2,[
 [<gregtech:gt.multiitem.technological:30401>,<DraconicEvolution:draconiumIngot>,<gregtech:gt.meta.plateTiny:440>],
-[<DraconicEvolution:draconiumIngot>,<ore:CPU2G>,<DraconicEvolution:draconiumIngot>],
+[<DraconicEvolution:draconiumIngot>,<ktfruaddon:ktfru.item.it:10306>,<DraconicEvolution:draconiumIngot>],
 [<gregtech:gt.meta.plateTiny:460>,<DraconicEvolution:draconiumIngot>,<gregtech:gt.meta.plateTiny:450>]]);
 
 //ZST

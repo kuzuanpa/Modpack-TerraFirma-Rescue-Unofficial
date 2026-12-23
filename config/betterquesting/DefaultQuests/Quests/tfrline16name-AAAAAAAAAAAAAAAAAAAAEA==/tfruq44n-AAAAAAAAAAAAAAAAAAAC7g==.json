@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 749
+      "questIDHigh:4": -7634834180313359676,
+      "questIDLow:4": -6117096961760709301
     }
   },
   "properties:10": {
@@ -57,21 +57,7 @@
   },
   "questIDHigh:4": 0,
   "questIDLow:4": 750,
-  "rewards:9": {
-    "0:10": {
-      "ignoreDisabled:1": 0,
-      "index:3": 0,
-      "rewardID:8": "bq_standard:item",
-      "rewards:9": {
-        "0:10": {
-          "Count:3": 2,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "DraconicEvolution:chaosShard"
-        }
-      }
-    }
-  },
+  "rewards:9": {},
   "tasks:9": {
     "0:10": {
       "autoConsume:1": 0,

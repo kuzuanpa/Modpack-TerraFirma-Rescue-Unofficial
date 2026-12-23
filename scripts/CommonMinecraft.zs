@@ -144,7 +144,7 @@ MTUtilsGT.addCustomRecipe("gt.recipe.lightning", false, 2048, 6000, 0, [10000],
 
 // nether star
 MTUtilsGT.removeAllRecipes("ktfru.recipe.ionizer",<minecraft:nether_star>);
-MTUtilsGT.addCustomRecipe("ktfru.recipe.ionizer", false, 4096, 8000, 0, [10000],
+MTUtilsGT.addCustomRecipe("gt.recipe.lightning", false, 4096, 8000, 0, [10000],
 [<minecraft:skull:1>],
 [<liquid:soulsandoil>*500],
 [null],
