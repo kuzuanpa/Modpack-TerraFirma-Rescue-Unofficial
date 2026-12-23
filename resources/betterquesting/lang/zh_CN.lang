@@ -1254,7 +1254,7 @@ betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=以前你要想办法把从裂�
 
 ## Quest Line: tfru.l4n
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.name=Tier 6 - 膨胀时代
-betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=机器越造越大, 芯片倒是越做越小了…%n%n把计算机连成集群, 在失重环境里生长单晶, 再试试两种不同的核聚变. 如果家里的电和矿跟不上了, 不妨看看大涡轮, 大型机器和小行星采矿.
+betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=机器越造越大, 芯片倒是越做越小了…%n%n把计算机连成集群, 在失重环境里生长单晶, 再试试两种不同的核聚变. 如果资源跟不上了, 不妨看看大涡轮, 大机器和小行星采矿.
 
 # Quest: tfru.q333n
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=小行星勘测塔
@@ -1447,7 +1447,7 @@ betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=没想到做台计算机还得�
 
 ## Quest Line: tfru.l5n
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.name=Tier 7 - 量子时代
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.desc=两台中继器里凭空多出来的一锭镜银, 够你研究好一阵子了. 接下来你会用到量金, 还得给家里那一大堆计算机添些能提供量子和时空算力的新成员.
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAABw.desc=两台中继器里凭空多出来的一锭镜银, 将成为开启量子领域的钥匙. 接下来你会用到量金, 还得给家里建一些以量子和时空进行计算的新机器.
 
 # Quest: tfru.q447n
 betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.name=量子通信
@@ -1455,7 +1455,7 @@ betterquesting.quest.45u5SklcTYG5DMY3p6DJhA.desc=先研究硅岩性质理论。�
 
 # Quest: tfru.q435n
 betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.name=零点物质生成
-betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=把稳态提取记录交给研究物品台。如果上一项用的是铜板档，记得换金板给进阶能源研究台补足TU。再提供QU、量子和时空算力，完成填料，打印65号数据。%n%n录入数据，装配零点物质生成器和零点物质约束腔。按投影搭好15×15×27的结构，接上1,048,576 QU/t和同等数值的量子算力。%n%n§e先让生成器开工。§r第二台机器的装配配方里就要用到零点物质。
+betterquesting.quest.5wojQWxvQM-vcMV_Hdz0CA.desc=把稳态提取记录和§e龙力自洽场记录§r各交1份。后者见「龙之进化」的「重现龙力场」，记得留一份给结构信息写入器作模板。如果上一项用的是铜板档，记得换金板给进阶能源研究台补足TU。再提供QU、量子和时空算力，完成填料，打印65号数据。%n%n录入数据，装配零点物质生成器和零点物质约束腔。按投影搭好15×15×27的结构，接上1,048,576 QU/t和同等数值的量子算力。%n%n§e先让生成器开工。§r第二台机器的装配配方里就要用到零点物质。
 
 # Quest: tfru.q419n
 betterquesting.quest.8z802vhfQte26KVHvwm_pg.name=镜银应用
@@ -1463,15 +1463,15 @@ betterquesting.quest.8z802vhfQte26KVHvwm_pg.desc=§e先别把中继器里得到�
 
 # Quest: tfru.q437n
 betterquesting.quest.9636fE62Tumxo946gsOSTg.name=无尽
-betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=还记得你做的第一把石斧吗？一路从两块石头敲到现在，试着让物质在撤去约束场后依然保持自己的结构。%n%n将等价置换模块、致密化模块各1个交研究物品台。接上QU，按监视器要求分配算力。进阶能源研究台还需1,258,291,200 TU，用强力物质板档提取2批，或用金板档提取8批。填料、识别、电流控制各8,192点，让三个AI研究中心一起干活吧。%n%n打印67号数据，录入数据库。投影搭建27×27×29的无尽物质核心，安好两座自保持稳定器。研究做完了，还差一块无尽锭。
+betterquesting.quest.9636fE62Tumxo946gsOSTg.desc=还记得你做的第一把石斧吗？一路从两块石头敲到现在，试着让物质在撤去约束场后依然保持自己的结构。%n%n将等价置换模块、致密化模块各1个交研究物品台。接上QU，按监视器要求分配算力。进阶能源研究台还需1,258,291,200 TU，用强力物质板档提取2批，或用金板档提取8批。填料、识别、电流控制各8,192点，让三个AI研究中心一起干活吧。%n%n打印67号数据，录入数据库。投影搭建27×27×29的无尽物质核心，装配主方块要再做1台现实场发生器，用掉第二枚混沌核心。两座自保持稳定器各要2锭觉醒龙锭，还要读龙力自洽场记录。研究做完了，还差一块无尽锭。
 
 # Quest: tfru.q426organicn
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.name=量子有机生产研究
 betterquesting.quest.9U9bDzM_Raiexsly2iB5KQ.desc=费了这么大劲做出量子计算机, 能不能帮你省掉家里那一大片化工厂呢? %n%n研究量金应用后, 取分析纯碳粉和硫粉各16份放在电子显微镜下. 量子有机生产的研究需要16,777,216QU和131,072点量子算力, 算力由「计算学」里做的量子阵列提供。可以和「量子元素制造」并行研究，搭生产线时再汇合.%n%n做完填料, 打印数据放入数据库, 就可以用钨钢研究组装机制作量子有机生产单元了. 你还需要一台分子扫描仪来告诉它要合成什么.
 
 # Quest: tfr.quest215.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=Draconium+
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=来都来了, 总不能空手回去吧? %n%n在德拉克纳星的地下可以找到龙元素矿, 挖一些回来加工成一锭龙元素.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.name=第一锭龙金
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA1w.desc=在德拉克纳的新区块里，沿Y16～30附近的末地石层找龙矿。先带回一批龙尘，冶炼一锭普通龙锭。%n%n打开「龙之进化」准备聚合设备。先别把龙尘全炼完，那边还要看32份龙尘。
 
 # Quest: tfr.quest153.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAmQ.name=物质拆解
@@ -1543,7 +1543,7 @@ betterquesting.quest.QFIMrvVDTY-33-B8yAl_5g.desc=还记得第一次做PEEK时为
 
 # Quest: tfru.q434n
 betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.name=零点能量生成
-betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=把1份零点场参数和2份真空样本交研究物品台，接上QU、量子和时空算力，让AI流程控制中心负责电流控制。打印64号数据并录入数据库。%n%n投影搭建21×21×23的零点能量提取器。用场压缩腔约束真空样本，4个零点场稳定器稳住场。§e主方块正上方的输出口朝前送能。§r先别投料，下一项告诉你怎样让第一批能量派上用场。%n%n这份数据也授权了T2时空计算阵列。低档提取用T1就够，以后写入晶格时再扩容也不迟。
+betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=把1份零点场参数和2份真空样本交研究物品台，接上QU、量子和时空算力，让AI流程控制中心负责电流控制。打印64号数据并录入数据库。%n%n每个零点场稳定器要2锭觉醒龙锭和1枚觉醒核心，输出口另要1枚飞龙核心。需要批量觉醒时，看「龙之进化」的「重现龙力场」。%n%n投影搭建21×21×23的零点能量提取器。用场压缩腔约束真空样本，4个零点场稳定器稳住场。§e主方块正上方的输出口朝前送能。§r先别投料，下一项告诉你怎样让第一批能量派上用场。%n%n这份数据也授权了T2时空计算阵列。低档提取用T1就够，以后写入晶格时再扩容也不迟。
 
 # Quest: tfru.q454n
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=量金应用
@@ -1595,24 +1595,19 @@ betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=研究完量子计算T1, 还得
 
 # Quest: tfru.q436n
 betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=科魔统一理论
-betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=同样一块晶格，写进不同的规则，产物会有何变化？%n%n将2份零点晶格交研究物品台。除QU、量子和时空算力外，进阶能源研究台还要累计314,572,800 TU，正好是零点能量提取器金板档的2批。完成识别和电流控制，打印66号数据并录入数据库。%n%n因果控制器、现实场发生器、概念稳定器和物理规则接口都是同一座23×19×25规则编译器的部件。主方块上方接TU、左边两格接QU。普通、生物、量子和时空四种算力都要接上。
+betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=同样一块晶格，写进不同的规则，产物会有何变化？%n%n按「龙之进化」的「先测量，再分配」无损测量混沌碎片。将1份混沌规则扰动记录和另2份零点晶格交研究物品台。现实场发生器的装配要再读这份记录，并消耗1枚混沌核心。除QU、量子和时空算力外，进阶能源研究台还要累计314,572,800 TU，正好是零点能量提取器金板档的2批。完成识别和电流控制，打印66号数据并录入数据库。%n%n因果控制器、现实场发生器、概念稳定器和物理规则接口都是同一座23×19×25规则编译器的部件。主方块上方接TU、左边两格接QU。普通、生物、量子和时空四种算力都要接上。
 
 # Quest: tfru.q606n
 betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.name=给原子排座位
-betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.desc=把1锭强力物质、1份真空样本和零点场参数放入生成器，取出16份零点物质。分出2份去装配结构信息写入器，另留一些配合粉末模板生产碳粉和硅粉。%n%n投影搭好17×15×23的写入器。接上量子、时空和生物算力，单座T1时空阵列不够用。还没准备生物算力的话，看「计算学」里的「生物计算阵列」。%n%n放入2份零点物质、碳粉和硅粉各4份，用零点场参数写出4份零点晶格。留2份给下一项研究，其余继续生产。参数可以反复用。
+betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.desc=把1锭强力物质、1份真空样本和零点场参数放入生成器，取出16份零点物质。分出2份去装配结构信息写入器，装配时还要放入龙力自洽场记录作模板。余下的零点物质可以配合粉末模板制取碳粉和硅粉。也可以让生成器读取这份记录和普通龙锭，用2份零点物质换32份龙尘。%n%n投影搭好17×15×23的写入器。接上量子、时空和生物算力，单座T1时空阵列不够用。还没准备生物算力的话，看「计算学」里的「生物计算阵列」。%n%n放入2份零点物质、碳粉和硅粉各4份，用零点场参数写出4份零点晶格。留2份给下一项研究，另取1份测量混沌碎片。参数可以反复用。
 
 # Quest: tfru.q604n
 betterquesting.quest.xEOrcruPWVyu29thZQxS2A.name=时空计算阵列 T2
 betterquesting.quest.xEOrcruPWVyu29thZQxS2A.desc=64号数据授权了T2时空计算阵列和宽带接口。先在12个计算位都装上普通的无线量子算力接口，逐个用USB棒绑定。最低档交付25,000点时空算力，含损耗吃满10座T3量子阵列，生产线另留余量。%n%n把其中1、3、8个换成宽带无线量子算力接口，产量升至50,000、100,000、200,000点，量子开销也随之翻倍。§e档位由安装的接口决定，集群供不上时不会自动降档。§r%n%n把算力送进写入器等机器时，用宽带无线时空算力接口。普通接口每刻最多交付2,000点。
 
 
-## Quest Line: tfru.l6n
-betterquesting.questline.oTEBb00JTfKdEBOR3vBtEg.name=Tier 8 - 无尽时代
-betterquesting.questline.oTEBb00JTfKdEBOR3vBtEg.desc=全宇宙的终极答案，蕴含在一块物质当中.
-
-
 ## Quest Line: tfr.line20.name
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFA.name=Tier 9 - 目标地球
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFA.name=Tier 8 - 目标地球
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAFA.desc=梦该醒了, 那个来自遥远月亮的梦.
 
 # Quest: tfr.quest50.name
@@ -2748,7 +2743,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=龙之力附着在钻石上, �
 
 # Quest: tfru.q10n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.name=神龙工具
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=橙色的神龙之力发出耀眼的光芒, 显得十分扎眼.%n%n借助神龙之力, 你能拥有几乎支配一切生物的力量.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=集齐神龙剑、弓、镐、斧、锄和铲。只想挑战混沌守卫？去「龙之进化」里的「出发前选一把武器」，剑和弓二选一即可，不用先凑齐这里的工具。%n%n目前这套工具里只有弓能用注入钥匙升级。
 
 # Quest: tfru.q556n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7A.name=神龙毁灭之杖
@@ -2800,7 +2795,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADQQ.desc=用于设定一些合成表的�
 
 # Quest: tfru.q85n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADQg.name=打火石
-betterquesting.quest.AAAAAAAAAAAAAAAAAAADQg.desc=主要用于点火, 有30%概率成功. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAADQg.desc=主要用于点火, 有30%%概率成功.
 
 # Quest: tfru.q91n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADQw.name=胶带
@@ -3803,9 +3798,9 @@ betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.desc=硅晶圆用了这么久, 终�
 betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=搭建无线计算集群
 betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=控制器配方里已经用掉了一个机架，结构里的计算槽还要另装。准备不锈钢壁板和任一种机架：简易计算集群有两个槽，计算集群有四个槽。%n%n放好控制器，按投影搭建。标准型用不锈钢壁板，大型和巨型还要结构玻璃。顶底之间的计算层可以扩展，按手头的机架数量选高度。多余的计算位可以用不锈钢壁板填上。%n%n停机后从机架侧面装入普通计算机。用放大镜分别检查机架算力和控制器结构，然后准备柱塞和USB棒。
 
-# Quest: New Quest
-betterquesting.quest.wT3IVP7qSuyAvzu78XDpig.name=
-betterquesting.quest.wT3IVP7qSuyAvzu78XDpig.desc=
+# Quest: tfru.q623n
+betterquesting.quest.bDI1n_hjQNuaQkaUKyP9Nw.name=钨钢研究组装机
+betterquesting.quest.bDI1n_hjQNuaQkaUKyP9Nw.desc=铝制组装机最高支持2,048 EU/t，第一台无线计算集群控制器却要4,096 EU/t。用EV机械臂、钨钢长杆、四倍铝线等在工作台制作新控制器。%n%n原位换掉控制器和7块钢壁，改用钨钢壁，工作台和正后方第二格的数据库留在原位。接入EU，按配方准备足够的功率。后期整机装配最高要524,288 EU/t。
 
 # Quest: tfru.q488n
 betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=集群状态与排错
@@ -4230,23 +4225,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACHw.desc=和ME网络不太一样, 但是
 
 ## Quest Line: tfr.line16.name
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEA.name=§c[DE]龙之进化
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEA.desc=德拉克纳星深处有一种能量强大的紫色矿石, 等待着觉醒. 提供大量的红石通量, 工具, 和武器.
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAAEA.desc=先量龙心，再用龙心觉醒。把复生仪式和混沌岛的观测结果带回「量子时代」，你既能用工厂生产觉醒龙块，也能用无尽锭强化原来的装备。反应堆是可选的发电与混沌回收路线。
 
 # Quest: tfru.q8n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.name=龙尘
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=龙之力的结晶, 深埋在德拉克纳星的底下.%n%n龙研几乎每处都要用它, 请尽量多带些回来.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABbw.desc=先收集32份龙尘，留一部分炼成普通龙锭。德拉克纳的新区块会在Y16～30附近的末地石中尝试生成矿脉，也可以在末地找龙矿和彗星。%n%n§e拿到第一颗龙心先别用！§r看「先测龙心」。首龙已被别人击杀也没关系，飞龙聚合就能制作复活石。
 
 # Quest: tfru.q42n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.name=飞龙聚合合成
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.desc=更多的龙力让聚合合成器的能力更进一步.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0A.desc=第9座基础注入器放中央，外围用1枚飞龙核心、2枚龙芯、1个普通龙块和4颗钻石。取出升级好的飞龙注入器，换下外围的一座，再把换下的放进中央。%n%n循环到8座飞龙注入器。先拿进背包检测，再摆回去。没拿到龙心的玩家现在也能造复活石了。
 
 # Quest: tfru.q43n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.name=神龙聚合合成
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.desc=神龙之力可以将聚合合成提升到前所未有的高度.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0Q.desc=中心放一座飞龙注入器，外围7座放2枚飞龙核心、1个觉醒龙块和4颗钻石。逐座升级到8座T2。%n%n这样就能做神龙能量核心、混沌核心和装备的第一档注入。做神龙电容或准备建堆时，再补到10座。
 
 # Quest: tfru.q6n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.name=神龙锭
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=普通的龙锭因注入了上古神龙的精血和巨量能量而无比强大.%n%n几乎是最强的材料, 龙研后期会用很多.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.name=第一批觉醒龙锭
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=确认已经测过龙心。把4个充能龙块一起放进聚合核心，外围5座飞龙注入器分别放龙心和4枚龙芯。每座6.4 MRF，这次会消耗龙心。%n%n4个觉醒龙块能拆成36锭。§e先留1锭给「重现龙力场」§r，剩下的再做觉醒核心和神龙注入器。仪式柱顶消耗的充能龙块要另算。
 
 # Quest: tfru.q26n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0w.name=高级物品错位器
@@ -4266,7 +4261,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1g.desc=通过龙之力, 它能控制�
 
 # Quest: tfru.q20n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.name=RF传输
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=借助龙之力, 能量将以束状无损流动.%n使用它可以传输RF, 大概是游戏中唯三输送RF的方法
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=用绑定扳手连接能量中继器和收发器。先让一端从电源收电，另一端给机器供电。通量不足时，检查每个节点的速率，不要只看电源的总功率。
 
 # Quest: tfru.q38n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2A.name=祛魔台
@@ -4286,11 +4281,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2w.desc=只需一点能量, 龙力便�
 
 # Quest: tfru.q40n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.name=充能龙块
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.desc=结合了巨大能量的龙力似乎即将爆发.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.desc=充能器每块用100 MRF。想一次做两块，可以把2个普通龙块一起放进聚合核心，4座基础注入器各放1份红石粉。每座175 MRF，整批700 MRF。电不够时还是用充能器划算。
 
 # Quest: tfru.q16n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3g.name=飞龙RF容器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3g.desc=由龙之力维持的巨型电容, 可存储许多RF%n%n可通过升级调整器进一步提升RF容量
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3g.desc=在飞龙聚合中把飞龙核心做成随身电容。充满电，潜行右键切换供电范围，检查装备是否在回电。%n%n飞龙电容不能用注入钥匙。先把它升级为神龙电容，再选受流或分配。
 
 # Quest: tfru.q35n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.name=怪物磨床
@@ -4298,15 +4293,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.desc=强悍的龙力不会赐予那�
 
 # Quest: tfru.q19n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.name=极速RF传输
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=借助神龙之力, 能量将以束状高速、无损的流动.%n使用它可以高速传输RF.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=高级能量收发器单次最多接收10 MRF。反应堆稳定器每刻只向背面送电一次，一座收发器接不下稳态的25 MRF/t。%n%n想把电送进大型储能核心？把能量阀门夹在稳定器和输入模式的能量塔之间，不要再串收发器。
 
 # Quest: tfru.q17n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4Q.name=能量核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4Q.desc=巨量龙力的相互作用可以维持一个巨型RF存储器.%n%n使用能量核心和巨量红石/龙块/觉醒龙块(8级), 可以建造巨大的RF电池%n%n使用能量塔来充入/导出电量
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4Q.desc=能量核心是储存RF的多方块。能量塔上方或下方只放一块玻璃，绑定储能核心。两座塔一座调为输入，另一座调为输出。先试着把电存进去，再拿出来。%n%n可以让神龙反应堆的输出阀直接接输入塔。储能充满后不再收电，记得另留启动和稳场电源。
 
 # Quest: tfru.q37n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.name=充能器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.desc=使用龙力可将能量高速而稳定的注入物品中.%n%n可以给装备充电或者给龙块充能变成充能龙块, 1MRF/个
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4g.desc=除了给装备充电，还能把普通龙块充成充能龙块。每块需要100 MRF，龙块最多接收10 MRF/t。准备4块给祭坛，另备4块给首批觉醒。
 
 # Quest: tfru.q33n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.name=粒子生成器
@@ -4314,7 +4309,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4w.desc=可以生成各种粒子, 同�
 
 # Quest: tfru.q21n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=精准控制RF流速
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.desc=借助龙之力, 能量的流动可以被极为精确的控制.%n控制RF流速, 可精确到1RF/t, 上限2147483647RF/t%n%n支持使用opencomputer控制, 部分函数: %nsetSignalHighFlow(int): 设置红石信号最高的流速%nsetSignalLowFlow(int): 设置无红石信号的流速
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.desc=用能量阀门分别控制稳场输入和稳定器输出。红石信号为0和15时各设一个RF/t，中间按强度插值。先在储能设备间试好方向和断电时的流量。%n%n满装新堆激活后，四个输出阀各调到25,000,000 RF/t。稳场输入先试570,000 RF/t，场强应趋近40%%，约剩99.4 MRF/t可用。§e这不是启动功率，也不是固定保底值。§r燃料转化、温度和负载变化后要按「场输入率」调整。%n%nOC可以用setSignalLowFlow和setSignalHighFlow设置两端流量。输出要能随时关断，稳场线不能跟着一起断。
 
 # Quest: tfru.q36n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5Q.name=绑定扳手
@@ -4333,20 +4328,20 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.name=精准控制流体流动
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6A.desc=龙之力和科技的结合, 可控制液体流动%n控制流体流动, 可精确到1L/t(1mB/t), 上限2147483647L/t
 
 # Quest: tfru.q4n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.name=混沌芯片
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.desc=借神龙之力与巨量能量压制的混沌之力被注入芯片, 翻涌的黑浪似乎要挣脱开来溢向四周.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.name=混沌核心
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7Q.desc=§e先测一片，别急着把碎片全加工了！§r在「先测量，再分配」里，真空结构干涉仪能把原片完整还给你。%n%n中心放1片混沌碎片，外围放4枚觉醒核心和4锭觉醒龙锭。8座T2注入器各需128 MRF。前两枚核心留给现实场发生器，第三枚才用来分相。
 
 # Quest: tfru.q44n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.name=混沌聚合合成
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.desc=只有疯子和最强大的训龙师敢使用混沌能量合成那些最强大和最危险的物品.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7g.desc=把T2注入器放中央，用6座T2注入器，分别放1张分相片、1个龙蛋和4颗钻石。龙蛋也能用充能龙块在T2聚合中合成。%n%n8座T3够升级装备，反应堆稳定器要同时放10件外围料。§e本项检测10座T3。§r先备足10张分相片，别把稳定器的4张也用掉。
 
 # Quest: tfru.q13n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.name=神龙能量核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=通过神龙之力, 它能控制巨量RF使其不会四溢.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8g.desc=聚合核心中放入觉醒核心，外围用4枚飞龙能量核心和4锭觉醒龙锭。这一枚是装备和反应堆要用的零件，不是大型储能球的主方块。
 
 # Quest: tfru.q14n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.name=神龙RF容器
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.desc=由神龙之力维持的巨型电容, 可存储大量RF%n%n可通过升级调整器进一步提升RF容量
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8w.desc=用10座神龙注入器把飞龙电容升级为神龙电容。潜行右键切换给哪些槽位供电。%n%n「原甲定场」的注入钥匙也能用于这只电容。受流提高充入速度，分配解锁优先级和保留电量设置。两条都升级，才会提高整件的注入等级。
 
 # Quest: tfru.q27n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACxQ.name=错位宝石
@@ -4357,16 +4352,16 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACxg.name=龙之指南书
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACxg.desc=这是一个包含了许多信息的石板, 一些任务书没讲清楚的地方可以试着到这里来看看.
 
 # Quest: tfru.q1n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.name=基础龙力核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.desc=最基本的龙力核心, 稀薄的龙力围绕在周围, 这将是你踏上龙之进化之路的第一步.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.name=基础龙芯
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACxw.desc=一颗GT3660v3处理器配上钻石晶体电路、4锭龙锭和钌、铑、钯的小板，工作台一次做2枚龙芯。普通组装机可以一次做8枚。%n%n先交验8枚，再继续生产。单是聚合核心和第一批9座注入器就要10枚。
 
 # Quest: tfru.q2n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.name=飞龙核心
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.desc=强力龙芯片, 紫色的龙力萦绕在它周围, 几乎覆盖了芯片本身.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyA.desc=把下界之星放在聚合核心里。8座基础注入器各放一件：4枚龙芯、4锭普通龙锭。先做两枚飞龙核心。%n%n有了8座飞龙注入器，再把外围的4锭龙锭换成4块龙块。同样只用一颗星，一次能做4枚飞龙核心。
 
 # Quest: tfru.q3n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.name=觉醒
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=注入了神龙之力的究极龙芯片, 橙色的光芒闪耀, 使人无法直视.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.name=觉醒核心
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACyQ.desc=中心放1锭觉醒龙锭，外围放4枚飞龙核心和4锭普通龙锭，用8座飞龙注入器合成。%n%n「量子时代」的零点场稳定器也要用它。想节省下界之星，回头看「飞龙核心」的批量配方。
 
 # Quest: tfru.q30n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACyg.name=错位宝石容器
@@ -4390,47 +4385,63 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.desc=借三界之力强化的黑曜�
 
 # Quest: tfru.q41n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.name=聚合合成
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=能量与龙力相融合, 可以制造特殊的物品%n使用10个聚合合成器, 5个一组放在聚合核心两旁一定距离的位置, 面对聚合核心, 给注入器充电, 在聚合核心中按开始键或通入红石信号即可启动反应%n%n跟1.12.2的用法几乎相同, 不会用的话请查阅mc百科
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=做1个聚合核心和9座基础注入器。先摆8座，分到核心两侧，间隔几格，正面朝向核心。第9座留在手里，下一步放到中央升级。%n%n核心里放中心料，外围每件材料单占一座，没用的座清空。给所有放了东西的注入器接RF，在核心点开始。§e配方标的能量按每座计算。§r高档座能跑低档配方。
 
 # Quest: tfru.q609n
-betterquesting.quest.E_25bJdeU9i35z6bj81sRw.name=
-betterquesting.quest.E_25bJdeU9i35z6bj81sRw.desc=
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.name=没有龙心也能复生
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.desc=把1个§e普通龙块§r放进聚合核心，8座飞龙注入器分别放2枚飞龙核心、2枚龙芯和4颗末影珍珠。每座4.096 MRF，取出复活石。%n%n这一步不需要龙蛋、龙心或觉醒金属。再给祭坛准备4个充能龙块、4个钻石块、12块竖纹石英柱、4块黑曜石和4块萤石。出发前记得带上空白复生记录片。
 
 # Quest: tfru.q612n
-betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.name=
-betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.desc=
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.name=先测龙心
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.desc=击败末影龙或复生的上古末影龙后，别往悬浮的龙心旁丢龙芯，等它变成可拾取的物品。没拿到？看「没有龙心也能复生」。%n%n用「亚原子观测」解锁的亚量子干涉仪。放入龙之心、普通龙锭、1张刻金箔和1个高能量子控制元件，得到4份龙力限制场响应记录。§e龙心和龙锭都能拿回来。§r%n%n交1份给「强力物质生产」研究，留1份给复生观测，现在可以用这颗心觉醒龙块了。
 
 # Quest: tfru.q610n
-betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.name=
-betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.name=把仪式记下来
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=在普通组装机中用1张刻金箔、2张镜银箔和1个高能量子控制元件制作空白复生记录片，8,192 EU/t，600刻。%n%n§e让右键复活石的那个人把记录片放在自己背包里。§r不要装进祭坛。上古末影龙成功出现时，一张空白片会原位变成拓片。忘带了也能召龙，只是得下次再记。
 
 # Quest: tfru.q611n
-betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.name=
-betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.desc=
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.name=上古末影龙的祭坛
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.desc=到末地，找一块X和Z都在−100到100之间的平地。复活石放中央，同层四边紧贴黑曜石，四角放萤石。%n%n§e以复活石为原点，从同一高度往上搭：§r%n向东南西北各走4格，每处竖放2块石英柱，顶上放充能龙块。%n四个斜角各沿X、Z走3格，每处竖放1块石英柱，顶上放钻石块。%n%n带好空白片，右键复活石一次就退开。再点会中断仪式。成功时复活石和柱顶会爆炸消失，检查背包里的复生拓片。打倒上古末影龙再收龙心。
 
 # Quest: tfru.q614n
-betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.name=
-betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.desc=
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.name=出发前选一把武器
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.desc=把飞龙弓或剑升级到神龙级，任选一把充好电。再备齐神龙四甲，就能去挑战混沌守卫。%n%n选弓的话，射击前先看单发耗电，调高箭速会迅速增加开销。注入钥匙能强化弓，不必先做混沌注入；剑可以完成战备检测，目前还不能用钥匙升级。
 
 # Quest: tfru.q616n
-betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.name=
-betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.desc=
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.name=先测量，再分配
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.desc=用真空结构干涉仪读取1片完整的混沌碎片和龙力自洽场记录，消耗1份零点晶格和1份真空样本，得到4份混沌规则扰动记录。§e碎片和自洽场记录不消耗。§r%n%n交1份给「科魔统一理论」，另外保留母版。现实场发生器和混沌触点都要读它。别把研究需要的另2份晶格用掉。
 
 # Quest: tfru.q615n
-betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.name=
-betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.desc=
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.name=首岛的五片混沌
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.desc=一颗完整的岛心能掉5片混沌碎片。任务只看1片，不收走。§e先用一片测量，拿回原片再分。§r还做不出零点晶格就先存好。%n%n前两片各做1枚混沌核心，分别给规则编译器和无尽物质核心的现实场发生器。%n第三片做核心再切成16张分相片。%n最后两片原样留给反应堆核心。%n%n只走无尽锭主线，前两片就够了。
 
 # Quest: tfru.q618n
-betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.name=
-betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.desc=
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.name=停堆，再取料
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.desc=场还在耗电时不要拆线。等反应堆完全离线，空手点取出槽，先拿回剩余燃料，再取混沌片段。检测任意规格的片段。%n%n§e只算实际转化量。§r每转化16、144、1,296单位，分别相当于一粒、一锭、一块觉醒金属，对应微小、小、大三档片段。每9个合上一级，9个大片段才合成1片完整碎片。%n%n燃料和已转化部分共用8块容量。一次满装不够合一片，分几次回收即可，不必冒险烧干。
 
 # Quest: tfru.q613n
-betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.name=
-betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.desc=
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.name=重现龙力场
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.desc=把复生拓片、龙力限制场响应记录和觉醒龙锭一起放进亚量子干涉仪。只消耗1张刻金箔，得到4份龙力自洽场记录。交1份研究「零点物质生成」，另留母版。%n%n真空结构干涉仪可以反复读取母版。每批用2个充能龙块、2枚龙芯和1份真空样本，制成2个觉醒龙块。从此不用为每批金属再去打龙。
 
 # Quest: tfru.q617n
-betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.name=
-betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.name=一分为十六
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=取第三枚混沌核心放在中央，外围8座T2注入器分别放4锭觉醒龙锭和4颗钻石。取出16张混沌分相片。%n%n10张升级注入器，4张装配反应堆稳定器，最后2张可以做10个混沌触点。分相片不是燃料转化出的片段，不能拼回混沌碎片。
+
+# Quest: tfru.q619n
+betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.name=原甲定场
+betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.desc=亚量子干涉仪读取龙力自洽场记录，用刻金箔、龙芯和普通龙锭各1制作注入钥匙。对空右键换属性，潜行时反向切换。本项只检测钥匙。%n%n试试给神龙胸甲加护盾：胸甲放中央，6座T2分别放护盾钥匙、1枚觉醒核心、2锭觉醒龙锭和2锭普通龙锭。每座25.6 MRF，钥匙留在原座。换成回稳再做一次，整件才达到神龙档。%n%n四甲可选护盾和回稳，弓选箭势和弦速，神龙电容选受流和分配。升级保留原装备的电量和附魔。
+
+# Quest: tfru.q620n
+betterquesting.quest.wrE5MYEmTYO42PAE6wQt9g.name=守卫归来
+betterquesting.quest.wrE5MYEmTYO42PAE6wQt9g.desc=在真空结构干涉仪用混沌规则扰动记录作模板。1张分相片、5锭普通龙锭和1份真空样本能做5个混沌触点。有反应堆时也能用小片段或大片段分别做1个或9个。%n%n先取出触点完成检测。按NEI把已经定场的装备放回核心，选同一属性的钥匙，8座T3各充102.4 MRF。每条属性升到混沌要消耗1个触点，不用造新装备。
+
+# Quest: tfru.q621n
+betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.name=第一条自持规则
+betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.desc=先让「第一块无尽锭」验过原锭。把已有混沌属性的装备放中央，钥匙仍选那条属性。外围还要无尽锭、规则模块、神龙能量核心、零点晶格、2锭觉醒龙锭和1锭普通龙锭。8座T3每座409.6 MRF。%n%n护盾、箭势、受流用致密化模块；回稳、弦速、分配用等价置换模块。§e任意一条属性达到无尽即可。§r拿出装备，看词条而不是电量。
+
+# Quest: tfru.q622n
+betterquesting.quest.JM5Z-wScRUeCUDcmzox6tw.name=神龙毕业
+betterquesting.quest.JM5Z-wScRUeCUDcmzox6tw.desc=让四件神龙护甲的护盾和回稳、神龙弓的箭势和弦速§e全部达到无尽§r。四个部位加一把弓，共10条属性，需要10个混沌触点、10枚无尽锭和两种规则模块各5个。%n%n把这五件装备一起带在身上检测，不收走。电容是选修，剑和权杖目前没有对应的注入配方。完成这项挑战不影响无尽锭主线。
 
 
 ### Quests in multiple quest lines ###
@@ -4505,7 +4516,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYg.desc=你欧气无力, 肝度不精, 
 
 # Quest: tfr.quest106.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAag.name=燃烧吧!~~
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAag.desc=燃烧室！你获取HU(热能)最直接的方法. 格雷科技的许多机器都需要HU, 它们将一直陪伴你到电力时代中后期. 燃烧室从顶部输出热量(HU), 从其他面被动接受燃料, 要停止加热时, 需将燃烧室正面堵住, 并且§c需要等待当前燃料燃烧完毕§r. %n%n燃烧室分为固体, 液体, 气体三种. %n%n固体燃烧室使用固体燃料, 所有可以用在熔炉中的燃料(除了桶装燃料)都可以塞进固体燃烧室中充当燃料. 可以使用料斗从侧面自动添加燃料, 从底面自动取出灰烬. 当正面堵住时, 燃烧§c持续到当前物品烧完§r. 这使得该种燃烧室关火延迟很高(除非使用1/72粉等热值很低的物品), 适合用于需要长期加热并且容错率高的设备, 比如大型坩埚或锅炉.%n%n液体/气体燃烧室, 相对安全的燃烧室, 使用可燃液体或气体(描述中带有§cBurning: §rn §eGU/L§r的). 堵住正面时会燃烧完1L当前燃料, 这使得它的关火延迟很低, 适合用于坩埚. %n%n注：根据找到的油的不同, 也可以决定使用液体还是气体燃烧室. 越重的油产气越少, 产油和固体产物越多. %n%n只推荐前期使用固体燃烧室。使用活动扳手可以调整液体，气体，流化床燃烧室和热交换的节流阀，最低可限制到原功率的12.5%
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAag.desc=燃烧室！你获取HU(热能)最直接的方法. 格雷科技的许多机器都需要HU, 它们将一直陪伴你到电力时代中后期. 燃烧室从顶部输出热量(HU), 从其他面被动接受燃料, 要停止加热时, 需将燃烧室正面堵住, 并且§c需要等待当前燃料燃烧完毕§r. %n%n燃烧室分为固体, 液体, 气体三种. %n%n固体燃烧室使用固体燃料, 所有可以用在熔炉中的燃料(除了桶装燃料)都可以塞进固体燃烧室中充当燃料. 可以使用料斗从侧面自动添加燃料, 从底面自动取出灰烬. 当正面堵住时, 燃烧§c持续到当前物品烧完§r. 这使得该种燃烧室关火延迟很高(除非使用1/72粉等热值很低的物品), 适合用于需要长期加热并且容错率高的设备, 比如大型坩埚或锅炉.%n%n液体/气体燃烧室, 相对安全的燃烧室, 使用可燃液体或气体(描述中带有§cBurning: §rn §eGU/L§r的). 堵住正面时会燃烧完1L当前燃料, 这使得它的关火延迟很低, 适合用于坩埚. %n%n注：根据找到的油的不同, 也可以决定使用液体还是气体燃烧室. 越重的油产气越少, 产油和固体产物越多. %n%n只推荐前期使用固体燃烧室。使用活动扳手可以调整液体，气体，流化床燃烧室和热交换的节流阀，最低可限制到原功率的12.5%%
 
 # Quest: tfr.quest107.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAaw.name=红蓝力量
@@ -4545,7 +4556,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.desc=火箭能到达的范围是有�
 
 # Quest: tfr.quest390.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=神龙装甲
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=一套超级装甲, 拥有超高级别的立体机动功能, 可以达到普通飞行的6倍速度, 消耗RF以承受几乎极高强度的打击. 
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=先把飞龙四件套放在背包里完成上一项检测，再分别升级为神龙头盔、胸甲、护腿和靴子。四个部位都要有，充过电或做过注入也能检测。%n%n出发前给每件护甲充电，等护盾回满。想多留一点余量，先看「原甲定场」。不做注入也能挑战守卫。
 
 # Quest: tfru.q74n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjA.name=简便RU源
@@ -4565,11 +4576,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.desc=存储单件5000个物品, 这�
 
 # Quest: tfru.q11n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.name=神龙反应堆
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.desc=由巨量能量和混沌之力构建的它能完美的压制龙的暴虐.%n%n神龙之力在其中碰撞, 咆哮, 嘶喊, 湮灭, 释放出无穷的能量.%n投入许多能量产出许多能量的反应堆, 发电量可达1MRF/t以上.%n较难控制, 推荐观看教程或单人测试后再实战应用%n燃料是神龙粒/锭/块, 生成物是混沌碎片%n%n支持使用opencomputer控制, 传感器需要贴在反应堆稳定器上
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.desc=在远离基地的地方搭堆。四座稳定器两两相对，正面朝向堆芯，背面分别接能量阀门。反应堆能量喷射器接独立电源，别接成聚合注入器。装觉醒龙粒、锭或块，至少1锭当量，满装8块。%n%n§e先关输出，充电、激活，再逐步开阀。§r满装新堆把核心场强维持在30%%～50%%，四路各取25 MRF/t，合计约100 MRF/t。发电前的能量饱和度约50%%，别把它当成场强。稳场回供从发电量里扣，调法见「精准控制RF流速」。%n%n空载时饱和度回满，发电降至0。场强低于30%%进入超载，燃耗和场耗同时上升。500 MRF/t是场强低至约2%%时的理论极限，不是运行目标。§c此时哪怕只断供1刻，也可能失场炸堆！§r%n%n先做好低场和过热保护：切断输出，保留稳场供电，离线后再取料。OC适配器贴在稳定器上可以读取getReactorInfo。
 
 # Quest: tfr.quest519.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=混沌领主
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=(目前不在世界生成, 制作中)
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=混沌守卫
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=在末地，混沌岛按间隔10,000格的网格生成，原点除外。可以先往X为10,000、Z为0的方向侦察。提前标记返程点，带好备用电源。%n%n先破坏给守卫回血的水晶，留意它会让水晶复活。§e本项检测击杀，出发前确认神龙四甲和武器都已验过。§r%n%n击败守卫才能开采岛心的混沌晶体。§c挖开会触发内爆，捡起碎片立即撤离！§r
 
 # Quest: tfr.quest522.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACCg.name=核心终端

@@ -439,7 +439,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACpQ.desc=Go to the Nether to look for An
 betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.name=
 betterquesting.quest.BjiAoZ1bS0eo_G5S2e_Jag.desc=
 
-# Quest: New Quest
+# Quest: tfru.q460n
 betterquesting.quest.CB5C6iOOS-yaFv0Dmprntw.name=
 betterquesting.quest.CB5C6iOOS-yaFv0Dmprntw.desc=
 
@@ -538,7 +538,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIw.desc=Обжиговая печь м�
 
 # Quest: tfr.quest36.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJA.name=Быстрее!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJA.desc=No Description
 
 # Quest: tfr.quest39.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJw.name=В "c" лучше турбины
@@ -652,7 +652,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABiA.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABiQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABiQ.desc=
 
-# Quest: New Quest
+# Quest: tfru.q557n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABig.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABig.desc=
 
@@ -716,10 +716,6 @@ betterquesting.quest.Bs7UGsj5QAaEACRfu0d02A.desc=
 betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.name=
 betterquesting.quest.EVncSYcoUvCCRPg0Y7j-iQ.desc=
 
-# Quest: tfru.q506n
-betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.name=
-betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.desc=
-
 # Quest: tfru.q314n
 betterquesting.quest.HaeZPnjrQ6e4eSGDQAzFdQ.name=
 betterquesting.quest.HaeZPnjrQ6e4eSGDQAzFdQ.desc=
@@ -764,7 +760,7 @@ betterquesting.quest.Vse2l9bZWX6OYXrLF-1dAQ.desc=
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.name=
 betterquesting.quest.XqyuwBIgSZO-KFmlBt9qUA.desc=
 
-# Quest: New Quest
+# Quest: tfru.q527n
 betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.name=
 betterquesting.quest.ZAWn9-81TdiS7dSkATNIYg.desc=
 
@@ -800,7 +796,7 @@ betterquesting.quest.kQpKLyHMWOuZeSxDe5zjMQ.desc=
 betterquesting.quest.pNiFZd61UpKjjmEftQwyww.name=
 betterquesting.quest.pNiFZd61UpKjjmEftQwyww.desc=
 
-# Quest: New Quest
+# Quest: tfru.q526n
 betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.name=
 betterquesting.quest.pWkK7oCvTVe6EV-WvruV2A.desc=
 
@@ -936,7 +932,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKw.desc=Сварка металлов, 
 
 # Quest: tfr.quest55.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAANw.name=Соединительный кабель
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAANw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAANw.desc=Нет Description
 
 # Quest: tfr.quest57.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAOQ.name=Опасный химический эксперимент
@@ -1000,19 +996,19 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABCw.desc=Низкоуровневая э
 
 # Quest: tfr.quest568.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACOA.name=Микродвигатель (LV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACOA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACOA.desc=No Description
 
 # Quest: tfr.quest569.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACOQ.name=Взять вещи
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACOQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACOQ.desc=No Description
 
 # Quest: tfr.quest570.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACOg.name=Бум!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACOg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACOg.desc=No Description
 
 # Quest: tfr.quest574.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACPg.name=Силовой поршень (LV)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACPg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACPg.desc=No Description
 
 # Quest: tfr.quest576.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQA.name=Холодильник со льдом
@@ -1020,7 +1016,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACQA.desc=Заморозить что-т�
 
 # Quest: tfr.quest577.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQQ.name=Передача.
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACQQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACQQ.desc=No Description
 
 # Quest: tfr.quest578.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACQg.name=Электроблендер (LV)
@@ -1044,7 +1040,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACRw.desc=Материал, исполь�
 
 # Quest: tfr.quest584.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.name=Более сжатый фильтр
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACSA.desc=No Description
 
 # Quest: tfr.quest585.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACSQ.name=Автоматический синтез
@@ -1090,7 +1086,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADNg.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADNw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADNw.desc=
 
-# Quest: New Quest
+# Quest: tfru.q558n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADOA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADOA.desc=
 
@@ -1118,7 +1114,7 @@ betterquesting.quest.FxJEWODJSHaLqSyXYhj-qw.desc=
 betterquesting.quest.H5JZmUBiTHShvne-FAc2zw.name=
 betterquesting.quest.H5JZmUBiTHShvne-FAc2zw.desc=
 
-# Quest: New Quest
+# Quest: tfru.q559n
 betterquesting.quest.KPUC9K--RJ6m4XXAY_8oTw.name=
 betterquesting.quest.KPUC9K--RJ6m4XXAY_8oTw.desc=
 
@@ -1173,10 +1169,6 @@ betterquesting.quest.q-ciLTrGScO7ESytMQub2g.desc=
 # Quest: tfru.q246n
 betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.name=
 betterquesting.quest.r3YHZN7ITya3xcGsPBcghQ.desc=
-
-# Quest: tfru.q509n
-betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.name=
-betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.desc=
 
 
 ## Quest Line: tfru.l0n
@@ -1251,10 +1243,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADkA.desc=
 betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.name=
 betterquesting.quest.Y9Udo48MVc-ZOGk5wNGQXA.desc=
 
-# Quest: tfru.q200n
-betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.name=
-betterquesting.quest.Y_-MFufxRaG0G7MaVU8lbg.desc=
-
 # Quest: tfru.q398n
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.name=
 betterquesting.quest.bPqCnZU3Ri2hVPVT7cNgdg.desc=
@@ -1268,14 +1256,6 @@ betterquesting.quest.nN4SfgHwXaqD8z_-sOczNg.desc=
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.name=
 betterquesting.questline.EX0I3UlgQPavv4RW0lhnvw.desc=
 
-# Quest: tfru.q441n
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=
-betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=
-
-# Quest: tfru.q482n
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=
-betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=
-
 # Quest: tfru.q333n
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.name=
 betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=
@@ -1283,10 +1263,6 @@ betterquesting.quest.2YljUcoeTqqIjGXCRqkCAA.desc=
 # Quest: tfru.q448n
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.name=
 betterquesting.quest.62mqaSWZQZWzpl8a82my5g.desc=
-
-# Quest: tfru.q484n
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=
-betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=
 
 # Quest: tfru.q332n
 betterquesting.quest.7h4r4rVFS_m8cth130qScQ.name=
@@ -1296,7 +1272,7 @@ betterquesting.quest.7h4r4rVFS_m8cth130qScQ.desc=
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.name=
 betterquesting.quest.8tN11NKPSlu0SVHKuJsoJg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q590n
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.name=
 betterquesting.quest.9CS6lWGyS3-1tMao8qMIpw.desc=
 
@@ -1312,21 +1288,13 @@ betterquesting.quest.CJYDoHrST_SFxlmL_Jpsfg.desc=
 betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.name=
 betterquesting.quest.E_kqGWnFVeWZ7O8z4BPw9A.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q585n
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.name=
 betterquesting.quest.EyH4aIARTpGquIhw34uFng.desc=
 
-# Quest: tfru.q518n
-betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.name=
-betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.desc=
-
-# Quest: tfru.q
+# Quest: tfru.q593n
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.name=
 betterquesting.quest.GjtLv8ErQ36sfNbPF2dZww.desc=
-
-# Quest: tfru.q487n
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=
-betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=
 
 # Quest: tfru.q410n
 betterquesting.quest.I4IoZjNlSPWjCIamnedUDA.name=
@@ -1344,13 +1312,9 @@ betterquesting.quest.L2RFoYS9VneHgM3ztEdQ6Q.desc=
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.name=
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q592n
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.name=
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.desc=
-
-# Quest: tfru.q486n
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=
-betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=
 
 # Quest: tfru.q411n
 betterquesting.quest.RzKGx5J_RDyElklmbg1JlQ.name=
@@ -1368,15 +1332,15 @@ betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=
 betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.name=
 betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q587n
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.name=
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q589n
 betterquesting.quest.VnRXXgkKSk-ianG__nL6sg.name=
 betterquesting.quest.VnRXXgkKSk-ianG__nL6sg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q583n
 betterquesting.quest.Y0MiWgyUQMCrRkAC098dng.name=
 betterquesting.quest.Y0MiWgyUQMCrRkAC098dng.desc=
 
@@ -1392,7 +1356,7 @@ betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.name=
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q591n
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.name=
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.desc=
 
@@ -1404,17 +1368,17 @@ betterquesting.quest.aCFjMz8AVquw8naIQzdcGA.desc=
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.name=
 betterquesting.quest.auY6DKmlRICadhnQNPdUng.desc=
 
+# Quest: tfru.q550n
+betterquesting.quest.c05EEltHTM2kPCD6csxRhg.name=
+betterquesting.quest.c05EEltHTM2kPCD6csxRhg.desc=
+
 # Quest: tfru.q414n
 betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.name=
 betterquesting.quest.c4Rs1O9fSY6YI7s2uj7PiA.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q588n
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.name=
 betterquesting.quest.eEbLyX18TdumnavbJHnJQQ.desc=
-
-# Quest: tfru.q517n
-betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.name=
-betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.desc=
 
 # Quest: tfru.q340n
 betterquesting.quest.ewBwp_KjSle20Lt94olfVw.name=
@@ -1436,15 +1400,19 @@ betterquesting.quest.hgViNXmPSYyBCfO1ThNHhA.desc=
 betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.name=
 betterquesting.quest.iY8hQOF7Stq827AA3-K4hQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q525n
+betterquesting.quest.k1NpQR_CTHW4segVh0Uh8Q.name=
+betterquesting.quest.k1NpQR_CTHW4segVh0Uh8Q.desc=
+
+# Quest: tfru.q584n
 betterquesting.quest.kLatqVh5TxiY15gtEdg8Eg.name=
 betterquesting.quest.kLatqVh5TxiY15gtEdg8Eg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q580n
 betterquesting.quest.m0-PRVUsSzmSAcWgnFX6Vw.name=
 betterquesting.quest.m0-PRVUsSzmSAcWgnFX6Vw.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q586n
 betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.name=
 betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.desc=
 
@@ -1452,15 +1420,19 @@ betterquesting.quest.ms0EUA9yQCyNKdR6mycovA.desc=
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.name=
 betterquesting.quest.owk0DJmEQfirLX2WGGCwWw.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q582n
 betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.name=
 betterquesting.quest.rUDW4ukQSmKYDp22nF6SvA.desc=
+
+# Quest: tfru.q542n
+betterquesting.quest.sN2U4rIoRBWlGzIa1CtF9A.name=
+betterquesting.quest.sN2U4rIoRBWlGzIa1CtF9A.desc=
 
 # Quest: tfru.q378n
 betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.name=
 betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q581n
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.name=
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.desc=
 
@@ -1471,18 +1443,6 @@ betterquesting.quest.uWhtihJzXCyUB4Jb8v0loQ.desc=
 # Quest: tfru.q420n
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.name=
 betterquesting.quest.vq9mTtQeQMmr3CTTYhAC-Q.desc=
-
-# Quest: tfru.q485n
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=
-betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=
-
-# Quest: tfru.q488n
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=
-betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=
-
-# Quest: tfru.q442n
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=
-betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=
 
 
 ## Quest Line: tfru.l5n
@@ -1527,15 +1487,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACmw.desc=No Description
 
 # Quest: tfr.quest668.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.name=Массовое копирование
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACnA.desc=No Description
 
 # Quest: tfr.quest670.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.name=Массовое производство материи
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACng.desc=No Description
 
 # Quest: tfru.q428n
 betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.name=
 betterquesting.quest.AqCUvcjmR_2LU02DsTNiCg.desc=
+
+# Quest: tfru.q602n
+betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.name=
+betterquesting.quest.CFr6FgcMVwuE23kwIDMK8A.desc=
+
+# Quest: tfru.q603n
+betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.name=
+betterquesting.quest.Cli_MprEXbuceKAwhkKZdA.desc=
 
 # Quest: tfru.q432n
 betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.name=
@@ -1544,6 +1512,10 @@ betterquesting.quest.DxlYXlMlSdKVPTfdbc-d2w.desc=
 # Quest: tfru.q433n
 betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.name=
 betterquesting.quest.ETBTDURsQZmLMJ7PTWynRA.desc=
+
+# Quest: tfru.q605n
+betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.name=
+betterquesting.quest.GXVMZ9tcWP-3UzUOixH4AA.desc=
 
 # Quest: tfru.q383n
 betterquesting.quest.Gerl1YZaQNOgBUaoKTXizw.name=
@@ -1556,6 +1528,10 @@ betterquesting.quest.GzYmF_lITAW1SXwheYXisA.desc=
 # Quest: tfru.q381n
 betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.name=
 betterquesting.quest.IwKyfiWuRrON_yzOhLqabw.desc=
+
+# Quest: tfru.q607n
+betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.name=
+betterquesting.quest.J4WlvuLBUVeU2-D8uKGfMA.desc=
 
 # Quest: tfru.q379n
 betterquesting.quest.KbN4O0KPS36OTRM0apAOLA.name=
@@ -1573,17 +1549,13 @@ betterquesting.quest.RHGP_K0NRCCcFQSRxD-ZQg.desc=
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.name=
 betterquesting.quest.SA5p7vdDS3qY4CtnmiAsLw.desc=
 
-# Quest: tfru.q478n
-betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=
-betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
-
 # Quest: tfru.q431n
 betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.name=
 betterquesting.quest.UOWpFpnhQ3OQTABSQeeOPg.desc=
 
-# Quest: tfru.q464n
-betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=
-betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=
+# Quest: tfru.q608n
+betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.name=
+betterquesting.quest.VX5dOKGqVxGhJ_CGZWkn4g.desc=
 
 # Quest: tfru.q516n
 betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.name=
@@ -1593,9 +1565,9 @@ betterquesting.quest.W2tErH3NWieCbH5d3vLwaQ.desc=
 betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.name=
 betterquesting.quest.XCQ24D2SXX66dmYrkotDMw.desc=
 
-# Quest: tfru.q514n
-betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.name=
-betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.desc=
+# Quest: tfru.q601n
+betterquesting.quest.YKPJ0GyXXouwnL6ImC3Uww.name=
+betterquesting.quest.YKPJ0GyXXouwnL6ImC3Uww.desc=
 
 # Quest: tfru.q427n
 betterquesting.quest.YXeMplYQRB2y2975mf9nKA.name=
@@ -1605,10 +1577,6 @@ betterquesting.quest.YXeMplYQRB2y2975mf9nKA.desc=
 betterquesting.quest._8h8up4wTAS2agOGa0fUZA.name=
 betterquesting.quest._8h8up4wTAS2agOGa0fUZA.desc=
 
-# Quest: tfru.q425n
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=
-betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=
-
 # Quest: tfru.q455n
 betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.name=
 betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=
@@ -1616,10 +1584,6 @@ betterquesting.quest.fUDVzDA0RmWppWobgR2VNQ.desc=
 # Quest: tfru.q424n
 betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.name=
 betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=
-
-# Quest: tfru.q430n
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=
-betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
 
 # Quest: tfru.q422n
 betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=
@@ -1632,6 +1596,14 @@ betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.desc=
 # Quest: tfru.q436n
 betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.name=
 betterquesting.quest.kSf7lM20S_SNDOR3GrFN9g.desc=
+
+# Quest: tfru.q606n
+betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.name=
+betterquesting.quest.mKAawu9TVsGgCDt8vZXfvg.desc=
+
+# Quest: tfru.q604n
+betterquesting.quest.xEOrcruPWVyu29thZQxS2A.name=
+betterquesting.quest.xEOrcruPWVyu29thZQxS2A.desc=
 
 
 ## Quest Line: tfru.l6n
@@ -1680,7 +1652,7 @@ betterquesting.quest.1lZHM4C6QXaWd-bdgdKz1g.desc=
 betterquesting.quest.46I4Sa2nQhm0S9IpWTf0AQ.name=
 betterquesting.quest.46I4Sa2nQhm0S9IpWTf0AQ.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q579n
 betterquesting.quest.8wm5kRf3SAi4H_9YqCPt0Q.name=
 betterquesting.quest.8wm5kRf3SAi4H_9YqCPt0Q.desc=
 
@@ -2050,11 +2022,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABkQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkg.desc=
 
-# Quest: tfru.q
+# Quest: tfru.q595n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABkw.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q596n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlA.desc=
 
@@ -2062,7 +2034,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABlA.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlQ.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q597n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABlw.desc=
 
@@ -2086,11 +2058,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACZQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADCQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADCQ.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q598n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADFw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADFw.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q599n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADHg.desc=
 
@@ -2110,7 +2082,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADKw.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLA.desc=
 
-# Quest: tfru.q200n
+# Quest: tfru.q600n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADLQ.desc=
 
@@ -2221,35 +2193,35 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4g.desc=Убил несколько б�
 
 # Quest: tfr.quest483.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4w.name=Смерть ти2
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB4w.desc=No Description
 
 # Quest: tfr.quest484.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5A.name=Сильнее медведя
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5A.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5A.desc=No Description
 
 # Quest: tfr.quest485.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5Q.name=Охотник на монстров.
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5Q.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5Q.desc=Нет Description
 
 # Quest: tfr.quest486.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5g.name=Все лучше и лучше
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5g.desc=Нет Description
 
 # Quest: tfr.quest487.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.name=Настоящий восставший
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB5w.desc=No Description
 
 # Quest: tfr.quest488.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.name=Смерть на отметке т3
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6A.desc=No Description
 
 # Quest: tfr.quest489.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6Q.name=Ударим по увядшей т4
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6Q.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6Q.desc=No Description
 
 # Quest: tfr.quest490.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.name=Смерть на отметке т5
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6g.desc=No Description
 
 # Quest: tfr.quest491.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAB6w.name=Охотник на зомби т3
@@ -2329,35 +2301,31 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABzw.desc=Дополнительные п
 
 # Quest: tfr.quest512.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAA.name=Белль-грир
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAA.desc=No Description
 
 # Quest: tfr.quest513.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.name=Белль-грир боится
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAQ.desc=No Description
 
 # Quest: tfr.quest514.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAg.name=Человек на вершине пищевой цепочки
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAg.desc=No Description
 
 # Quest: tfr.quest515.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACAw.name=С одним врагом на сотню
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACAw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACAw.desc=No Description
 
 # Quest: tfr.quest516.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBA.name=тысячу
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBA.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBA.desc=No Description
 
 # Quest: tfr.quest517.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBQ.name=неподвижно
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBQ.desc=No Description
 
 # Quest: tfr.quest518.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBg.name=Достижение: мясорубка
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACBg.desc=No Description
-
-# Quest: tfr.quest519.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=Повелитель хаоса.
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=Острова Хаоса в Краю расположены с шагом 10 000 блоков. Уничтожьте кристаллы лечения, победите Стража Хаоса и добудьте кристалл в центре острова. Подберите 5 осколков и немедленно отступайте.
 
 
 ## Quest Line: tfr.line10.name
@@ -2420,8 +2388,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABEg.desc=Курица, корова, л�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.name=Животноводство: размножение
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABEw.desc=Все воспроизводимые животные, кроме цыплят, питаются двумя животными разных полов и кормят их до тех пор, пока не начнут появляться частицы в форме сердца. Эти животные потребляют 5 унций зерна во время каждого кормления, и если у обоих животных есть сердце, они будут рядом за секунды до того, как исчезнут частицы. Успешное размножение может быть подтверждено с помощью клика на правую кнопку самки, что создаст сообщение в чате "беременна". % р % н % р % н куриц % р % н % р % н использу гнезд ящик отпочковыва. Каждый день курица откладывает одно яйцо в гнездовье, и если в 5 - й части гнезда находится петух, то яйцо оплодотворяется. Оплодотворенное яйцо с намеком на "оплодотворение". После 3/4 месяцев, проведённых в гнезде, % оплодотворённых яиц вылупляются в птенцов. Обратите внимание: этот расчет основан на месяцах, а не на днях. Таким образом, месячный период инкубации в мире будет длиннее, поскольку каждый месяц будет больше дней. Самки беременеют в %n% и в % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %. Как только самка забеременеет, роды должны проходить через период беременности. Обратите внимание: этот расчет основан на месяцах, а не на днях. Таким образом, увеличение числа месяцев может привести к более продолжительной беременности. Когда время беременности заканчивается, женщина рожает. Время беременности, время взросления, количество потомков зависит от типа животных.%n
 
-# Quest: ph.empty
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.name=
+# Quest: tfr.quest298.name
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.name=No Description
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABKg.desc=В дикой природе культуры производятся случайным образом, и каждый тип культуры содержится в блоках 8x8. Это означает, что игрок должен исследовать равные расстояния, чтобы собрать каждый урожай. Дикие культуры растут только между весной и концом Лета и каждый год имеют возможность регенерировать.%n%n%n%n сем: урожа будет по крайн мер сбор урож след семен, при одновремен увеличен игрок навык JiaSe. Чем выше уровень пахотных навыков игрока, тем больше вероятность того, что у него появится второе семечко, тем больше он будет способствовать расширению фермы. Тип культуры: культивирование культур имитирует реальную жизнь и как долго они растут, прежде чем смогут собрать урожай. Но имейте в виду, что эти значения были сокращены до длины года TFC, что по умолчанию составляет 96 дней.%n%n%n%n использова: сбор урож большинств продукц бы прям игрок съел, эт дела он возобновля источник источник пищ. Для разведения животных могут использоваться следующие зерновые продукты: большие пшеничные зерна, большие рисовые зерна, черные зерна, маленькие пшеничные зерна и овсянки
 
 # Quest: tfr.quest305.name
@@ -2547,7 +2515,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACZA.desc=Торговать с эльф�
 
 # Quest: tfr.quest614.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACZg.name=Тайра сливается в магию
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACZg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACZg.desc=No Description
 
 # Quest: tfr.quest615.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACZw.name=Тейла-металл высшего класса
@@ -2770,10 +2738,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABgA.desc=Если вы взлетает�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.name=Броня двойного летающего дракона
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABhA.desc=Высококачественная броня, которая поглощает RF для выдерживания мощных ударов.
 
-# Quest: tfr.quest390.name
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=Броня дракона.
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=Сверхмощная броня с супер-высоким уровнем маневрирования может достигать шестикратной скорости обычного полёта и потребляет RF для выдерживания почти чрезвычайно мощных ударов.
-
 # Quest: tfru.q81n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjw.desc=
@@ -2786,7 +2750,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6g.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC6w.desc=
 
-# Quest: New Quest
+# Quest: tfru.q556n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7A.desc=
 
@@ -2919,7 +2883,7 @@ betterquesting.quest.pyGw6GmRS3OcksnaQkzwJA.desc=
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAA.name=Обычный день для пчеловодов
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAA.desc=О размножении и скрещивании пчел, основанных на греческих технологиях, лесоводстве, генной инженерии.
 
-# Quest: 测序
+# Quest: tfru.q567n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA9w.desc=
 
@@ -2987,15 +2951,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAuw.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABdQ.desc=
 
-# Quest: 创造变异条件
+# Quest: tfru.q561n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-A.desc=
 
-# Quest: 加速变异
+# Quest: tfru.q562n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-Q.desc=
 
-# Quest: New Quest
+# Quest: tfru.q572n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-g.desc=
 
@@ -3007,7 +2971,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC-w.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC8A.desc=
 
-# Quest: 基因时代
+# Quest: tfru.q560n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9A.desc=
 
@@ -3015,11 +2979,11 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9A.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9Q.desc=
 
-# Quest: 定向
+# Quest: tfru.q563n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9g.desc=
 
-# Quest: 训练
+# Quest: tfru.q564n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC9w.desc=
 
@@ -3035,7 +2999,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACKQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACTg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACTg.desc=
 
-# Quest: 培养
+# Quest: tfru.q565n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_A.desc=
 
@@ -3043,23 +3007,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_A.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_Q.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_Q.desc=
 
-# Quest: 人为干预
+# Quest: tfru.q570n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_g.desc=
 
-# Quest: 分析基因
+# Quest: tfru.q566n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC_w.desc=
 
-# Quest: PCR技术
+# Quest: tfru.q568n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAA.desc=
 
-# Quest: 加速测序
+# Quest: tfru.q569n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAQ.desc=
 
-# Quest: 迫不及待
+# Quest: tfru.q571n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADAg.desc=
 
@@ -3194,7 +3158,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABwA.desc=Больше места для 
 
 # Quest: tfr.quest450.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.name=Пустой ящик.
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.desc=No Description
 
 # Quest: tfr.quest451.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABww.name=Металлический ящик.
@@ -3220,9 +3184,13 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAByg.desc=Он может взаимод�
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.name=Входной накопитель
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACJw.desc=Эквивалентно управляющему ящиками, но не может взаимодействовать с логистическими трубами, сетью AE. %n%n может использовать только руки для того, чтобы помещать предметы в объединенную емкость памяти и емкости. * %n%n применимы к форме: стена, известная как xy плоскость или ZoY плоскость. %n - % применимы к максимальному диапазону (размер стены) : 50 горизонтальных направлений с обеих сторон, то есть 121 строка, и ввод помещается посередине. Седьмая строка вертикальной линии, включая входную панель. Максимальная форма — 121 x, 7 x 1 (длина x, ширина x).  equal   equal  0 %n7  equal   equal  метод вычисления и происхождение: от Пола до 7 граней, максимальная дальность взаимодействия руки (Стив) по прямой линии (очеловечивание!) За семь. * %n-n-n Пол: в пределах от 1 до 7 блоков (от 1 до 7), находящихся перед входом, есть квадраты (от 1 до 7). Кроме того, необходимо расширить Пол на 50 граней (если он будет покрыт всей стеной с максимальной площадью). % % всей памяти и ведра хранения должны быть последовательными и не прикрытыми, т.е. без блоков на пути (очеловечивания!). . Когда %n-n-n наносит удар справа с пустыми руками, то все максимальное количество предметов (3 x - 9, не включая скоростную колонку) помещается в «стену». %n - % - n-накопитель не может быть автоматизирован через трубопровод
 
-# Quest: New Quest
+# Quest: tfru.q555n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADjg.desc=
+
+# Quest: tfru.q544n
+betterquesting.quest.HpaTd5KuS8y1QDRZ4Zh2TA.name=
+betterquesting.quest.HpaTd5KuS8y1QDRZ4Zh2TA.desc=
 
 # Quest: tfru.q519n
 betterquesting.quest.XUEuwq8ZV0-c0PkJMsQbgQ.name=
@@ -3292,6 +3260,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADiQ.desc=
 # Quest: tfru.q253n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADig.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADig.desc=
+
+# Quest: tfru.q543n
+betterquesting.quest.BaTYlUh7SwC6d8W5MPPzMw.name=
+betterquesting.quest.BaTYlUh7SwC6d8W5MPPzMw.desc=
 
 # Quest: tfru.q279n
 betterquesting.quest.CqGz7lUlSG2o3LcaOJxJQA.name=
@@ -3401,6 +3373,10 @@ betterquesting.quest.mqeLOqJrQxy7jn_wySs-yQ.desc=
 betterquesting.quest.nBpmxOG8TpegKakeI-Q9jg.name=
 betterquesting.quest.nBpmxOG8TpegKakeI-Q9jg.desc=
 
+# Quest: tfru.q541n
+betterquesting.quest.qYIz7TifQUiSjhiFowUQiA.name=
+betterquesting.quest.qYIz7TifQUiSjhiFowUQiA.desc=
+
 # Quest: tfru.q276n
 betterquesting.quest.qbxxuaAUQBy10Duu1cK3Kg.name=
 betterquesting.quest.qbxxuaAUQBy10Duu1cK3Kg.desc=
@@ -3413,7 +3389,7 @@ betterquesting.quest.tj2RHEyLSWOVXSk7eYHuYg.desc=
 betterquesting.quest.v3vN1Lh8TMquvwf3QzpfBg.name=
 betterquesting.quest.v3vN1Lh8TMquvwf3QzpfBg.desc=
 
-# Quest: New Quest
+# Quest: tfru.q540n
 betterquesting.quest.w7X0kWxPSxW3hoY5t0wDgw.name=
 betterquesting.quest.w7X0kWxPSxW3hoY5t0wDgw.desc=
 
@@ -3526,6 +3502,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADVw.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADWA.desc=
 
+# Quest: tfru.q531n
+betterquesting.quest.L1ggzSXCSXC46zCU0k8_SA.name=
+betterquesting.quest.L1ggzSXCSXC46zCU0k8_SA.desc=
+
 # Quest: tfru.q225n
 betterquesting.quest.LmgC58v6TkOE3CJpxuUxiA.name=
 betterquesting.quest.LmgC58v6TkOE3CJpxuUxiA.desc=
@@ -3533,6 +3513,10 @@ betterquesting.quest.LmgC58v6TkOE3CJpxuUxiA.desc=
 # Quest: tfru.q243n
 betterquesting.quest.ZJRQnOliSiqYyd3sFTw6MQ.name=
 betterquesting.quest.ZJRQnOliSiqYyd3sFTw6MQ.desc=
+
+# Quest: tfru.q530n
+betterquesting.quest.m7bD9-x2SECXQVBA_HHTXg.name=
+betterquesting.quest.m7bD9-x2SECXQVBA_HHTXg.desc=
 
 # Quest: tfru.q242n
 betterquesting.quest.oETLC4OqSnuXemk2EZAL3w.name=
@@ -3551,6 +3535,14 @@ betterquesting.quest.z1xdFZ1ESWKXOYN09R9dEw.desc=
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.name=Tier 5.1 — полупроводниковая промышленность
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAABA.desc=9 принадлежит индустрии электронных плат.
 
+# Quest: tfru.q441n
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.name=
+betterquesting.quest.-i7WhdzlTzC44eFig8Vp6g.desc=
+
+# Quest: tfru.q482n
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.name=
+betterquesting.quest.0Hz3-midW5OaqBEbk-vauQ.desc=
+
 # Quest: tfru.q167n
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.name=
 betterquesting.quest.4lx3e8j_SjurBIn8HtDGjg.desc=
@@ -3566,6 +3558,10 @@ betterquesting.quest.5xI-OjCrR2Kq2lT3kskNUg.desc=
 # Quest: tfru.q445n
 betterquesting.quest.67Ag730ISKagg3ftitChkA.name=
 betterquesting.quest.67Ag730ISKagg3ftitChkA.desc=
+
+# Quest: tfru.q484n
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.name=
+betterquesting.quest.6gLtxZyKW2ygQwQ8-S0q8Q.desc=
 
 # Quest: tfru.q490n
 betterquesting.quest.7KawtNm7SH6N9AynpimAzA.name=
@@ -3727,17 +3723,41 @@ betterquesting.quest.BV_5U-hLXwazgBK2czDA8Q.desc=
 betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.name=
 betterquesting.quest.C4XWn0WeVYquMPVHyHRK2A.desc=
 
+# Quest: tfru.q518n
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.name=
+betterquesting.quest.GRNwdzWKXMyxzGPTcKC2YA.desc=
+
 # Quest: tfru.q492n
 betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.name=
 betterquesting.quest.HdAA2pCqXc-vFLTSYTejtQ.desc=
+
+# Quest: tfru.q487n
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.name=
+betterquesting.quest.I1XIjT2SUIesH2orPKeIIg.desc=
 
 # Quest: tfru.q170n
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.name=
 betterquesting.quest.PfkRf6SHQJG6zAjiRvVTdg.desc=
 
+# Quest: tfru.q486n
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.name=
+betterquesting.quest.QeptLx7rWBuR4odBQaa7SQ.desc=
+
+# Quest: tfru.q478n
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.name=
+betterquesting.quest.SyczGlQAQRyGgOb4v8bJSQ.desc=
+
 # Quest: tfru.q500n
 betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.name=
 betterquesting.quest.ThZTS_B-W4uGf3C31kyuJA.desc=
+
+# Quest: tfru.q464n
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.name=
+betterquesting.quest.V2sbfasiQjuSPr79ZVRmIQ.desc=
+
+# Quest: tfru.q514n
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.name=
+betterquesting.quest.XUSjCOeNXnC0UyMLgdkQAg.desc=
 
 # Quest: tfru.q171n
 betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.name=
@@ -3746,6 +3766,18 @@ betterquesting.quest.Z6pgMNHvRXeKf6dOe-We5g.desc=
 # Quest: tfru.q489n
 betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.name=
 betterquesting.quest.Zn_5dH-CXNOYej-sOYio4w.desc=
+
+# Quest: tfru.q425n
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.name=
+betterquesting.quest.cGkDDMxVRM-s3YXgooYurg.desc=
+
+# Quest: tfru.q517n
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.name=
+betterquesting.quest.efTIZk49UOGX65LJ-ckCoA.desc=
+
+# Quest: tfru.q430n
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.name=
+betterquesting.quest.fvpqX6njSI6TLKWFYQO7wg.desc=
 
 # Quest: tfru.q495n
 betterquesting.quest.hj5cQkUtUg-j3a7cU7RGqA.name=
@@ -3767,9 +3799,17 @@ betterquesting.quest.ndZbYZO0XCKHwCokh0vTgQ.desc=
 betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.name=
 betterquesting.quest.nssBhj-wWSGxx26v_xMfOg.desc=
 
-# Quest: tfru.q510n
-betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.name=
-betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.desc=
+# Quest: tfru.q485n
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.name=
+betterquesting.quest.wI9JIFkIUwG4ApU7MuI72A.desc=
+
+# Quest: New Quest
+betterquesting.quest.wT3IVP7qSuyAvzu78XDpig.name=
+betterquesting.quest.wT3IVP7qSuyAvzu78XDpig.desc=
+
+# Quest: tfru.q488n
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.name=
+betterquesting.quest.x9vk3SkdVXGfDaD_XrbsPA.desc=
 
 # Quest: tfru.q169n
 betterquesting.quest.yC1qenasQtW2i3EZMZbYpQ.name=
@@ -3778,6 +3818,14 @@ betterquesting.quest.yC1qenasQtW2i3EZMZbYpQ.desc=
 # Quest: tfru.q166n
 betterquesting.quest.yMESgoqoRpyYpoeZIJlbSA.name=
 betterquesting.quest.yMESgoqoRpyYpoeZIJlbSA.desc=
+
+# Quest: tfru.q442n
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.name=
+betterquesting.quest.zNr6r8XVXJW6eE2wwg1Ccw.desc=
+
+# Quest: tfru.q509n
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.name=
+betterquesting.quest.zXbb3iaoXk-FVt5UpTzB1Q.desc=
 
 
 ## Quest Line: tfr.line6.name
@@ -3810,17 +3858,17 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABTg.desc=
 
 # Quest: tfr.quest335.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.name=Приготовьте кислород!
-betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABTw.desc=No Description
 
 # Quest: tfru.q342n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbA.desc=
 
-# Quest: New Quest
+# Quest: tfru.q573n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABoA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABoA.desc=
 
-# Quest: New Quest
+# Quest: tfru.q574n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVQ.desc=
 
@@ -3832,7 +3880,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACcg.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACcw.name=Прибытие на Duck Egg C
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACcw.desc=Вам также следует отправиться в Duck Egg C%, где вы сможете получить больше полезных ископаемых, даже некоторые тяжелые элементы, такие как торий, платина и редкие камни.
 
-# Quest: New Quest
+# Quest: tfru.q575n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.desc=
 
@@ -3840,15 +3888,15 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACiQ.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAClQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAClQ.desc=
 
-# Quest: New Quest
+# Quest: tfru.q576n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbg.desc=
 
-# Quest: New Quest
+# Quest: tfru.q577n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADbw.desc=
 
-# Quest: New Quest
+# Quest: tfru.q578n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADcg.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAADcg.desc=
 
@@ -4240,10 +4288,6 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2w.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3A.desc=
 
-# Quest: tfru.q23n
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3Q.name=
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3Q.desc=
-
 # Quest: tfru.q16n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3g.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3g.desc=
@@ -4348,6 +4392,46 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACzg.desc=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACzw.desc=
 
+# Quest: tfru.q609n
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.name=
+betterquesting.quest.E_25bJdeU9i35z6bj81sRw.desc=
+
+# Quest: tfru.q612n
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.name=
+betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.desc=
+
+# Quest: tfru.q610n
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.name=
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=
+
+# Quest: tfru.q611n
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.name=
+betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.desc=
+
+# Quest: tfru.q614n
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.name=
+betterquesting.quest.S-S0Zp43V5qyIHE7xoDHow.desc=
+
+# Quest: tfru.q616n
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.name=
+betterquesting.quest.UdLo1nK_Vvq0IDLLmA2URw.desc=
+
+# Quest: tfru.q615n
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.name=
+betterquesting.quest.dWP7dSzyVI-LzyC36HFM3A.desc=
+
+# Quest: tfru.q618n
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.name=
+betterquesting.quest.eOC4BdejVoOTLt-eG4t5lA.desc=
+
+# Quest: tfru.q613n
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.name=
+betterquesting.quest.eQPn7wPLVZ287HLqdACFvw.desc=
+
+# Quest: tfru.q617n
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.name=
+betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=
+
 
 ### Quests in multiple quest lines ###
 
@@ -4373,7 +4457,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAAA.desc=Используя технол
 
 # Quest: tfr.quest5.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAABQ.name=Потерянное искусство "б"
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAABQ.desc=
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAABQ.desc=% использует наковальню, и вы можете начать ковать металл. %n 'n' n 'c металлические наковальни автоматически загружаются на спину человека после того, как их вырывают.%' n '0%n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n' n 'n. У %n%n множество наковальней, разделенных на различные уровни. Каждый уровень может быть более сложным, чем предыдущий. Наковальня может сварить слиток высшего порядка и создать двойной слиток. Все остальное должно быть сделано на одинаковой или более высокой наковальне. Например, наковальня может сваять только медные слитки. Медная наковальня может сваять слитки меди и сплава меди. %n%n 'n '6' может восстановить металлическую наковальню в крусиле.% % %n 'n 'n '6
 
 # Quest: tfr.quest6.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAABg.name=Высший рабочий стол
@@ -4459,6 +4543,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABUQ.desc=Первая планета, к
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABbQ.desc=
 
+# Quest: tfr.quest390.name
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.name=Броня дракона.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAABhg.desc=Сверхмощная броня с супер-высоким уровнем маневрирования может достигать шестикратной скорости обычного полёта и потребляет RF для выдерживания почти чрезвычайно мощных ударов.
+
 # Quest: tfru.q74n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjA.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABjA.desc=
@@ -4478,6 +4566,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABxw.desc=В хранилище 5000 пр
 # Quest: tfru.q11n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.name=
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC7w.desc=
+
+# Quest: tfr.quest519.name
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.name=Повелитель хаоса.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACBw.desc=(в настоящее время не производится в мире, не производится)
 
 # Quest: tfr.quest522.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACCg.name=Центральный терминал
@@ -4547,6 +4639,10 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAADiw.desc=
 betterquesting.quest.C6MzlH35TdCL_wL4_v9EXg.name=
 betterquesting.quest.C6MzlH35TdCL_wL4_v9EXg.desc=
 
+# Quest: tfru.q506n
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.name=
+betterquesting.quest.F1QJfDR7VL2wv3KMwgi7yA.desc=
+
 # Quest: tfru.q252n
 betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.name=
 betterquesting.quest.Fpe4WqBbQpuSHkgUGWE8sA.desc=
@@ -4594,6 +4690,10 @@ betterquesting.quest.pLUtgipnRZ2Xawg9X8ycsg.desc=
 # Quest: tfru.q249n
 betterquesting.quest.sKNw6o9JQICGqZB8h4S7jw.name=
 betterquesting.quest.sKNw6o9JQICGqZB8h4S7jw.desc=
+
+# Quest: tfru.q510n
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.name=
+betterquesting.quest.uD6akVirXPiAj-C4eF4q5g.desc=
 
 # Quest: tfru.q268n
 betterquesting.quest.w8O4sBY8T86oax1NKi4gyQ.name=
