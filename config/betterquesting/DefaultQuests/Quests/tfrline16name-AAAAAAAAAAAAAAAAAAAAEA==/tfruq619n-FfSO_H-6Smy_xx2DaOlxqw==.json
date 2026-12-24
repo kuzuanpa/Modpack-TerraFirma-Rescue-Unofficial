@@ -106,6 +106,42 @@
           "Damage:2": 11,
           "OreDict:8": "",
           "id:8": "ktfruaddon:infusionKey"
+        },
+        "6:10": {
+          "Count:3": 1,
+          "Damage:2": 2,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:infusionKey"
+        },
+        "7:10": {
+          "Count:3": 1,
+          "Damage:2": 3,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:infusionKey"
+        },
+        "8:10": {
+          "Count:3": 1,
+          "Damage:2": 6,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:infusionKey"
+        },
+        "9:10": {
+          "Count:3": 1,
+          "Damage:2": 7,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:infusionKey"
+        },
+        "10:10": {
+          "Count:3": 1,
+          "Damage:2": 8,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:infusionKey"
+        },
+        "11:10": {
+          "Count:3": 1,
+          "Damage:2": 9,
+          "OreDict:8": "",
+          "id:8": "ktfruaddon:infusionKey"
         }
       },
       "taskID:8": "bq_standard:retrieval"

@@ -4428,8 +4428,8 @@ betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.name=One into Sixteen
 betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=Use a third Chaotic Core in the center and four Awakened Draconium Ingots and four diamonds on eight T2 injectors. Of the 16 Chaos Phase Splitters, reserve ten for injectors and four for stabilizers. The remaining two can make ten Chaos Contacts. Splitters are not reactor fragments.
 
 # Quest: tfru.q619n
-betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.name=Infusing Your Armor
-betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.desc=Read a Draconic Self-Consistency Record in the Subquantum Interferometer. Add an Etched Gold foil, Draconic Core and ordinary Draconium Ingot for an Infusion Key. Right-click air to cycle attributes, sneak to reverse. Only the key is checked.%n%nPlace a Draconic Chestplate in the center. On six T2 injectors use the Shield key, an Awakened Core, two awakened and two ordinary ingots. Each takes 25.6 MRF. The key stays in place. Repeat for Recovery to raise the whole piece to Draconic. Charge and enchantments are preserved.%n%nBows support Arrow Power and Draw Speed. Draconic capacitors support Reception and Distribution.
+betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.name=Infusing Your Gear
+betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.desc=Read a Draconic Self-Consistency Record in the Subquantum Interferometer. Add an Etched Gold foil, Draconic Core and ordinary Draconium Ingot for an Infusion Key. Right-click air to cycle attributes, sneak to reverse. Any of the 12 key modes counts. You keep the key.%n%nPlace a Draconic Chestplate in the center. On six T2 injectors use the Shield key, an Awakened Core, two awakened and two ordinary ingots. Each takes 25.6 MRF. The key stays in place. Repeat for Recovery to raise the whole piece to Draconic. Charge and enchantments are preserved.%n%nBows use Arrow Power and Draw Speed, capacitors use Reception and Distribution. Swords use Strike and Sweep. Pickaxes, axes and shovels use Excavation and Selection. Hoes use Tillage and Crop Protection. Craft the staff before infusing it: it takes all four sword and pickaxe attributes. The lowest rank sets the overall tier.
 
 # Quest: tfru.q620n
 betterquesting.quest.wrE5MYEmTYO42PAE6wQt9g.name=Back from the Island
@@ -4437,11 +4437,11 @@ betterquesting.quest.wrE5MYEmTYO42PAE6wQt9g.desc=Use a Chaos Rule Perturbation R
 
 # Quest: tfru.q621n
 betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.name=The First Self-Sustaining Rule
-betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.desc=Have your first Infinity Ingot detected before using it. Put an item with a Chaotic attribute in the center. Use the matching key, an Infinity Ingot, a rule module, a Draconic Energy Core, a Zero-Point Lattice, two awakened ingots and one ordinary ingot on eight T3 injectors at 409.6 MRF each.%n%nUse Packing for Shield, Arrow Power or Reception. Use Exchange for Recovery, Draw Speed or Distribution. Any single attribute at Infinity counts.
+betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.desc=Have your first Infinity Ingot detected before using it. Put an item with a Chaotic attribute in the center. Use the matching key, an Infinity Ingot, a rule module, a Draconic Energy Core, a Zero-Point Lattice, two awakened ingots and one ordinary ingot on eight T3 injectors at 409.6 MRF each.%n%nUse Packing for Shield, Strike, Arrow Power, Excavation, Tillage or Reception. Use Exchange for Recovery, Sweep, Draw Speed, Selection, Crop Protection or Distribution.%n%nRaise any one attribute to Infinity on a Draconic armor piece, bow, sword, staff, pickaxe, axe, shovel, hoe or capacitor. Even the staff only needs one. You keep the item.
 
 # Quest: tfru.q622n
 betterquesting.quest.JM5Z-wScRUeCUDcmzox6tw.name=Draconic Graduation
-betterquesting.quest.JM5Z-wScRUeCUDcmzox6tw.desc=Raise Shield and Recovery on all four armor pieces and Arrow Power and Draw Speed on a Draconic Bow to Infinity. The ten attributes together take ten contacts, ten Infinity Ingots and five of each module for infusion.%n%nCarry all five pieces together. Nothing is consumed. The capacitor is optional. Swords and staves do not have infusion recipes yet.
+betterquesting.quest.JM5Z-wScRUeCUDcmzox6tw.desc=Raise Shield and Recovery on all four armor pieces and Arrow Power and Draw Speed on a Draconic Bow to Infinity. The ten attributes together take ten contacts, ten Infinity Ingots and five of each module for infusion.%n%nCarry all five pieces together. Nothing is consumed. The capacitor, sword, staff and tools are optional.
 
 
 ### Quests in multiple quest lines ###

@@ -246,6 +246,202 @@
               }
             }
           }
+        },
+        "12:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicSword",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "strike:3": 3
+              }
+            }
+          }
+        },
+        "13:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicSword",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "sweep:3": 3
+              }
+            }
+          }
+        },
+        "14:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicDistructionStaff",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "strike:3": 3
+              }
+            }
+          }
+        },
+        "15:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicDistructionStaff",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "sweep:3": 3
+              }
+            }
+          }
+        },
+        "16:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicDistructionStaff",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "dig:3": 3
+              }
+            }
+          }
+        },
+        "17:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicDistructionStaff",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "area:3": 3
+              }
+            }
+          }
+        },
+        "18:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicPickaxe",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "dig:3": 3
+              }
+            }
+          }
+        },
+        "19:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicPickaxe",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "area:3": 3
+              }
+            }
+          }
+        },
+        "20:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicAxe",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "dig:3": 3
+              }
+            }
+          }
+        },
+        "21:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicAxe",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "area:3": 3
+              }
+            }
+          }
+        },
+        "22:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicShovel",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "dig:3": 3
+              }
+            }
+          }
+        },
+        "23:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicShovel",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "area:3": 3
+              }
+            }
+          }
+        },
+        "24:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicHoe",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "till:3": 3
+              }
+            }
+          }
+        },
+        "25:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "DraconicEvolution:draconicHoe",
+          "tag:10": {
+            "ktfruFusion:10": {
+              "schema:3": 1,
+              "ranks:10": {
+                "crop:3": 3
+              }
+            }
+          }
         }
       },
       "taskID:8": "bq_standard:retrieval"

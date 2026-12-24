@@ -4429,7 +4429,7 @@ betterquesting.quest.lguew5tpWsSrG7S5GaG1Sw.desc=这次把混沌核心放到正�
 
 # Quest: tfru.q619n
 betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.name=装备注入
-betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.desc=不妨先给胸甲加点护盾. 在亚量子干涉仪里放入龙力自洽场记录, 加刻金箔、龙芯和普通龙锭各一份, 做出注入钥匙.%n%n§e手拿钥匙对空右键选护盾, 选过头了就潜行右键往回翻.§r 胸甲放进聚合核心, 6个神龙注入器放钥匙、1枚觉醒核心、觉醒龙锭和普通龙锭各两块. 每个充25.6 MRF.%n%n钥匙还在原来的注入器上! 取下来换成回稳, 再做一遍. §e整件装备的注入等级看最低的那一项.§r 弓可以升箭势和弦速, 神龙电容可以升受流和分配.
+betterquesting.quest.FfSO_H-6Smy_xx2DaOlxqw.desc=不妨先给胸甲加点护盾. 在亚量子干涉仪里放入龙力自洽场记录, 加刻金箔、龙芯和普通龙锭各一份, 做出注入钥匙.%n%n§e手拿钥匙对空右键选护盾, 选过头了就潜行右键往回翻.§r 胸甲放进聚合核心, 6个神龙注入器放钥匙、1枚觉醒核心、觉醒龙锭和普通龙锭各两块. 每个充25.6 MRF.%n%n钥匙还在原来的注入器上! 取下来换成回稳, 再做一遍. §e整件装备的注入等级看最低的那一项.§r 12种模式任选一种就能交任务, 钥匙不收走.%n%n弓选箭势和弦速, 神龙电容选受流和分配. 剑选锋刃和控刃, 镐、斧、铲选掘进和选区, 锄选耕幅和护田. 权杖能升剑和镐的全部四项, 记得先合成权杖再注入!
 
 # Quest: tfru.q620n
 betterquesting.quest.wrE5MYEmTYO42PAE6wQt9g.name=混沌触点
@@ -4437,7 +4437,7 @@ betterquesting.quest.wrE5MYEmTYO42PAE6wQt9g.desc=拿一张混沌分相片、5块
 
 # Quest: tfru.q621n
 betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.name=无尽注入
-betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.desc=§e先拿到第一锭无尽, 完成「第一块无尽锭」, 再拿它升级装备.§r 把已有混沌属性的装备放中间, 钥匙选同一项.%n%n8个混沌注入器各放一件: 钥匙、无尽锭、规则模块、神龙能量核心、零点晶格、两锭觉醒龙锭和一锭普通龙锭. 每个要充409.6 MRF.%n%n§e护盾、箭势、受流用致密化模块, 回稳、弦速、分配用等价置换模块.§r 四件神龙盔甲、神龙弓或神龙电容, 任选一件升满一项即可.
+betterquesting.quest.5fUtho0-QMqMOKSkLpTflA.desc=§e先拿到第一锭无尽, 完成「第一块无尽锭」, 再拿它升级装备.§r 把已有混沌属性的装备放中间, 钥匙选同一项.%n%n8个混沌注入器各放一件: 钥匙、无尽锭、规则模块、神龙能量核心、零点晶格、两锭觉醒龙锭和一锭普通龙锭. 每个要充409.6 MRF.%n%n§e护盾、锋刃、箭势、掘进、耕幅、受流用致密化模块, 回稳、控刃、弦速、选区、护田、分配用等价置换模块.§r%n%n四件神龙盔甲、弓、剑、权杖、镐、斧、铲、锄或神龙电容, 任选一件, 把其中一项属性升到无尽即可. 权杖也只查一项, 装备不收走.
 
 # Quest: tfru.q622n
 betterquesting.quest.JM5Z-wScRUeCUDcmzox6tw.name=神龙毕业
