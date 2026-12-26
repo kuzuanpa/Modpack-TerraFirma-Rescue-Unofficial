@@ -1310,7 +1310,7 @@ betterquesting.quest.L2RFoYS9VneHgM3ztEdQ6Q.desc=把感应式接收端贴在用�
 
 # Quest: tfru.q452n
 betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.name=商用激光聚变
-betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=14个聚焦阵列不够? 那就装72个吧!%n%n拿激光聚变的压缩数据和中子数据去研究商用机. 打印数据, 做主方块, 这次要搭11×11×11的靶室, 装8个脉冲储能模块. 打完只要等4秒就能再来一发.%n%n§e缺石墨烯就打石墨压缩靶, 把前驱体送去化学气相沉积仪, 配甲烷和氢气, 2号电路出箔, 3号出板.§r%n%n做量子控制元件要的亚稳态钽从钽靶来. 想打铋超重靶, 先用氘氚靶攒中子, 拿到超重核素前驱体再去精炼Naquadria. 换靶可别忘了换流体.
+betterquesting.quest.MjVARL9zSbGJh1OrTMQZng.desc=14个聚焦阵列不够? 那就装72个吧!%n%n拿激光聚变的压缩数据和中子数据去研究商用机. 打印数据, 做主方块, 这次的靶室占地19×19, 高15格, 按投影装上8个脉冲储能模块. 打完只要等4秒就能再来一发.%n%n§e缺石墨烯就打石墨压缩靶, 把前驱体送去化学气相沉积仪, 配甲烷和氢气, 2号电路出箔, 3号出板.§r%n%n做量子控制元件要的亚稳态钽从钽靶来. 想打铋超重靶, 先用氘氚靶攒中子, 拿到超重核素前驱体再去精炼Naquadria. 换靶可别忘了换流体.
 
 # Quest: tfru.q592n
 betterquesting.quest.N-2DtHiHRoOlcQk4dHCckg.name=大型榨汁机
@@ -1330,7 +1330,7 @@ betterquesting.quest.UTbt3nU3SvuqLJvQYkrRuQ.desc=两种做法选一种就行. §
 
 # Quest: tfru.q451n
 betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.name=实验激光聚变
-betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=这回不造磁笼, 改成从四面八方同时往一颗小靶丸上照激光.%n%n研究「实验激光聚变」要给电子显微镜放16根CO₂激光管, 另交32,000 L氘. 做出主方块, 按投影搭好7×7×7的靶室, 装上14个聚焦阵列、脉冲储能模块、靶丸注入器和产物收集器.%n%n§e氘氚靶配氘有机会出激光聚变压缩数据, 锂-6靶也配氘, 出的是激光聚变中子数据.§r 先攒够LU再打, 打完等12秒冷却. 没出数据就再来一发!
+betterquesting.quest.UwFsFC_cQHaGl8S29cXLlQ.desc=这回不造磁笼, 改成从四面八方同时往一颗小靶丸上照激光.%n%n研究「实验激光聚变」要给电子显微镜放16根CO₂激光管, 另交32,000 L氘. 做出主方块, 给靶室留出13×13的地面和11格高度. 按投影装上14个聚焦阵列、2个脉冲储能模块、靶丸注入器和产物收集器.%n%n§e氘氚靶配氘有机会出激光聚变压缩数据, 锂-6靶也配氘, 出的是激光聚变中子数据.§r 先攒够LU再打, 打完等12秒冷却. 没出数据就再来一发!
 
 # Quest: tfru.q587n
 betterquesting.quest.V7b2Kj2dQqSWI8_AEoT-tQ.name=大型破碎机
@@ -1354,7 +1354,7 @@ betterquesting.quest.YMojPD7ZRFKLYktRb0V5cw.desc=研究完「空间站理论」,
 
 # Quest: tfru.q418n
 betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.name=硅岩性质研究
-betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=硅岩烧了这么久, 除了当燃料还能拿来干什么呢?%n%n研究完「商用激光聚变」, 选「硅岩性质理论」. 电子显微镜要看8小撮硅岩金属粉、4小撮浓缩硅岩金属粉和32块铅板.%n%n§e进阶能源研究台除了EU还要NU, 把裂变堆侧面的中子能转换器对准NU口.§r 做完识别、交够普通算力, 打印数据.%n%n要研究「计算机T7」还差另一条线的「商用托卡马克」. 想先玩量子通信的, 去「量子时代」看看量子激发器吧.
+betterquesting.quest.ZFNX6OKmT9-eL6yrHXBd7w.desc=硅岩烧了这么久, 除了当燃料还能拿来干什么呢?%n%n研究完「商用激光聚变」, 选「硅岩性质理论」. 电子显微镜要看8小撮硅岩金属粉、4小撮浓缩硅岩金属粉和32块铅板.%n%n把两台能源研究台绑到同一个监视器上. §e基础能源研究台接EU, 每包至少2048. 进阶能源研究台接NU, 每包至少128.§r 把裂变堆侧面的中子能转换器对准NU口. 做完识别、交够普通算力, 打印数据.%n%n要研究「计算机T7」还差另一条线的「商用托卡马克」. 想先玩量子通信的, 去「量子时代」看看量子激发器吧.
 
 # Quest: tfru.q591n
 betterquesting.quest._rXQcKD1TXu_MP-BIV77kQ.name=大型发酵室
@@ -1430,7 +1430,7 @@ betterquesting.quest.sN2U4rIoRBWlGzIa1CtF9A.desc=用钴-60探伤核心做一台�
 
 # Quest: tfru.q378n
 betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.name=究极电子电路
-betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=铂电路主板和熔融聚四氟乙烯都不用换. 每块板上换成8个究极电子元件、8个T4线圈、64个T3电容、128个T4电阻和16个T3二极管.%n%n§e一块板就要两组电阻, 做够4块得备8组!§r 组装好的电路板照旧拿去浸焊, 晶体电路和研究设备还得吃掉不少.
+betterquesting.quest.tZFWD30HREmuO6v97Uzxnw.desc=铂电路主板和熔融聚四氟乙烯都不用换. 每块板上换成8个究极电子元件、8个T4线圈、64个T3电容、64个T4电阻和16个T3二极管.%n%n§e一块板要一组电阻, 做4块就备4组!§r 组装好的电路板照旧拿去浸焊, 晶体电路和研究设备还得吃掉不少.
 
 # Quest: tfru.q581n
 betterquesting.quest.tZMRtUkRSD6gBMfMv_Pn6g.name=大型搅拌机
@@ -1587,7 +1587,7 @@ betterquesting.quest.fgNwMWFrSYKdK2PI_Qa4tA.desc=量子观测塔有21格高, 旁
 
 # Quest: tfru.q422n
 betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.name=镜银量子化
-betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=在电子显微镜里放16粒智金, 给进阶能源研究台接上EU、QU和CU. §e研究「镜银量子化」时EU每包至少要32,768.§r%n%n打印数据, 在钨钢研究组装机里做好镜银量子化炉. 放2张镜银板、16粒智金、16份绝对纯智金粉和8小撮硅岩金属化合物粉, 等上16分钟, 第一锭量金就有了.%n%n等的工夫多备点镜银板和箔, 量金驱动模块和量金晶格稳定器也得在这炉子里做.
+betterquesting.quest.h3Yb95ZcTQ2Tk1rzF6leMQ.desc=在电子显微镜里放16粒智金, 把两台能源研究台绑到同一个监视器上. §e研究「镜银量子化」时, 基础能源研究台接EU, 每包至少32,768. 进阶能源研究台接QU和CU.§r%n%n打印数据, 在钨钢研究组装机里做好镜银量子化炉. 放2张镜银板、16粒智金、16份绝对纯智金粉和8小撮硅岩金属化合物粉, 等上16分钟, 第一锭量金就有了.%n%n等的工夫多备点镜银板和箔, 量金驱动模块和量金晶格稳定器也得在这炉子里做.
 
 # Quest: tfru.q477n
 betterquesting.quest.ibuTB_qzRVuJGY0SdqOYcA.name=亚原子观测
@@ -3576,7 +3576,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7A.desc=把「光刻理论」的数据�
 
 # Quest: tfr.quest237.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.name=可以复用的掩模版
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.desc=NEI上明明写着需要0张掩模版, 怎么就是不肯曝光? §e0张是说用不坏, 你还得放一张进去!§r%n%n先给EDA放低级电子电路和「计算机系统」研究数据, 备好黑色染色玻璃板和氟化氢. 做200μm的CPU版要摆上MV的CO₂激光器和发电机, 做RAM版换成琥珀金量子存储器, 做电路元件版换成硅粉.%n%n三张都得做, 趁着它慢慢刻, 去给硅晶圆涂胶吧.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAA7Q.desc=NEI上明明写着需要0张掩模版, 怎么就是不肯曝光? §e0张是说用不坏, 你还得放一张进去!§r%n%n先给EDA放低级电子电路和「计算机系统」研究数据, 备好黑色染色玻璃板和氟化氢. 做200μm的CPU版要摆上MV的CO₂激光器和发电机, 做RAM版换成琥珀金量子存储器, 做电路元件版换成一个「不错的电子元件」(30102). §e硅粉刻出来的是二极管版, 别放错了!§r%n%n三张都得做, 趁着它慢慢刻, 去给硅晶圆涂胶吧.
 
 # Quest: tfru.q161n
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAA8w.name=飞向太空
@@ -4397,7 +4397,7 @@ betterquesting.quest.GtClzd_FWvqJz1MG3GgPJg.desc=末影龙死后会留下一颗�
 
 # Quest: tfru.q610n
 betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.name=把仪式记下来
-betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=召龙这么大的动静, 不记下来研究研究实在可惜.%n%n在普通组装机里放1张刻金箔、2张镜银箔和1个高能量子控制元件, 输入8192 EU/t, 半分钟就能做好一张空白复生记录片.%n%n§e谁右键复活石, 记录片就放谁的背包里.§r 龙一出来它就会变成复生拓片. 忘带了? 那就只好再召一回了…
+betterquesting.quest.J1loQwKWXyC2qIIZMEWSwA.desc=召龙这么大的动静, 不记下来研究研究实在可惜.%n%n在§e电路组装机(T5)或大型电路组装机§r里放1张刻金箔、2张镜银箔和1个高能量子控制元件, 输入§e8192 LU/t§r, 半分钟就能做好一张空白复生记录片.%n%n§e谁右键复活石, 记录片就放谁的背包里.§r 龙一出来它就会变成复生拓片. 忘带了? 那就只好再召一回了…
 
 # Quest: tfru.q611n
 betterquesting.quest.NyKQnfSuU2aPsVVZnJy5yQ.name=上古末影龙的祭坛

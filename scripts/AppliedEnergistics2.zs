@@ -146,7 +146,6 @@ recipes.addShaped(<appliedenergistics2:tile.BlockEnergyCell>,
 
 // Remove Inscriber
 recipes.remove(<appliedenergistics2:tile.BlockInscriber>);
-recipes.remove(<ae2stuff:Inscriber>);
 
 // Controller
 recipes.remove(<appliedenergistics2:tile.BlockController>);
@@ -686,8 +685,3 @@ recipes.addShapeless(<ae2fc:fluid_buffer>,
 recipes.remove(<appliedenergistics2:item.ItemMultiPart:380>);
 recipes.addShapeless(<appliedenergistics2:item.ItemMultiPart:380>,
 [<ore:itemIlluminatedPanel>,<ore:plateGemDiamond>, <ore:gt:circuit2>]);
-
-//Fluid Terminal
-recipes.remove(<ae2fc:part_fluid_terminal>);
-recipes.addShapeless(<ae2fc:part_fluid_terminal>,
-[<appliedenergistics2:item.ItemMultiPart:380>,<ore:gemLapis>]);
