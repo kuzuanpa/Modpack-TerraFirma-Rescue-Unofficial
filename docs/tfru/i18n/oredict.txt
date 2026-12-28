@@ -920,9 +920,9 @@
     S:oredict.prefix.suffix.turbineLargeSteamChecked=大型蒸汽涡轮转子
     S:oredict.prefix.prefix.turbineLargeSteamDamaged=损坏
     S:oredict.prefix.suffix.turbineLargeSteamDamaged=大型蒸汽涡轮转子
-    S:oredict.prefix.prefix.commercialPureDust=工业纯
-    S:oredict.prefix.suffix.commercialPureDust=粉
-    S:oredict.prefix.prefix.analyticalPureDust=分析纯
-    S:oredict.prefix.suffix.analyticalPureDust=粉
-    S:oredict.prefix.prefix.absolutelyPureDust=量子纯
-    S:oredict.prefix.suffix.absolutelyPureDust=粉
+    S:oredict.prefix.prefix.dustAbsolutelyPure=量子纯
+    S:oredict.prefix.prefix.dustAnalyticalPure=分析纯
+    S:oredict.prefix.prefix.dustCommercialPure=工业纯
+    S:oredict.prefix.suffix.dustAbsolutelyPure=粉
+    S:oredict.prefix.suffix.dustAnalyticalPure=粉
+    S:oredict.prefix.suffix.dustCommercialPure=粉

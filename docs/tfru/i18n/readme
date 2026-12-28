@@ -14,4 +14,7 @@
 
 将gt的书部分替换为books.txt中的内容
 
+gregtech-autoI18n-版本号.lang 为上次经过此操作后的文件
+
 使用autoLang分支的gt6-TFRU启动游戏, 生成的文件即可作为稳定版语言文件使用.
+

@@ -26,11 +26,11 @@
         "id:8": "DraconicEvolution:draconicBow",
         "tag:10": {
           "ktfruFusion:10": {
-            "schema:3": 1,
             "ranks:10": {
               "arrow:3": 3,
               "draw:3": 3
-            }
+            },
+            "schema:3": 1
           }
         }
       },
@@ -83,11 +83,11 @@
           "id:8": "DraconicEvolution:draconicHelm",
           "tag:10": {
             "ktfruFusion:10": {
-              "schema:3": 1,
               "ranks:10": {
-                "shield:3": 3,
-                "recovery:3": 3
-              }
+                "recovery:3": 3,
+                "shield:3": 3
+              },
+              "schema:3": 1
             }
           }
         },
@@ -98,11 +98,11 @@
           "id:8": "DraconicEvolution:draconicChest",
           "tag:10": {
             "ktfruFusion:10": {
-              "schema:3": 1,
               "ranks:10": {
-                "shield:3": 3,
-                "recovery:3": 3
-              }
+                "recovery:3": 3,
+                "shield:3": 3
+              },
+              "schema:3": 1
             }
           }
         },
@@ -113,11 +113,11 @@
           "id:8": "DraconicEvolution:draconicLeggs",
           "tag:10": {
             "ktfruFusion:10": {
-              "schema:3": 1,
               "ranks:10": {
-                "shield:3": 3,
-                "recovery:3": 3
-              }
+                "recovery:3": 3,
+                "shield:3": 3
+              },
+              "schema:3": 1
             }
           }
         },
@@ -128,11 +128,11 @@
           "id:8": "DraconicEvolution:draconicBoots",
           "tag:10": {
             "ktfruFusion:10": {
-              "schema:3": 1,
               "ranks:10": {
-                "shield:3": 3,
-                "recovery:3": 3
-              }
+                "recovery:3": 3,
+                "shield:3": 3
+              },
+              "schema:3": 1
             }
           }
         },
@@ -143,11 +143,11 @@
           "id:8": "DraconicEvolution:draconicBow",
           "tag:10": {
             "ktfruFusion:10": {
-              "schema:3": 1,
               "ranks:10": {
                 "arrow:3": 3,
                 "draw:3": 3
-              }
+              },
+              "schema:3": 1
             }
           }
         }

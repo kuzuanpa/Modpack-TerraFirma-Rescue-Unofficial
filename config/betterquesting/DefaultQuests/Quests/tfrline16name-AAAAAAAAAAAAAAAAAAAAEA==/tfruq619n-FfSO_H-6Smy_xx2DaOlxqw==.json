@@ -1,12 +1,12 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 8720068317266269597,
-      "questIDLow:4": -4833361948781279809
-    },
-    "1:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 721
+    },
+    "1:10": {
+      "questIDHigh:4": 8720068317266269597,
+      "questIDLow:4": -4833361948781279809
     }
   },
   "properties:10": {

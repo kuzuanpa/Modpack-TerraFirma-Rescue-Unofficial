@@ -139,6 +139,20 @@ val fw = <liquid:freshwater>;
 <ore:dirt>.add(<terrafirmacraft:Dirt2:3>);
 <ore:dirt>.add(<terrafirmacraft:Dirt2:4>);
 
+<ore:gemEarly>.add(<terrafirmacraft:item.Ruby:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Sapphire:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Emerald:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Topaz:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Tourmaline:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Jade:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Beryl:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Agate:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Opal:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Diamond:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Amethyst:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Jasper:2>);
+<ore:gemEarly>.add(<terrafirmacraft:item.Garnet:2>);
+
 //tfc marble
 <ore:rockGtMarble>.add(<terrafirmacraft:item.LooseRock:20>);
 <ore:rockGtMarble>.add(<terrafirmacraft:item.LooseRock:10>);

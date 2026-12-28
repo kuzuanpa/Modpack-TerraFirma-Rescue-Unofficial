@@ -668,7 +668,7 @@ MTUtilsGT.addCustomRecipe("gt.recipe.generifier", false, 0, 1, 0, [10000],
 recipes.remove(<waystones:warpStone>);
 recipes.addShaped(<waystones:warpStone>,
 [[n,<ore:dustEnderPearl>,n],
-[<ore:dyePurple>,<ore:gemNormal>,<ore:dyePurple>],
+[<ore:dyePurple>,<ore:gemEarly>,<ore:dyePurple>],
 [n,<ore:dustEnderPearl>,n]]);
 
 recipes.addShaped(<waystones:waystone>,

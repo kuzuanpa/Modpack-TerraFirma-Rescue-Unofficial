@@ -97,10 +97,10 @@
       "requireOnlyOneItem:1": 0,
       "requiredItems:9": {
         "0:10": {
-          "Count:3": 6,
-          "Damage:2": 0,
+          "Count:3": 1,
+          "Damage:2": 9107,
           "OreDict:8": "",
-          "id:8": "terrafirmacraft:item.Powder"
+          "id:8": "gregtech:gt.meta.dust"
         },
         "1:10": {
           "Count:3": 2,
