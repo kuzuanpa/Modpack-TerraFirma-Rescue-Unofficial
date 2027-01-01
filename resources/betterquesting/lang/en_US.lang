@@ -4160,7 +4160,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACww.desc=
 
 ## Quest Line: tfr.line8.name
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAACA.name=Human Has Limits
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAACA.desc=Tritanium and dilithium allow you to get a powerful weapon and a huge amount of redstone flux energy - based on MatterOverdrive
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAACA.desc=Tritanium and dilithium can do more than power weapons and reactors. Follow the branch below dilithium to find a customer for your factory.%n%nMatter replication can fill large orders, but you do not need it to start trading.
 
 # Quest: tfr.quest121.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAeQ.name=Tritanium
@@ -4176,7 +4176,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAew.desc=When you become a robot, you ne
 
 # Quest: tfr.quest124.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAfA.name=Matter rearrangement
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAfA.desc=For more detailed usage of material replication %n%n see portable Data Meter and module tutorial
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAfA.desc=Gather the equipment below. Nothing is consumed or gated.%n%n1. Wire the analyzer, storage with a pattern drive, monitor and replicator separately to the switch. Power the analyzer, storage and replicator with EU. Pipe neutral and charged matter separately into the replicator.%n2. Import a working GT tier 3 molecular USB in the analyzer and retrieve it. Refresh the monitor, select the pattern, press + and request one batch.%n3. Hover over the task to locate the worker. Collect the output there; drain fluids from below.%n4. Analyze a processed sample such as a metal plate and order several batches. See the Data Pad for wiring.
 
 # Quest: tfr.quest125.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAfQ.name=More advanced isotonic circuits
@@ -4220,7 +4220,35 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACHg.desc=Futuristic decorations, similar
 
 # Quest: tfr.quest543.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACHw.name=Another physical network
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACHw.desc=Not quite the same as the ME network, but there are some similarities. Check out the portable Data meter or module tutorial for more details. Once you have it, you can start the recombination technique of matter.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACHw.desc=Keep the matter network separate from the freight station. Data cables carry patterns and orders, not steel plates.%n%nSee the replication quest for wiring. For trade, go straight to Every 83 Seconds.
+
+# Quest: tfru.q624n
+betterquesting.quest.GePrRNllTR-0vDJGwA_Mzg.name=Every 83 Seconds
+betterquesting.quest.GePrRNllTR-0vDJGwA_Mzg.desc=Three measurements of the same ring arrive every 83 seconds. Why does the ring fail to close on the third pass?%n%nUse Isolinear Circuits Mk3 to build a Star Map. Let the quest book detect it before placing it. Open it and select §eSend calibration§r to get a repair order for Line 7 from the Herta Union. If you defer, return via the top-left tab.%n%nH-07 is a rendezvous for unmanned ships. No rocket or colony required.
+
+# Quest: tfru.q625n
+betterquesting.quest.C9P3bS6pTTOKEbEnMqlwVg.name=Where Does the Cargo Go?
+betterquesting.quest.C9P3bS6pTTOKEbEnMqlwVg.desc=Let the book detect your Orbital Freight Station, then place it §eface to face with the Star Map. Power the station with redstone for loading and unloading. A lever works.§r%n%nCheck the dimension and coordinates. Only one station you own may touch the map. Even on a shared map, orders are personal. Place your own station.%n%nItem pipes can deliver goods. Extraction is off by default. If enabled, pipes can take the returning ship too.
+
+# Quest: tfru.q626n
+betterquesting.quest.aGUamv6LQUyjQo5p9aLOhw.name=Build Before You Import
+betterquesting.quest.aGUamv6LQUyjQo5p9aLOhw.desc=NEI shows a freighter recipe with an imported calibration unit. How do you import one without a ship? §eUse the other recipe with a Heisenberg Compensator and three Mk3 circuits.§r%n%nLet the book detect a Light Freighter and one unit of Round-trip Supplies in your inventory. Put them in the first two station slots, separately. The ship is reusable. One unit of supplies covers both legs without taking up any of the eight cargo slots.
+
+# Quest: tfru.q627n
+betterquesting.quest.FFBTFUmESSOOCBy0sEC2Jg.name=Line 7 Is Waiting
+betterquesting.quest.FFBTFUmESSOOCBy0sEC2Jg.desc=Herta needs §e256 stainless steel plates, 32 Isolinear Circuits Mk2 and 8 compact electric motors (HV)§r. Use the optional list to look up recipes. Deliver in batches or by pipe; no need to hold the entire order. Use plain items without custom names or extra NBT.%n%nCheck the Star Map for shortages and payment. With 200 plates you need 56 more. With 300 you keep 44. §eOnly Confirm launch takes the goods. Tick the box once you see the voyage ID.§r%n%nThe safe route takes three minutes each way at normal speed. Travel continues while you are offline, not while the server is stopped. Delivery starts the return trip.
+
+# Quest: tfru.q628n
+betterquesting.quest.XlpeHDkOSdKMFWNe7yVSPw.name=Collect at the Station
+betterquesting.quest.XlpeHDkOSdKMFWNe7yVSPw.desc=Line 7 is back online! Collect the ship, Precision Calibration Unit and Heat-resistant Ceramic Sample from the output slots. §eLet the book detect the unit in your inventory. Keep the sample safe: only the first order pays one.§r%n%nWaiting to unload? Load the chunk, restore redstone power and clear the output slots. If you replaced the station, use Redirect here on the map next to the new one, even at the same coordinates. Only outstanding items move.%n%nUse the unit in your next ship to save a compensator and two Mk3 circuits.
+
+# Quest: tfru.q629n
+betterquesting.quest.X2a4nW09QCa3mSrNJYC-tw.name=One Crystal, Two Trips
+betterquesting.quest.X2a4nW09QCa3mSrNJYC-tw.desc=Craft a Reusable Ceramic Liner from the sample, four stainless steel plates, two Nether Quartz and two Mk2 circuits. §eYou get the liner back after crafting supplies.§r%n%nNormally four plates and a dilithium crystal cover one trip. With the liner, three plates and one crystal cover two. Tick the box after trying the recipe.%n%nLost the sample? Replacements are not available yet, but standard supplies still work for reorders.
+
+# Quest: tfru.q630n
+betterquesting.quest.j7IJ1a-JT1GpigituQSiKQ.name=A Returning Customer
+betterquesting.quest.j7IJ1a-JT1GpigituQSiKQ.desc=Move the ship back to its input slot. Add fresh supplies and another batch of parts, then check the reorder on the Star Map.%n%n§eYou still earn a Precision Calibration Unit, but no second sample.§r Tick the box when the ship and unit come back from the second order. The quest book neither launches ships nor pays cargo rewards.
 
 
 ## Quest Line: tfr.line16.name

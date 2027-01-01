@@ -4165,7 +4165,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACww.desc=
 
 ## Quest Line: tfr.line8.name
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAACA.name=[MO]人類的能力是有極限的
-betterquesting.questline.AAAAAAAAAAAAAAAAAAAACA.desc=鈦金和雙鋰允許你獲得強大的武器和巨量的紅石通量能源——基於超能物質
+betterquesting.questline.AAAAAAAAAAAAAAAAAAAACA.desc=鈦金和雙鋰不只用來造武器和反應堆。想給工廠找個新客戶？從「雙鋰」往下走，做一張星圖。%n%n物質重組可以幫你批量備貨，但接第一單用不著它。
 
 # Quest: tfr.quest121.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAeQ.name=鈦金
@@ -4225,7 +4225,35 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACHg.desc=很有未來感的裝飾品, �
 
 # Quest: tfr.quest543.name
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACHw.name=又一個物質網絡
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACHw.desc=和ME網絡不太一樣, 但是也有類似之處。具體使用方法查看便攜數據儀或者模組的教程吧, 這裡不多贅述。擁有它後, 你就能開啟物質重組技術了。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACHw.desc=別把物質網絡接到貨運站上。數據線傳模板和訂單，不能把板材裝上船。%n%n做高速重組看「物質重組」的接線說明。想做星際貿易，直接去「每隔 83 秒」就行。
+
+# Quest: tfru.q624n
+betterquesting.quest.GePrRNllTR-0vDJGwA_Mzg.name=每隔 83 秒
+betterquesting.quest.GePrRNllTR-0vDJGwA_Mzg.desc=每隔 83 秒，遠方就發來三組測量結果。同一個圓環，怎麼量到第三次就合不上了？%n%n用等線性電路 Mk3 做一張星圖，先讓任務書檢測到它，再放下打開。點§e「發送校準數據」§r，赫爾塔聯合體就會發來第七條生產線的維修訂單。暫不回覆也沒關係，點星圖左上角就能回來。%n%nH-07 是無人艦的會合點，不用造火箭去找，也不用先殖民。
+
+# Quest: tfru.q625n
+betterquesting.quest.C9P3bS6pTTOKEbEnMqlwVg.name=貨物從哪兒走？
+betterquesting.quest.C9P3bS6pTTOKEbEnMqlwVg.desc=先在背包裡檢測星際貨運站，再把它放在星圖旁，§e兩個方塊要面貼面。裝卸時給貨運站一個紅石信號，拉桿就行。§r%n%n星圖只認相鄰的一座自有站。確認前看一眼維度和座標，別讓兩座自己的站同時挨著星圖。多人共用星圖也各接各的訂單，請自己放置貨運站。%n%n普通物品管道可以送貨。默認禁止管道提取，打開後連返航的船也能被抽走。
+
+# Quest: tfru.q626n
+betterquesting.quest.aGUamv6LQUyjQo5p9aLOhw.name=先造船，再談進口
+betterquesting.quest.aGUamv6LQUyjQo5p9aLOhw.desc=NEI 裡造船要用赫爾塔的校準組件，可我的船還沒出發呢？§e翻到用海森堡補償器和三片 Mk3 電路的那張配方。§r%n%n把輕型運輸艦和一份往返補給分別放進貨運站的前兩個槽。船能反覆用，每趟只消耗一份補給，不佔八格貨艙。%n%n任務書只看背包，不扣貨。先讓它看到船和補給，再裝船。
+
+# Quest: tfru.q627n
+betterquesting.quest.FFBTFUmESSOOCBy0sEC2Jg.name=第七條線等著開工
+betterquesting.quest.FFBTFUmESSOOCBy0sEC2Jg.desc=赫爾塔要§e不鏽鋼板 256 塊、等線性電路 Mk2 32 片、微型電機 (HV) 8 個§r。下方清單供查配方，可以分批送進貨運站，不用把整單搬到背包裡。別用改過名或帶額外數據的物品。%n%n在星圖核對缺口和回報。只裝了 200 塊板就再補 56 塊，裝了 300 塊則會留下 44 塊。§e點「確認發航」才會扣貨。看到航次號，回來打勾。§r%n%n安全航線，正常速度下去程和返程各 3 分鐘。可以離線，停服不計時。交付成功時，船還在回來的路上。
+
+# Quest: tfru.q628n
+betterquesting.quest.XlpeHDkOSdKMFWNe7yVSPw.name=取貨，不是領獎
+betterquesting.quest.XlpeHDkOSdKMFWNe7yVSPw.desc=第七條線重新轉起來了！從貨運站輸出槽取回原船、精密校準組件和耐熱陶瓷樣本。§e把組件拿到揹包裡讓任務書檢測，樣本只隨首單回來一次，別丟了。§r%n%n顯示待卸貨？先加載站點所在區塊、接通紅石、騰出輸出槽。原站拆了，就在新自有站旁的星圖選「改派至本地貨運站」。同一位置重建也要確認，只轉交沒卸完的部分。%n%n下一艘船用組件裝配，可以省下一個海森堡補償器和兩片 Mk3 電路。
+
+# Quest: tfru.q629n
+betterquesting.quest.X2a4nW09QCa3mSrNJYC-tw.name=一顆雙鋰，兩趟航程
+betterquesting.quest.X2a4nW09QCa3mSrNJYC-tw.desc=把首單的耐熱陶瓷樣本和 4 塊不鏽鋼板、2 個地獄石英、2 片 Mk2 電路放上工作臺，試製耐熱陶瓷內襯。§e合成補給時內襯會返還。§r%n%n原來 4 塊板加 1 顆雙鋰晶體只夠跑一趟。換上內襯，3 塊板加 1 顆晶體就能做兩份往返補給。試過新配方後打勾。%n%n樣本暫時不能補領。弄丟了也能用普通補給繼續接單。
+
+# Quest: tfru.q630n
+betterquesting.quest.j7IJ1a-JT1GpigituQSiKQ.name=老客戶，又來信了
+betterquesting.quest.j7IJ1a-JT1GpigituQSiKQ.desc=取完貨，把返航的船重新放進運輸艦槽，再裝一份補給和新一批零件。回到星圖，看看「七線已恢復」下面的報價。%n%n§e復購仍有精密校準組件，但不會再送首單樣本。§r正常取回第二單的船和組件後打勾。任務書不會替你發航，也不會另發一份貨。
 
 
 ## Quest Line: tfr.line16.name

@@ -166,30 +166,10 @@ recipes.addShaped(<mo:pattern_drive>,
 [<gregtech:gt.multiitem.technological:32004>],
 [<mo:machine_casing>]]);
 
-// matter_analyzer
-recipes.remove(<mo:matter_analyzer>);
-recipes.addShaped(<mo:matter_analyzer>,
-[[<gregtech:gt.multiitem.technological:11005>,<gregtech:gt.multiitem.technological:11005>,<gregtech:gt.multiitem.technological:11005>],
-[<gregtech:gt.multiitem.technological:11005>,<gregtech:gt.multitileentity:17117>,<gregtech:gt.multiitem.technological:11005>],
-[<mo:me_conversion_matrix>,<mo:pattern_drive>,<mo:network_flash_drive>]]);
-
-// network_pipe
-recipes.remove(<mo:network_pipe>);
-recipes.addShaped(<mo:network_pipe>,
-[[<gregtech:gt.multitileentity:24901>,<gregtech:gt.multitileentity:24901>],
-[<gregtech:gt.multitileentity:24901>,<mo:isolinear_circuit:3>],
-[]]);
-
+// GT6 replication and data network recipes are registered by MO-TFRU.
 // decomposer
 recipes.remove(<mo:decomposer>);
 recipes.addShaped(<mo:decomposer>,
 [[<gregtech:gt.multiitem.technological:11005>,<gregtech:gt.multiitem.technological:11005>,<gregtech:gt.multiitem.technological:11005>],
 [<gregtech:gt.meta.gearGt:8752>,<gregtech:gt.multitileentity:20414>,<gregtech:gt.meta.gearGt:8752>],
 [<mo:network_pipe>,<gregtech:gt.meta.dust:61>,<mo:network_pipe>]]);
-
-// replicator
-recipes.remove(<mo:replicator>);
-recipes.addShaped(<mo:replicator>,
-[[<gregtech:gt.multiitem.technological:11005>,<gregtech:gt.multiitem.technological:11005>,<gregtech:gt.multiitem.technological:11005>],
-[<mo:network_pipe>,<gregtech:gt.multitileentity:20434>,<mo:network_pipe>],
-[<mo:network_flash_drive>,<mo:h_compensator>,<mo:pattern_drive>]]);
